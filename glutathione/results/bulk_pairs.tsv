@@ -1,0 +1,4 @@
+study	test	reference	n_test	n_reference	n_pairs	scale	name	positive	negative	mean	median	omit_one_low	omit_one_high
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	S	4	5	0.0305384293	-0.243875998	-0.142363627	0.105036368
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	R	4	5	-0.753286619	-0.319483736	-0.944332262	-0.400880815
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	B	4	5	-0.783825049	-0.509696748	-1.04936863	-0.493844239

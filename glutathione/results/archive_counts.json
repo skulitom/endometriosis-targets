@@ -1,0 +1,66 @@
+{
+  "files": {
+    "geo": 225,
+    "journal": 140,
+    "updates": 14
+  },
+  "note": "Counts overlap across repositories. Co-mentions are leads only. No pooled denominator or prevalence.",
+  "pools": {
+    "GEO_design": {
+      "distinct_in_pool": 3056,
+      "glutathione_and_lesion": 1,
+      "glutathione_and_rate": 0,
+      "hits": 24,
+      "lesion_and_arm": 0,
+      "n": 2493
+    },
+    "PMC_titles": {
+      "distinct_in_pool": 10000,
+      "glutathione_and_lesion": 1,
+      "glutathione_and_rate": 0,
+      "hits": 29,
+      "lesion_and_arm": 0,
+      "n": 10000
+    },
+    "archive_PMID": {
+      "distinct_in_pool": 29548,
+      "glutathione_and_lesion": 91,
+      "glutathione_and_rate": 0,
+      "hits": 181,
+      "lesion_and_arm": 4,
+      "n": 29548
+    },
+    "citation_DOI": {
+      "distinct_in_pool": 10742,
+      "glutathione_and_lesion": 0,
+      "glutathione_and_rate": 0,
+      "hits": 5,
+      "lesion_and_arm": 0,
+      "n": 10742
+    },
+    "ferro_GEO": {
+      "distinct_in_pool": 607,
+      "glutathione_and_lesion": 0,
+      "glutathione_and_rate": 0,
+      "hits": 12,
+      "lesion_and_arm": 0,
+      "n": 607
+    },
+    "ferro_omics": {
+      "distinct_in_pool": 155,
+      "glutathione_and_lesion": 0,
+      "glutathione_and_rate": 0,
+      "hits": 2,
+      "lesion_and_arm": 0,
+      "n": 155
+    },
+    "update_PMID": {
+      "distinct_in_pool": 424,
+      "glutathione_and_lesion": 0,
+      "glutathione_and_rate": 0,
+      "hits": 7,
+      "lesion_and_arm": 0,
+      "n": 424
+    }
+  }
+}

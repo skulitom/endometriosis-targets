@@ -1,0 +1,13 @@
+study	cell	min_cells	peritoneal	EuE_affected	EuE_other	Ctrl_EuE	union_EcP_EuE	paired_EcP_EuE	paired_both_types
+GSE179640	Stroma	1	8	9	0	3	9	8	7
+GSE179640	Epithelium	1	7	9	0	3	9	7	7
+GSE179640	Stroma	50	7	9	0	3	9	7	5
+GSE179640	Epithelium	50	6	9	0	3	9	6	5
+GSE179640	Stroma	100	6	8	0	3	8	6	4
+GSE179640	Epithelium	100	5	9	0	3	9	5	4
+GSE213216	Stroma	1	12	7	2	0	17	4	2
+GSE213216	Epithelium	1	5	7	2	0	12	2	2
+GSE213216	Stroma	50	12	7	2	0	17	4	2
+GSE213216	Epithelium	50	4	7	2	0	11	2	2
+GSE213216	Stroma	100	12	7	2	0	17	4	0
+GSE213216	Epithelium	100	1	6	1	0	8	0	0

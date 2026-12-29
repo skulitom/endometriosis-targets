@@ -1,0 +1,9 @@
+{
+  "duplicate_ID_rows": 36,
+  "n_reference": 5,
+  "n_test": 5,
+  "reference": "tubal-factor infertility",
+  "rows": 20223,
+  "study": "GSE192636",
+  "test": "ovarian endometriosis"
+}

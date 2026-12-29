@@ -1,0 +1,13 @@
+cell	paired_people	pairs_50_cell_floor	pairs_100_cell_floor	gene	change	p_source	BH_source
+endothelial	8	5	3	GCLC	-0.297623	0.102489433	0.292612768
+endothelial	8	5	3	GSS	-0.094282	0.555073761	0.750766004
+endothelial	8	5	3	GSR	0.203681	0.356168759	0.590203398
+endothelial	8	5	3	GCLM	-0.292108	0.0847325719	0.262784884
+myeloid_macrophage	8	8	8	GCLC	0.178133	0.573765647	0.836586569
+myeloid_macrophage	8	8	8	GSS	-0.014739	0.913106425	0.973298265
+myeloid_macrophage	8	8	8	GSR	0.220628	0.141307151	0.518663137
+myeloid_macrophage	8	8	8	GCLM	-0.259108	0.542875576	0.820614814
+perivascular_mural	7	3	0	GCLC	-0.487577	0.173876428	0.341244112
+perivascular_mural	7	3	0	GSS	-0.58688	0.0672602164	0.179010731
+perivascular_mural	7	3	0	GSR	-0.712766	0.0240715546	0.0861432868
+perivascular_mural	7	3	0	GCLM	-0.467587	0.0738901295	0.191097728

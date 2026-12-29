@@ -19,6 +19,10 @@ Current state: Gates A and B (claim inventory and data checks) are nearly finish
 
 No replication analysis has been run and no target is endorsed.
 
+## Human cell research
+
+The separate [glutathione and endometriosis analysis](glutathione/README.md) compares new production and recycling in human lesion and reproductive cells. It found a shared enzyme lead but no demonstrated lesion-specific dependence or evidence of a safe treatment. [Earlier research reports](glutathione/EARLIER.md) document the virtual-cell pilot, regrowth simulations and recovery evidence. These exploratory analyses do not use genetic replication outcomes.
+
 ## Files
 
 - `GOAL.md`: outcome-based goal, completion criteria, decision gates, working boundaries.

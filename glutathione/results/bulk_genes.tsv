@@ -1,0 +1,193 @@
+study	test	reference	n_test	n_reference	n_pairs	scale	gene	effect	positive_pairs	negative_pairs	source_BH
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	GCLC	0.18690722	6	3	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	GSS	-0.125830361	2	7	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	GSR	-0.753286619	4	5	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	GCLM	-0.186933499	1	8	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	SLC7A11	-0.726591394	1	8	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	SLC3A2	-0.222120447	4	4	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	CBS	0.0507088981	5	4	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	CTH	-0.96468308	1	8	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	G6PD	0.0460377269	5	4	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	PGD	-0.675531445	4	5	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	IDH1	-0.382261608	4	5	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	ME1	0.359845345	6	3	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	GPX4	-0.117917395	3	6	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	AIFM2	NA	NA	NA	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	GCH1	0.553554189	7	2	NA
+GSE11691	lesion, all	affected lining	9	9	9	log2(1 + MAS5)	DHODH	-0.334489963	1	8	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	GCLC	-0.470013889	7	11	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	GSS	0.604194444	13	5	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	GSR	-0.875930556	6	12	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	GCLM	-0.286988889	7	11	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	SLC7A11	-0.943383333	8	10	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	SLC3A2	-0.193291667	9	9	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	CBS	0.36645	14	4	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	CTH	0.388511111	13	5	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	G6PD	-1.23924722	7	11	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	PGD	-0.116188889	11	7	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	IDH1	0.807622222	13	5	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	ME1	-0.797744444	9	9	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	GPX4	0.806411111	14	4	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	AIFM2	-0.164144444	11	7	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	GCH1	-1.12626389	10	8	NA
+GSE37837	lesion, all	affected lining	18	18	18	source median normalized	DHODH	-0.182455556	12	6	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	GCLC	-0.709242308	5	8	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	GSS	0.631776923	10	3	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	GSR	-1.08713846	5	8	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	GCLM	-0.704669231	3	10	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	SLC7A11	-1.01955385	7	6	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	SLC3A2	-0.437476923	6	7	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	CBS	0.121969231	9	4	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	CTH	0.245423077	10	3	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	G6PD	-1.56478846	5	8	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	PGD	0.130723077	9	4	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	IDH1	0.841215385	10	3	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	ME1	-0.860084615	7	6	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	GPX4	0.651915385	11	2	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	AIFM2	-0.535580769	7	6	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	GCH1	-1.52421538	7	6	NA
+GSE37837	lesion, Proliferative	affected lining	13	13	13	source median normalized	DHODH	0.423853846	10	3	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	GCLC	0.15198	2	3	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	GSS	0.53248	3	2	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	GSR	-0.32679	1	4	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	GCLM	0.79898	4	1	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	SLC7A11	-0.74534	1	4	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	SLC3A2	0.44159	3	2	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	CBS	1.0021	5	0	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	CTH	0.76054	3	2	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	G6PD	-0.39284	2	3	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	PGD	-0.75816	2	3	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	IDH1	0.72028	3	2	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	ME1	-0.63566	2	3	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	GPX4	1.2081	3	2	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	AIFM2	0.80159	4	1	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	GCH1	-0.09159	3	2	NA
+GSE37837	lesion, Secretory	affected lining	5	5	5	source median normalized	DHODH	-1.75886	2	3	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	GCLC	-1.03768834	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	GSS	-0.115864735	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	GSR	-0.435072498	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	GCLM	-0.723340945	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	SLC7A11	-0.0338793529	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	SLC3A2	0.194970853	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	CBS	0.450069539	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	CTH	-0.224642561	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	G6PD	-0.0679902655	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	PGD	-0.530252545	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	IDH1	-0.67633975	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	ME1	-0.0217703731	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	GPX4	0.0215276087	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	AIFM2	NA	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	GCH1	-0.306974082	NA	NA	NA
+GSE25628	lesion	Affected lining	8	8	NA	RMA log2 signal	DHODH	-0.100121534	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	GCLC	-0.762168146	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	GSS	0.178777433	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	GSR	-0.48138964	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	GCLM	-1.15676185	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	SLC7A11	-0.449971179	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	SLC3A2	0.978970718	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	CBS	1.01292517	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	CTH	-1.10667182	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	G6PD	0.768205029	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	PGD	0.541270532	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	IDH1	-1.59039555	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	ME1	-0.218286412	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	GPX4	0.609682704	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	AIFM2	NA	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	GCH1	-0.541534198	NA	NA	NA
+GSE25628	lesion	Control lining	8	6	NA	RMA log2 signal	DHODH	0.166880125	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	GCLC	-357.733545	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	GSS	-69.2310555	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	GSR	5.5759643	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	GCLM	25.6698481	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	SLC7A11	-3.4019944	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	SLC3A2	1.325016	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	CBS	50.9353666	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	CTH	19.3680622	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	G6PD	-11.3821839	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	PGD	-4.1370612	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	IDH1	-17.56918	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	ME1	28.3295501	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	GPX4	-167.229204	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	AIFM2	-1.89327325	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	GCH1	16.8394286	NA	NA	NA
+GSE7305	lesion	Source normal	10	10	NA	source intensity	DHODH	2.6344602	NA	NA	NA
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	GCLC	-0.811566923	NA	NA	0.0583044487
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	GSS	-0.460679486	NA	NA	0.00824159051
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	GSR	-0.408113456	NA	NA	0.149398573
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	GCLM	0.776218672	NA	NA	0.0471721405
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	SLC7A11	-0.386601978	NA	NA	0.477330915
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	SLC3A2	0.346997142	NA	NA	0.025508893
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	CBS	0.341701849	NA	NA	0.123392456
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	CTH	-1.29993509	NA	NA	0.0063304441
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	G6PD	0.102423592	NA	NA	0.680511252
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	PGD	0.653477376	NA	NA	0.00541376251
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	IDH1	-0.250566754	NA	NA	0.659400523
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	ME1	2.80446129	NA	NA	0.000877568923
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	GPX4	-0.188898375	NA	NA	0.566974867
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	AIFM2	0.069284525	NA	NA	0.648001323
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	GCH1	0.286588247	NA	NA	0.323402304
+GSE105764	ovarian lesion	affected lining	8	8	8	log2(CPM + 0.5)	DHODH	-0.124391532	NA	NA	0.727572666
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	GCLC	-2.32159147	NA	NA	0.271245562
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	GSS	-1.22466648	NA	NA	0.265238975
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	GSR	-0.32089643	NA	NA	0.40596733
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	GCLM	0.597943947	NA	NA	0.300529236
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	SLC7A11	-0.433979938	NA	NA	0.649212673
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	SLC3A2	-0.423733069	NA	NA	0.325467088
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	CBS	1.12213943	NA	NA	0.337078057
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	CTH	-1.10840271	NA	NA	0.233444051
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	G6PD	-0.607669032	NA	NA	0.241035536
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	PGD	-1.03306769	NA	NA	0.241554729
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	IDH1	-0.61815906	NA	NA	0.578747798
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	ME1	-0.0726616342	NA	NA	0.929775516
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	GPX4	-0.667458595	NA	NA	0.27175729
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	AIFM2	0.0949973182	NA	NA	0.887687948
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	GCH1	0.0708291952	NA	NA	0.908618684
+GSE86534	ovarian lesion	affected lining	4	4	4	processed array	DHODH	-0.553173874	NA	NA	0.489718708
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	GCLC	-0.391604272	NA	NA	0.717210728
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	GSS	-0.705757264	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	GSR	-0.492827311	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	GCLM	0.506474445	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	SLC7A11	0.258373098	NA	NA	0.730594487
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	SLC3A2	-0.508385963	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	CBS	-0.728564688	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	CTH	-0.523599376	NA	NA	0.679337924
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	G6PD	-0.0689131225	NA	NA	0.734366004
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	PGD	-0.309160003	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	IDH1	-0.46396333	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	ME1	-0.774182059	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	GPX4	-0.46669997	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	AIFM2	-0.384615172	NA	NA	0.63251944
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	GCH1	0.19991381	NA	NA	0.738393947
+GSE86534	ovarian lesion	adjacent ovary	4	4	4	processed array	DHODH	-0.647162601	NA	NA	0.63251944
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	GCLC	-0.451623	NA	NA	0.0299651545
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	GSS	-0.147776	NA	NA	0.0554728695
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	GSR	-0.444093	NA	NA	7.32854806e-06
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	GCLM	-0.171934	NA	NA	0.0490662373
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	SLC7A11	-0.05439	NA	NA	0.123973118
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	SLC3A2	0.164255	NA	NA	0.155426225
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	CBS	0.280528	NA	NA	0.0269312312
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	CTH	-0.158454	NA	NA	0.0240351369
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	G6PD	0.099661	NA	NA	0.413735703
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	PGD	-0.439622	NA	NA	0.00162673998
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	IDH1	-0.685298	NA	NA	0.00140249005
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	ME1	0.590187	NA	NA	2.54493683e-06
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	GPX4	0.016512	NA	NA	0.910357906
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	AIFM2	0.134157	NA	NA	0.193327269
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	GCH1	0.102863	NA	NA	0.265028928
+GSE141549	peritoneal lesion	affected lining	41	41	41	source batch-corrected array difference	DHODH	-0.042981	NA	NA	0.157476286
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	GCLC	0.497781	NA	NA	0.107050259
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	GSS	0.160609	NA	NA	0.457015238
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	GSR	0.335285	NA	NA	0.0222708452
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	GCLM	0.238978	NA	NA	0.0869018115
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	SLC7A11	0.040448	NA	NA	0.417965273
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	SLC3A2	0.200516	NA	NA	0.238820457
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	CBS	0.196931	NA	NA	0.479196486
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	CTH	0.101332	NA	NA	0.203881497
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	G6PD	-0.031084	NA	NA	0.935829033
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	PGD	0.227742	NA	NA	0.582659254
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	IDH1	0.118271	NA	NA	0.739087312
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	ME1	-0.059828	NA	NA	0.849287456
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	GPX4	-0.189667	NA	NA	0.548235076
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	AIFM2	-0.32103	NA	NA	0.0857658907
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	GCH1	0.047177	NA	NA	0.71309496
+GSE141549	peritoneal lesion	patient peritoneum	20	20	20	source batch-corrected array difference	DHODH	-0.169429	NA	NA	0.00458636986

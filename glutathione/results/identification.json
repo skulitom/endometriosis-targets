@@ -1,0 +1,41 @@
+{
+  "healthy_tissue_margin": null,
+  "human_lesion_flux_estimates": null,
+  "ill_conditioning": "The multiplier on labeled D noise grows as 1 / (2 abs(fH - fD)).",
+  "mass_balance_rows": [
+    [
+      1.0,
+      2.0,
+      -2.0,
+      -1.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      1.0,
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "numbers_in_mathematical_tables": "Artificial checks only. Never fitted to cells.",
+  "rank_from_pool_derivatives": 2,
+  "rates": [
+    "synthesis",
+    "recycling",
+    "oxidation",
+    "loss_H",
+    "loss_D",
+    "import_H"
+  ],
+  "total_row": [
+    1.0,
+    0.0,
+    0.0,
+    -1.0,
+    -2.0,
+    1.0
+  ]
+}

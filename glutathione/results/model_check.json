@@ -1,0 +1,20 @@
+{
+  "CCLE_complete": 649,
+  "CCLE_matched_coordinates": 651,
+  "CCLE_with_key": 927,
+  "CTD2_all": 795,
+  "PRISM_all": 391,
+  "bootstrap_draws": 3000,
+  "both_complete_screens": 295,
+  "complete": 1140,
+  "coordinates": 1208,
+  "lineages": 29,
+  "max_reported_log_RNA": 9.868622,
+  "min_reported_log_RNA": 1.2543885,
+  "missing_RNA": 68,
+  "missing_effect": 0,
+  "missing_group": 0,
+  "n_CCLE": 928,
+  "permutations": 19999,
+  "seed": 29122026
+}

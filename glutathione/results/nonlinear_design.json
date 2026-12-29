@@ -1,0 +1,66 @@
+{
+  "RNA": {
+    "B": [
+      "B"
+    ],
+    "S+R": [
+      "S",
+      "R"
+    ],
+    "components": [
+      "GCLC",
+      "GSS",
+      "GSR",
+      "GCLM"
+    ],
+    "context": [
+      "GCLC",
+      "GSS",
+      "GSR",
+      "GCLM",
+      "SLC7A11",
+      "G6PD",
+      "PGD",
+      "IDH1",
+      "ME1",
+      "GPX4",
+      "AIFM2",
+      "GCH1",
+      "NFE2L2"
+    ]
+  },
+  "excluded_for_non_blood": [
+    "Lymphoid",
+    "Myeloid"
+  ],
+  "interpretation": "Omission removes one evaluation group from the score and does not refit.",
+  "model_settings": {
+    "bootstrap": false,
+    "max_features": 1.0,
+    "min_samples_leaf": 20,
+    "n_estimators": 96,
+    "n_jobs": 1,
+    "random_state": 29122978
+  },
+  "pool_matched": {
+    "components": [
+      "GCLC",
+      "GSS",
+      "GSR",
+      "GCLM"
+    ],
+    "components + pools": [
+      "GCLC",
+      "GSS",
+      "GSR",
+      "GCLM",
+      "GSH_signal",
+      "GSSG_signal"
+    ],
+    "measured pools": [
+      "GSH_signal",
+      "GSSG_signal"
+    ]
+  },
+  "units": "Aggregate cell-line results only"
+}

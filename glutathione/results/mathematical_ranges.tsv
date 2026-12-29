@@ -1,0 +1,67 @@
+example	artificial	rank	derivative_error	quantity	lower	upper	unbounded	point_identified
+only pool levels	True	0	0	synthesis	0	NA	True	False
+only pool levels	True	0	0	recycling	0	NA	True	False
+only pool levels	True	0	0	oxidation	0	NA	True	False
+only pool levels	True	0	0	loss_H	0	NA	True	False
+only pool levels	True	0	0	loss_D	0	NA	True	False
+only pool levels	True	0	0	import_H	0	NA	True	False
+pool derivatives	True	2	0	synthesis	0	NA	True	False
+pool derivatives	True	2	0	recycling	0	NA	True	False
+pool derivatives	True	2	0	oxidation	0.5	NA	True	False
+pool derivatives	True	2	0	loss_H	0	NA	True	False
+pool derivatives	True	2	0	loss_D	0	NA	True	False
+pool derivatives	True	2	0	import_H	0	NA	True	False
+pool derivatives and known losses	True	4	0	synthesis	0	4	False	False
+pool derivatives and known losses	True	4	0	recycling	0	NA	True	False
+pool derivatives and known losses	True	4	0	oxidation	1	NA	True	False
+pool derivatives and known losses	True	4	0	loss_H	1	1	False	True
+pool derivatives and known losses	True	4	0	loss_D	0.5	0.5	False	True
+pool derivatives and known losses	True	4	0	import_H	0	4	False	False
+pool derivatives and all boundary terms	True	5	0	synthesis	4	4	False	True
+pool derivatives and all boundary terms	True	5	0	recycling	0	NA	True	False
+pool derivatives and all boundary terms	True	5	0	oxidation	1	NA	True	False
+pool derivatives and all boundary terms	True	5	0	loss_H	1	1	False	True
+pool derivatives and all boundary terms	True	5	0	loss_D	0.5	0.5	False	True
+pool derivatives and all boundary terms	True	5	0	import_H	0	0	False	True
+plus total label only	True	5	0	synthesis	4	4	False	True
+plus total label only	True	5	0	recycling	0	NA	True	False
+plus total label only	True	5	0	oxidation	1	NA	True	False
+plus total label only	True	5	0	loss_H	1	1	False	True
+plus total label only	True	5	0	loss_D	0.5	0.5	False	True
+plus total label only	True	5	0	import_H	0	0	False	True
+plus separate labels, equal fractions	True	5	0	synthesis	4	4	False	True
+plus separate labels, equal fractions	True	5	0	recycling	0	NA	True	False
+plus separate labels, equal fractions	True	5	0	oxidation	1	NA	True	False
+plus separate labels, equal fractions	True	5	0	loss_H	1	1	False	True
+plus separate labels, equal fractions	True	5	0	loss_D	0.5	0.5	False	True
+plus separate labels, equal fractions	True	5	0	import_H	0	0	False	True
+plus separate labels, distinct fractions	True	6	0	synthesis	4	4	False	True
+plus separate labels, distinct fractions	True	6	0	recycling	3	3	False	True
+plus separate labels, distinct fractions	True	6	0	oxidation	4	4	False	True
+plus separate labels, distinct fractions	True	6	0	loss_H	1	1	False	True
+plus separate labels, distinct fractions	True	6	0	loss_D	0.5	0.5	False	True
+plus separate labels, distinct fractions	True	6	0	import_H	0	0	False	True
+distinct fractions with measurement bands	True	6	0.01	synthesis	3.98	4.02	False	False
+distinct fractions with measurement bands	True	6	0.01	recycling	2.94	3.06	False	False
+distinct fractions with measurement bands	True	6	0.01	oxidation	3.95	4.05	False	False
+distinct fractions with measurement bands	True	6	0.01	loss_H	1	1	False	True
+distinct fractions with measurement bands	True	6	0.01	loss_D	0.5	0.5	False	True
+distinct fractions with measurement bands	True	6	0.01	import_H	0	0	False	True
+similar fractions with same bands	True	6	0.01	synthesis	3.98	4.02	False	False
+similar fractions with same bands	True	6	0.01	recycling	0	10.5	False	False
+similar fractions with same bands	True	6	0.01	oxidation	0.992	11.49	False	False
+similar fractions with same bands	True	6	0.01	loss_H	1	1	False	True
+similar fractions with same bands	True	6	0.01	loss_D	0.5	0.5	False	True
+similar fractions with same bands	True	6	0.01	import_H	0	0	False	True
+both labels, unknown losses and import	True	4	0	synthesis	3.66666667	NA	True	False
+both labels, unknown losses and import	True	4	0	recycling	0	3.5	False	False
+both labels, unknown losses and import	True	4	0	oxidation	4	4	False	True
+both labels, unknown losses and import	True	4	0	loss_H	0	NA	True	False
+both labels, unknown losses and import	True	4	0	loss_D	0	3.5	False	False
+both labels, unknown losses and import	True	4	0	import_H	0	NA	True	False
+independent oxidation and all boundary terms	True	6	0	synthesis	4	4	False	True
+independent oxidation and all boundary terms	True	6	0	recycling	3	3	False	True
+independent oxidation and all boundary terms	True	6	0	oxidation	4	4	False	True
+independent oxidation and all boundary terms	True	6	0	loss_H	1	1	False	True
+independent oxidation and all boundary terms	True	6	0	loss_D	0.5	0.5	False	True
+independent oxidation and all boundary terms	True	6	0	import_H	0	0	False	True

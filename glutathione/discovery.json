@@ -1,0 +1,1871 @@
+{
+  "date_utc": "2026-12-29",
+  "service": "GitHub",
+  "scope": "Selected repository and code searches during this analysis. Caps, changing indices, retrieval limits, duplicates and human judgments about relevance prevent a systematic denominator. Returned counts reflect search results collected, without checking eligibility. This log omits prior searches and manual navigation.",
+  "calls": 266,
+  "distinct_strings": 261,
+  "queries": [
+    {
+      "round": "A",
+      "query": "\"glutathione synthesis\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione recycling\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione reductase\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 21
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione reductase\" \"endometrioma\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 6
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione synthetase\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "A",
+      "query": "\"GCLC\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 11
+    },
+    {
+      "round": "A",
+      "query": "\"GCLM\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 6
+    },
+    {
+      "round": "A",
+      "query": "\"GSH/GSSG\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 27
+    },
+    {
+      "round": "A",
+      "query": "\"GSH:GSSG\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 4
+    },
+    {
+      "round": "A",
+      "query": "\"GSSG\" \"endometriotic stromal\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 2
+    },
+    {
+      "round": "A",
+      "query": "\"endometriotic\" \"metabolic flux\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 11
+    },
+    {
+      "round": "A",
+      "query": "\"endometriotic\" \"isotope tracing\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "A",
+      "query": "\"endometriotic\" \"glutathione metabolism\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 15
+    },
+    {
+      "round": "A",
+      "query": "\"endometriotic\" \"glutathione peroxidase\" \"reductase\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 18
+    },
+    {
+      "round": "A",
+      "query": "\"reduced glutathione\" \"endometriotic cells\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 4
+    },
+    {
+      "round": "A",
+      "query": "\"GSH synthesis\" \"endometrial stromal\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 7
+    },
+    {
+      "round": "A",
+      "query": "\"endometrial stromal\" \"GSSG\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 11
+    },
+    {
+      "round": "A",
+      "query": "\"endometrial epithelial\" \"GSSG\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 14
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione\" \"12Z cells\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 5
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione\" \"endometriotic epithelial cells\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 2
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione\" \"ectopic endometrial epithelial\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "A",
+      "query": "\"GSR\" \"endometriotic stromal cells\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "A",
+      "query": "\"GSE247695\" \"glutathione\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 3
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione\" \"ovarian endometrioma\" \"metabolomics\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 8
+    },
+    {
+      "round": "A",
+      "query": "\"de novo glutathione\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "A",
+      "query": "\"endometriosis\" \"glutathione regeneration\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione reductase activity\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 24
+    },
+    {
+      "round": "A",
+      "query": "\"glutamate-cysteine ligase\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 4
+    },
+    {
+      "round": "A",
+      "query": "\"endometrial stromal\" \"glutathione reductase\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "A",
+      "query": "\"granulosa\" \"glutathione flux\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "A",
+      "query": "\"human granulosa\" \"glutathione reductase\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 4
+    },
+    {
+      "round": "A",
+      "query": "\"granulosa cells\" \"glutathione synthesis\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 18
+    },
+    {
+      "round": "A",
+      "query": "\"endometriotic\" \"13C\" \"glutathione\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 29
+    },
+    {
+      "round": "A",
+      "query": "\"GSH\" \"endometriotic epithelial\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 6
+    },
+    {
+      "round": "A",
+      "query": "\"endometriosis\" \"glutathione flux\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "A",
+      "query": "\"endometriosis\" \"glutathione\" \"stable isotope\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "A",
+      "query": "\"ovarian follicle\" \"glutathione synthesis rate\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione synthesis\" \"endometrial cells\" \"human\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 8
+    },
+    {
+      "round": "A",
+      "query": "\"GSSG\" \"endometriomas\" \"ovarian cortex\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "A",
+      "query": "\"glutathione\" \"ectopic endometrium\" \"reductase\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 8
+    },
+    {
+      "round": "B",
+      "query": "GSE179640 in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 27
+    },
+    {
+      "round": "B",
+      "query": "GSE213216 in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 19
+    },
+    {
+      "round": "B",
+      "query": "GSE247695 in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 2
+    },
+    {
+      "round": "B",
+      "query": "\"endometriosis\" \"pseudobulk\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 17
+    },
+    {
+      "round": "B",
+      "query": "endometriosis \"single-cell\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 80
+    },
+    {
+      "round": "B",
+      "query": "endometrioma \"counts\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 17
+    },
+    {
+      "round": "B",
+      "query": "endometriosis scRNA-seq \"data\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 51
+    },
+    {
+      "round": "B",
+      "query": "endometriosis atlas tissue in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 62
+    },
+    {
+      "round": "B",
+      "query": "endometriosis metabolomics in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 9
+    },
+    {
+      "round": "B",
+      "query": "endometriosis proteomics in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 44
+    },
+    {
+      "round": "B",
+      "query": "human \"endometrial epithelial cells\" transcriptome in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 0
+    },
+    {
+      "round": "B",
+      "query": "endometrial organoids RNAseq in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 2
+    },
+    {
+      "round": "B",
+      "query": "\"human endometrial cell atlas\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 15
+    },
+    {
+      "round": "B",
+      "query": "\"human ovary\" \"atlas\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 15
+    },
+    {
+      "round": "B",
+      "query": "\"granulosa\" human metabolism in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 8
+    },
+    {
+      "round": "B",
+      "query": "\"healthy\" \"granulosa cells\" human in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 8
+    },
+    {
+      "round": "B",
+      "query": "\"glutathione\" \"depmap\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 7
+    },
+    {
+      "round": "B",
+      "query": "glutathione human metabolomics \"cell lines\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 4
+    },
+    {
+      "round": "B",
+      "query": "\"glutathione synthesis\" flux in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 6
+    },
+    {
+      "round": "B",
+      "query": "\"glutathione flux\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 0
+    },
+    {
+      "round": "B",
+      "query": "\"glutathione recycling\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 1
+    },
+    {
+      "round": "B",
+      "query": "\"GSH\" \"GSSG\" isotope tracing in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 2
+    },
+    {
+      "round": "B",
+      "query": "\"cell line\" \"metabolites\" CCLE data in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 79
+    },
+    {
+      "round": "B",
+      "query": "\"ferroptosis\" \"GCLC\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 7
+    },
+    {
+      "round": "B",
+      "query": "\"DepMap\" \"CRISPRGeneEffect\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 80
+    },
+    {
+      "round": "B",
+      "query": "\"CCLE_metabolomics\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 15
+    },
+    {
+      "round": "B",
+      "query": "\"depmap\" \"GSR\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 3
+    },
+    {
+      "round": "B",
+      "query": "\"glutathione\" \"cancer cell lines\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 8
+    },
+    {
+      "round": "B",
+      "query": "\"ferroptosis\" \"cysteine\" metabolism in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 12
+    },
+    {
+      "round": "B",
+      "query": "\"ovarian\" \"endometrial\" bulk endometriosis in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 12
+    },
+    {
+      "round": "B",
+      "query": "\"endometriosis\" ferroptosis in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 10
+    },
+    {
+      "round": "B",
+      "query": "\"endometrial\" epithelial single cell in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 80
+    },
+    {
+      "round": "B",
+      "query": "\"endometrial\" \"organoids\" rna-seq in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 64
+    },
+    {
+      "round": "B",
+      "query": "\"endometriotic stromal cells\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 2
+    },
+    {
+      "round": "B",
+      "query": "\"GSE263897\" in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 2
+    },
+    {
+      "round": "B",
+      "query": "\"endometriosis\" metabolome in:readme",
+      "method": "repo",
+      "cap": 80,
+      "returned": 3
+    },
+    {
+      "round": "C",
+      "query": "filename:CCLE_metabolomics_20190502.csv",
+      "method": "code",
+      "cap": 35,
+      "returned": 1
+    },
+    {
+      "round": "C",
+      "query": "filename:CCLE_metabolomics_20190502",
+      "method": "code",
+      "cap": 35,
+      "returned": 1
+    },
+    {
+      "round": "C",
+      "query": "filename:CCLE_metabolomics",
+      "method": "code",
+      "cap": 35,
+      "returned": 3
+    },
+    {
+      "round": "C",
+      "query": "filename:CRISPRGeneEffect",
+      "method": "code",
+      "cap": 35,
+      "returned": 18
+    },
+    {
+      "round": "C",
+      "query": "filename:CRISPRGeneEffect.csv.gz",
+      "method": "code",
+      "cap": 35,
+      "returned": 0
+    },
+    {
+      "round": "C",
+      "query": "filename:gene_effect.csv",
+      "method": "code",
+      "cap": 35,
+      "returned": 7
+    },
+    {
+      "round": "C",
+      "query": "filename:OmicsExpressionTPMLogp1HumanProteinCodingGenes",
+      "method": "code",
+      "cap": 35,
+      "returned": 3
+    },
+    {
+      "round": "C",
+      "query": "filename:CCLE_expression",
+      "method": "code",
+      "cap": 35,
+      "returned": 23
+    },
+    {
+      "round": "C",
+      "query": "filename:Achilles_gene_effect",
+      "method": "code",
+      "cap": 35,
+      "returned": 3
+    },
+    {
+      "round": "C",
+      "query": "filename:DepMapExpression",
+      "method": "code",
+      "cap": 35,
+      "returned": 4
+    },
+    {
+      "round": "C",
+      "query": "\"ACH-000001\" \"glutathione\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 35
+    },
+    {
+      "round": "C",
+      "query": "\"ACH-000001\" \"GCLC\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 35
+    },
+    {
+      "round": "C",
+      "query": "\"ACH-000001\" \"GSS\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 35
+    },
+    {
+      "round": "C",
+      "query": "\"GCLC (2729)\" \"GSS (2937)\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 25
+    },
+    {
+      "round": "C",
+      "query": "\"GCLC\" \"GSR\" \"GSS\" \"ACH-000001\" extension:csv",
+      "method": "code",
+      "cap": 35,
+      "returned": 0
+    },
+    {
+      "round": "C",
+      "query": "\"glutathione\" \"GSSG\" \"A549_LUNG\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 0
+    },
+    {
+      "round": "C",
+      "query": "\"glutathione\" \"SNU\" \"CCLE\" extension:csv",
+      "method": "code",
+      "cap": 35,
+      "returned": 35
+    },
+    {
+      "round": "C",
+      "query": "\"GCLC\" \"GSR\" \"GSS\" \"A549_LUNG\" extension:tsv",
+      "method": "code",
+      "cap": 35,
+      "returned": 0
+    },
+    {
+      "round": "C",
+      "query": "\"CCLE_metabolomics_20190502.csv\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 35
+    },
+    {
+      "round": "C",
+      "query": "\"CCLE_metabolomics\" \"glutathione\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 11
+    },
+    {
+      "round": "C",
+      "query": "\"GSH\" \"DepMap\" \"GSSG\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 35
+    },
+    {
+      "round": "C",
+      "query": "\"ACH-000001\" \"GSR\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 16
+    },
+    {
+      "round": "C",
+      "query": "\"RSL3\" \"erastin\" \"CCLE\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 34
+    },
+    {
+      "round": "C",
+      "query": "\"CCLE\" \"glutathione\" \"proteomics\"",
+      "method": "code",
+      "cap": 35,
+      "returned": 35
+    },
+    {
+      "round": "D",
+      "query": "\"10.1016/j.freeradbiomed.2017.04.362\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "D",
+      "query": "\"28457937\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "D",
+      "query": "\"Glutamate Cysteine Ligase\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "D",
+      "query": "\"glutamate-cysteine ligase\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 4
+    },
+    {
+      "round": "D",
+      "query": "\"gamma-glutamylcysteine\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "D",
+      "query": "\"GCL\" \"ectopic endometria\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "D",
+      "query": "\"glutathione synthesis\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 13
+    },
+    {
+      "round": "D",
+      "query": "\"GSH\" \"endometriotic stromal\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 20
+    },
+    {
+      "round": "D",
+      "query": "\"glutathione reductase\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 21
+    },
+    {
+      "round": "D",
+      "query": "\"GSH\" \"endometriotic epithelial\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 6
+    },
+    {
+      "round": "D",
+      "query": "\"GSH\" \"endometriosis\" \"granulosa\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "D",
+      "query": "\"GSSG\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "D",
+      "query": "\"glutathione recycling\" \"endometrial\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 3
+    },
+    {
+      "round": "D",
+      "query": "\"GCLC\" \"endometriotic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 11
+    },
+    {
+      "round": "D",
+      "query": "\"GSH\" \"EESCs\" \"ferroptosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 3
+    },
+    {
+      "round": "D",
+      "query": "\"ferroptosis\" \"GSR\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 25
+    },
+    {
+      "round": "D",
+      "query": "\"GSS\" \"endometrioma\" \"GCLC\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 2
+    },
+    {
+      "round": "D",
+      "query": "\"GSH\" \"endometrioma\" \"GSSG\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 9
+    },
+    {
+      "round": "D",
+      "query": "\"GCLC\" \"endometrioma\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 8
+    },
+    {
+      "round": "D",
+      "query": "\"glutathione synthesis\" \"eutopic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "D",
+      "query": "\"GSH\" \"eutopic\" \"ectopic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "D",
+      "query": "\"stable isotope\" \"glutathione\" \"granulosa cells\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 26
+    },
+    {
+      "round": "D",
+      "query": "\"endometrium\" \"glutathione turnover\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "D",
+      "query": "\"endometrium\" \"glutathione synthesis\" \"isotope\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 10
+    },
+    {
+      "round": "D",
+      "query": "\"endometrial\" \"iron\" \"ferroptosis\" \"GSH\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "D",
+      "query": "\"endometriosis\" \"GSH/GSSG\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 27
+    },
+    {
+      "round": "D",
+      "query": "\"endometriotic\" \"isotope tracing\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "D",
+      "query": "\"glutathione\" \"epithelial\" \"ovarian endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 23
+    },
+    {
+      "round": "D",
+      "query": "\"ectopic stromal cells\" \"glutathione\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 5
+    },
+    {
+      "round": "D",
+      "query": "\"glutathione\" \"stromal cells\" \"endometriosis\" \"ferroptosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "E",
+      "query": "\"CCLE\" \"proteomics\" \"Gygi\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 18
+    },
+    {
+      "round": "E",
+      "query": "\"CCLE\" \"proteome\" \"Nusinow\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 4
+    },
+    {
+      "round": "E",
+      "query": "\"protein_quant_current_normalized\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 10
+    },
+    {
+      "round": "E",
+      "query": "\"ProCan\" \"proteomics\" \"CCLE\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 10
+    },
+    {
+      "round": "E",
+      "query": "\"Ovary\" \"endometriosis\" \"proteomics\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 5
+    },
+    {
+      "round": "E",
+      "query": "\"endometriosis\" \"endometrium\" protein expression in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 26
+    },
+    {
+      "round": "E",
+      "query": "\"endometriotic lesions\" \"proteomic\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 0
+    },
+    {
+      "round": "E",
+      "query": "\"endometriosis\" \"LC-MS\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 1
+    },
+    {
+      "round": "E",
+      "query": "\"human\" \"follicular fluid\" glutathione in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 0
+    },
+    {
+      "round": "E",
+      "query": "\"ovarian\" \"follicle\" \"glutathione\" \"proteomics\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 1
+    },
+    {
+      "round": "E",
+      "query": "\"endometriosis\" \"stromal cells\" \"GSE\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 1
+    },
+    {
+      "round": "E",
+      "query": "\"endometriosis\" \"epithelial cells\" \"GSE\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 1
+    },
+    {
+      "round": "E",
+      "query": "\"Glutathione\" \"human\" \"recycling\" \"flux\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 38
+    },
+    {
+      "round": "E",
+      "query": "\"GSH\" \"isotope\" \"human cells\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 1
+    },
+    {
+      "round": "E",
+      "query": "\"GSH\" \"GSSG\" \"NADPH\" metabolic flux in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 3
+    },
+    {
+      "round": "E",
+      "query": "\"glutathione\" \"recycled\" \"metabolic\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 18
+    },
+    {
+      "round": "E",
+      "query": "\"emPAI\" \"endometriosis\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 0
+    },
+    {
+      "round": "E",
+      "query": "\"endometriosis\" \"organoid\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 27
+    },
+    {
+      "round": "E",
+      "query": "\"endometriosis\" \"pseudobulk\" \"stromal\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 10
+    },
+    {
+      "round": "E",
+      "query": "\"GSE87809\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 0
+    },
+    {
+      "round": "E",
+      "query": "\"GSE31515\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 0
+    },
+    {
+      "round": "E",
+      "query": "\"GSE247695\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 2
+    },
+    {
+      "round": "E",
+      "query": "\"12Z\" \"endometriosis\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 0
+    },
+    {
+      "round": "E",
+      "query": "\"GSE214411\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 8
+    },
+    {
+      "round": "E",
+      "query": "\"glutathione\" \"proteomics\" \"endometrium\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 0
+    },
+    {
+      "round": "E",
+      "query": "\"endometriosis\" \"redox\" in:readme",
+      "method": "repo",
+      "cap": 60,
+      "returned": 7
+    },
+    {
+      "round": "F",
+      "query": "\"PMC2708809\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "F",
+      "query": "\"10.2353/ajpath.2009.080804\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 2
+    },
+    {
+      "round": "F",
+      "query": "\"19498006\" \"Ngô\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "F",
+      "query": "\"endometriotic cells\" \"catalase\" \"glutathione\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 7
+    },
+    {
+      "round": "F",
+      "query": "\"endometriotic\" \"detoxification\" \"SOD\" GSH",
+      "method": "code",
+      "cap": 40,
+      "returned": 35
+    },
+    {
+      "round": "F",
+      "query": "\"Reactive oxygen species controls endometriosis progression\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 3
+    },
+    {
+      "round": "F",
+      "query": "\"28457937\" \"Marcellin\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "F",
+      "query": "\"Alteration of Nrf2\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "F",
+      "query": "\"23994512\" \"endometriosis\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 33
+    },
+    {
+      "round": "F",
+      "query": "\"glutathione reductase\" \"eutopic\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 2
+    },
+    {
+      "round": "F",
+      "query": "\"glutathione reductase\" \"endometriosis\" \"ovarian\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "F",
+      "query": "\"endometrioma\" \"NAC\" \"GSH\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "F",
+      "query": "\"endometrium\" \"GSH\" \"endometriosis\" \"epithelial\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "F",
+      "query": "\"ferroptosis\" \"stromal cells\" \"endometriosis\" \"GPX4\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "F",
+      "query": "\"human endometriotic\" \"metabolomics\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 7
+    },
+    {
+      "round": "F",
+      "query": "\"Endometriosis\" \"isotope tracing\" \"cells\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 18
+    },
+    {
+      "round": "F",
+      "query": "\"GSE179640\" \"counts\" \"matrix\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 23
+    },
+    {
+      "round": "F",
+      "query": "\"GSE213216\" \"pseudobulk\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 9
+    },
+    {
+      "round": "F",
+      "query": "\"GSE179640\" \"pseudobulk\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 3
+    },
+    {
+      "round": "F",
+      "query": "\"GSE263897\" \"glutathione\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "F",
+      "query": "\"GSE247695\" \"count\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 15
+    },
+    {
+      "round": "F",
+      "query": "\"GSE87809\" \"GSH\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "F",
+      "query": "filename:GSE179640",
+      "method": "code",
+      "cap": 40,
+      "returned": 3
+    },
+    {
+      "round": "F",
+      "query": "filename:GSE213216",
+      "method": "code",
+      "cap": 40,
+      "returned": 5
+    },
+    {
+      "round": "F",
+      "query": "filename:endometriosis extension:h5ad",
+      "method": "code",
+      "cap": 40,
+      "returned": 0
+    },
+    {
+      "round": "F",
+      "query": "\"E-MTAB-14039\" \"pseudobulk\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 1
+    },
+    {
+      "round": "F",
+      "query": "\"ectopic\" \"eutopic\" \"GSR\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 3
+    },
+    {
+      "round": "F",
+      "query": "\"endometriosis\" \"erythrocyte\" \"glutathione\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "F",
+      "query": "\"endometriosis\" \"isozyme\" \"glutathione\"",
+      "method": "code",
+      "cap": 40,
+      "returned": 40
+    },
+    {
+      "round": "G",
+      "query": "\"GSSG\" \"isotopologue\" \"GSH\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"GSSG\" \"M+3\" extension:csv",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione\" \"M+3\" \"tracing\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione\" \"M+4\" \"cysteine\" \"tracing\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 25
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione reduced\" \"13C\" extension:csv",
+      "method": "code",
+      "cap": 32,
+      "returned": 18
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione\" \"isotope\" \"time course\" \"cell lines\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSH synthesis rate\" \"glutathione\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 28
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione synthesis\" \"flux\" \"cysteine\" \"human\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione synthesis\" \"fractional\" \"healthy\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"fractional synthesis rate\" \"GSH\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 25
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"pulse-chase\" \"metabolomics\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione\" \"GSSG\" \"isotope tracing\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione\" \"turnover\" \"human erythrocytes\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione\" \"recycling flux\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 20
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"GSSG\" \"isotope labeling\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"GSSG\" \"isotopologues\" \"cancer\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"GSSG\" \"healthy\" \"erythrocytes\" metabolic model",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione\" \"M+2\" \"GSSG\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"endometriosis\" \"fractional synthesis rate\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 11
+    },
+    {
+      "round": "G",
+      "query": "\"glutathione\" \"human\" \"buthionine\" \"time course\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"GSSG\" \"cystine\" \"mass spectrometry\" human data",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"GSSG\" \"glutathione reductase activity\" \"human\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"recovery\" \"GSH\" \"glutathione synthesis\" \"cells\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"ferroptosis\" \"timecourse\" \"erastin\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 4
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"flux\" \"endometrium\" \"isotope\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSSG\" \"reduction rate\" \"glutathione\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"labeling\" \"M+4\" \"cysteine\"",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "filename:glutathione extension:csv",
+      "method": "code",
+      "cap": 32,
+      "returned": 32
+    },
+    {
+      "round": "G",
+      "query": "filename:GSSG extension:xlsx",
+      "method": "code",
+      "cap": 32,
+      "returned": 0
+    },
+    {
+      "round": "G",
+      "query": "\"GSH\" \"GSSG\" \"time course\" extension:tsv",
+      "method": "code",
+      "cap": 32,
+      "returned": 1
+    },
+    {
+      "round": "H",
+      "query": "\"GSE105764\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 0
+    },
+    {
+      "round": "H",
+      "query": "\"GSE141549\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 13
+    },
+    {
+      "round": "H",
+      "query": "\"GSE86534\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 0
+    },
+    {
+      "round": "H",
+      "query": "\"GSE37837\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 1
+    },
+    {
+      "round": "H",
+      "query": "\"GSE25628\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 16
+    },
+    {
+      "round": "H",
+      "query": "\"GSE7305\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 19
+    },
+    {
+      "round": "H",
+      "query": "\"GSE11691\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 3
+    },
+    {
+      "round": "H",
+      "query": "\"GSE135485\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 7
+    },
+    {
+      "round": "H",
+      "query": "\"GSE266265\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 3
+    },
+    {
+      "round": "H",
+      "query": "\"GSE23339\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 2
+    },
+    {
+      "round": "H",
+      "query": "\"GSE51981\" endometriosis expression in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 15
+    },
+    {
+      "round": "H",
+      "query": "\"GSE6364\" expression in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 8
+    },
+    {
+      "round": "H",
+      "query": "\"GSE141549\" \"peritoneal\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 4
+    },
+    {
+      "round": "H",
+      "query": "\"GSE179640\" \"epi\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 0
+    },
+    {
+      "round": "H",
+      "query": "\"GSE213216\" \"epithelial\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 3
+    },
+    {
+      "round": "H",
+      "query": "\"GSE213216\" \"ovarian\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 5
+    },
+    {
+      "round": "H",
+      "query": "\"GSE31515\" OR \"GSE31516\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 0
+    },
+    {
+      "round": "H",
+      "query": "\"ectopic endometrium\" \"GSE\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 0
+    },
+    {
+      "round": "H",
+      "query": "\"endometrial stromal cells\" \"microarray\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 0
+    },
+    {
+      "round": "H",
+      "query": "\"menstrual cycle\" \"endometrium\" \"HECA\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 1
+    },
+    {
+      "round": "H",
+      "query": "\"endometriosis\" \"ribosome\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 8
+    },
+    {
+      "round": "H",
+      "query": "\"Endometriosis\" \"mass spectrometry\" ovary in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 2
+    },
+    {
+      "round": "H",
+      "query": "\"endometriosis\" \"metabolite\" endometrium in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 4
+    },
+    {
+      "round": "H",
+      "query": "\"cumulus cells\" \"endometriosis\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 0
+    },
+    {
+      "round": "H",
+      "query": "\"endometriosis\" \"granulosa cells\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 4
+    },
+    {
+      "round": "H",
+      "query": "\"endometriosis\" \"organoids\" transcriptomics in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 13
+    },
+    {
+      "round": "H",
+      "query": "\"endometriosis\" \"12Z\" \"ferroptosis\" in:readme",
+      "method": "repo",
+      "cap": 55,
+      "returned": 0
+    },
+    {
+      "round": "I",
+      "query": "\"GSE192636\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 3
+    },
+    {
+      "round": "I",
+      "query": "\"GSE218980\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 0
+    },
+    {
+      "round": "I",
+      "query": "\"GSE205494\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 5
+    },
+    {
+      "round": "I",
+      "query": "\"GSE205579\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 3
+    },
+    {
+      "round": "I",
+      "query": "\"GSE276193\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 1
+    },
+    {
+      "round": "I",
+      "query": "\"GSE304488\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 3
+    },
+    {
+      "round": "I",
+      "query": "\"GSE171507\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 7
+    },
+    {
+      "round": "I",
+      "query": "\"GSE315857\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 34
+    },
+    {
+      "round": "I",
+      "query": "\"GSE138518\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 34
+    },
+    {
+      "round": "I",
+      "query": "\"GSE168404\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 20
+    },
+    {
+      "round": "I",
+      "query": "\"GSE286918\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 4
+    },
+    {
+      "round": "I",
+      "query": "\"GSE130664\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 34
+    },
+    {
+      "round": "I",
+      "query": "\"granulosa cells in ovarian endometriosis\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 1
+    },
+    {
+      "round": "I",
+      "query": "\"mRNAs\" \"granulosa\" \"tubal factor infertility\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 3
+    },
+    {
+      "round": "I",
+      "query": "\"iron-overloaded follicular fluid\" \"ferroptosis\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 7
+    },
+    {
+      "round": "I",
+      "query": "\"granulosa\" \"ferroptosis\" \"ovarian endometriosis\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 22
+    },
+    {
+      "round": "I",
+      "query": "\"GSE192636_mRNA\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 0
+    },
+    {
+      "round": "I",
+      "query": "\"GSE192636\" \"tubal\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 2
+    },
+    {
+      "round": "I",
+      "query": "\"endometriosis\" \"GSR\" \"granulosa\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 34
+    },
+    {
+      "round": "I",
+      "query": "\"glutathione synthesis\" \"mural granulosa\" human",
+      "method": "code",
+      "cap": 34,
+      "returned": 0
+    },
+    {
+      "round": "I",
+      "query": "\"GSSG\" \"cumulus\" \"endometriosis\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 34
+    },
+    {
+      "round": "I",
+      "query": "\"endometriosis-associated infertility\" \"granulosa cell ferroptosis\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 2
+    },
+    {
+      "round": "I",
+      "query": "\"endometrial stromal cells\" \"decidualization\" \"ferroptosis\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 28
+    },
+    {
+      "round": "I",
+      "query": "\"granulosa\" \"Homo sapiens\" \"endometriosis\" \"GSM\"",
+      "method": "code",
+      "cap": 34,
+      "returned": 20
+    }
+  ]
+}

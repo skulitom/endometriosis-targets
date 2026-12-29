@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Glutathione in endometriosis · Human evidence</title>
+<style>
+:root{--bg:#faf9f5;--paper:#fff;--ink:#142d34;--soft:#435e64;--rule:#c6d4d1;--teal:#00645e;--blue:#395c9a;--sand:#f5ede3;--rust:#92451d;--mint:#e4f2ec;--shade:#edf1f1;--hero:#12383e;--heroink:#f7faf8;--herosoft:#cae5e2;--accent:#a1e0cf}
+@media(prefers-color-scheme:dark){:root{--bg:#101d23;--paper:#172b32;--ink:#edf7f6;--soft:#b9d0d1;--rule:#446165;--teal:#85daca;--blue:#b7ceff;--sand:#3d3027;--rust:#ffc294;--mint:#1b3938;--shade:#273a41;--hero:#0d3137;--herosoft:#d2ebe6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.58;overflow-wrap:anywhere}
+h1,h2,h3,p,figure,fieldset{margin:0}
+h1,h2,h3{font-family:Georgia,"Noto Serif",serif;line-height:1.12;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.1rem,4.6vw,3.65rem);letter-spacing:-.037em;max-width:815px}
+h2{font-size:clamp(1.65rem,3.2vw,2.45rem);letter-spacing:-.025em;margin:.35rem 0 1rem}
+h3{font-size:1.32rem;line-height:1.26;letter-spacing:-.012em}
+p+p{margin-top:.75rem}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:.21em}
+a:hover{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.wrap{max-width:1056px;margin:auto;padding-inline:clamp(18px,5vw,50px)}
+.rail,.flow,.key,.axis,.metricrow,.eyebrow,.sourcebar,.linkrow{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.rail,.sourcebar,.axis,.metricrow,.linkrow{justify-content:space-between}
+.brand,.kicker,.eyebrow,.label,.index{font-weight:680;font-size:.77rem;letter-spacing:.094em;text-transform:uppercase;color:var(--teal);line-height:1.45}
+.rail{padding-block:1.1rem;font-size:.89rem}
+.rail a{font-weight:600;text-decoration:none}
+nav{display:flex;gap:1.3rem;flex-wrap:wrap}
+.hero{background:var(--hero);color:var(--heroink)}
+.hero .wrap{padding-block:clamp(30px,4.3vw,52px)}
+.eyebrow{color:var(--accent);margin-bottom:.9rem}
+.eyebrow i{width:1.6rem;border-top:1px solid}
+.hero p{font-size:clamp(1.04rem,1.65vw,1.22rem);max-width:796px;margin-top:1.1rem;line-height:1.52;color:var(--herosoft)}
+.hero strong{color:var(--heroink)}
+main{padding-block:2.4rem}
+section+section{margin-top:3.25rem;padding-top:2.5rem;border-top:1px solid var(--rule)}
+section{scroll-margin-top:1rem}
+.lede{max-width:800px;color:var(--soft);margin-bottom:1.35rem}
+.slab{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:clamp(15px,3vw,30px)}
+.feature{border-top:4px solid var(--teal)}
+.controls{display:grid;grid-template-columns:1.25fr 1fr;gap:1rem;margin-bottom:1rem}
+label{display:block;min-width:0;font-weight:630;font-size:.93rem}
+select{display:block;color:var(--ink);font:inherit;font-weight:470;font-size:1rem;line-height:1.3;max-width:100%;width:100%;min-height:46px;border-radius:6px;background:var(--paper);border:1px solid var(--soft);padding:.5rem 1.15rem .5rem .65rem;margin-top:.35rem;text-overflow:ellipsis}
+.muted,figcaption,.small,.data-label{font-size:.89rem;color:var(--soft)}
+.note{background:var(--mint);border-radius:7px;padding:.9rem 1.1rem;font-size:.94rem}
+.caution{background:var(--sand);color:var(--rust)}
+.between{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.2rem}
+.between p,.pair p{margin-top:.6rem}
+.between b,.num,.measure,.data-label,td{font-variant-numeric:tabular-nums}
+.sourcebar{align-items:baseline;margin-bottom:1.2rem;gap:.35rem}
+.sourcebar span{flex:1 1 440px}
+.sourcebar a{font-weight:630}
+.num{font-weight:670}
+.key{gap:1.1rem;font-size:.9rem;color:var(--soft)}
+.key span{display:flex;align-items:center;gap:.45rem}
+i.swatch{display:inline-block;width:11px;height:11px;background:var(--teal);border-radius:50%}
+i.swatch.b{background:var(--blue);border-radius:1px}
+.stripes{margin:1.3rem 0}
+.stripe{display:grid;grid-template-columns:minmax(120px, .88fr) minmax(150px,2fr) minmax(62px,.38fr) minmax(75px,.5fr);align-items:center;column-gap:1rem;padding-block:1rem;border-bottom:1px solid var(--rule)}
+.stripe:first-child{border-top:1px solid var(--rule)}
+.groupname{font-weight:660;line-height:1.3}
+.groupname small{display:block;margin-top:.25rem;color:var(--soft);font-size:.83rem;font-weight:440}
+.marks,.figures{display:grid;gap:.25rem}
+.figures{text-align:right;line-height:1.5}
+.figures span:first-child,.pcolor{color:var(--teal)}
+.figures span:nth-child(2),.rcolor{color:var(--blue)}
+.track{position:relative;height:1.5rem;display:block;background:var(--shade);border-radius:3px}
+.track:before,.scale:before{content:"";position:absolute;inset:0 50% 0 auto;width:1px;background:var(--soft)}
+.stem{position:absolute;top:calc(50% - 1px);height:2px;background:var(--teal)}
+.mark{position:absolute;top:50%;width:12px;height:12px;border-radius:12px;transform:translate(-50%,-50%);background:var(--teal)}
+.track.r .mark,.track.r .stem{background:var(--blue);border-radius:0}
+.ratio{line-height:1.15;text-align:right;font-variant-numeric:tabular-nums;font-size:1.22rem;font-weight:650}
+.ratio span{display:block;color:var(--soft);font-weight:480;font-size:.79rem;margin-bottom:.28rem}
+.stripe.scalegrid{border:0;margin:0;padding-bottom:0;padding-top:.55rem}
+.scale{grid-column:2;display:flex;justify-content:space-between;font-size:.8rem;color:var(--soft)}
+.scale:before{display:none}
+.scale>span{width:33%;text-align:center}
+.scale span:first-child{text-align:left}
+.scale span:last-child{text-align:right}
+details{margin-top:1rem}
+summary{cursor:pointer;font-weight:620;color:var(--teal);padding-block:.4rem}
+details>p{margin:.6rem 0}
+.tablewrap{max-width:100%;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem;text-align:right}
+td,th{padding:.6rem .45rem;border-bottom:1px solid var(--rule)}
+thead{font-size:.82rem;color:var(--soft)}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+caption{text-align:left;font-size:.86rem;color:var(--soft);padding:.5rem 0}
+.subtle{margin-top:1.15rem}
+.sectiontext{margin-block:1.25rem}
+#timechart svg{display:block;width:100%;overflow:visible}
+.timehead{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.timehead p{margin:0}
+.fitcontrols{display:grid;gap:1rem;grid-template-columns:1.4fr 1fr 1fr;margin-bottom:1rem}
+.fit{padding:1rem 0;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.fithead{font-weight:650}
+.fit .metricrow{gap:.45rem}
+.fit .small{margin-bottom:.6rem}
+.fit b{display:inline-block;text-align:right}
+.metricrow{font-size:.94rem}
+.metricrow+.metricrow{margin-top:.2rem}
+.equation{font-family:ui-monospace,monospace;padding:1rem 0;font-size:.95rem}
+.example{margin-block:1.1rem}
+.readouts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-bottom:1rem}
+.measure{display:block;margin-top:.2rem;font-size:1.7rem;line-height:1.2;color:var(--teal);font-weight:610}
+.obs{padding-top:1rem;border-top:1px solid var(--rule)}
+.obs p{margin:.4rem 0}
+.cite{font-size:.89rem}
+.records article{border-top:1px solid var(--rule);margin-top:1.1rem;padding:1rem 0 0}
+.records article p{line-height:1.52;margin:.45rem 0 0;font-size:.94rem}
+.records article a{font-weight:650}
+.records .small{font-weight:480}
+footer{border-top:1px solid var(--rule);margin-top:2rem;padding:1.55rem 0 3.1rem;font-size:.87rem;color:var(--soft)}
+footer .linkrow{margin-top:.85rem}
+@media(max-width:720px){
+ .between{grid-template-columns:minmax(0,1fr);gap:1.25rem}.controls,.fitcontrols{grid-template-columns:minmax(0,1fr);gap:.76rem}
+ .stripe{grid-template-columns:minmax(0,1fr) 4rem;gap:.6rem}.groupname{grid-column:1;grid-row:1}.marks{grid-column:1;grid-row:2}.figures{grid-column:2;grid-row:2}.ratio{grid-column:2;grid-row:1;font-size:1.1rem}
+ .scale{grid-column:1}.stripe.scalegrid{padding-top:.45rem}.rail{gap:.5rem}.rail nav{gap:1rem}
+ .sourcebar{font-size:.94rem}section+section{margin-top:2.3rem;padding-top:2rem}.pair{grid-template-columns:minmax(0,1fr);gap:1rem}.key{gap:.65rem}
+ .readouts{gap:.5rem}.readouts .small{font-size:.8rem}table{font-size:.82rem}td,th{padding:.5rem .22rem}
+ .slab{padding:1rem}.note{padding:.85rem;font-size:.91rem}main{padding-top:1.65rem}.metricrow{font-size:.875rem}
+}
+@media(max-width:370px){.wrap{padding-inline:14px}.slab{padding:.8rem}.key{font-size:.825rem}.rail nav{gap:.67rem;font-size:.81rem}.eyebrow{letter-spacing:.06em;font-size:.72rem;gap:.55rem}.eyebrow i{width:1rem}.ratio{font-size:1rem}h3{font-size:1.2rem}.readouts .small{font-size:.74rem}}
+@media print{body{background:#fff;color:#132e32}.rail nav,select{display:none}.wrap{max-width:none;padding:0}.hero{background:none;color:#132e32}.hero strong,.hero p{color:#132e32}.slab{break-inside:avoid}.hero .wrap{padding:1rem 0}.hero h1{font-size:2rem}section+section{margin-top:2rem;padding-top:1.5rem}h2{break-after:avoid}.eyebrow{color:#00645e}}
+</style>
+</head>
+<body>
+<header class="wrap rail">
+<span class="brand">Endometriosis research</span>
+<nav aria-label="Sections"><a href="#cells">Cells</a><a href="#controls">Controls</a><a href="#models">Prediction</a><a href="#rates">Rates</a><a href="#sources">Studies</a></nav>
+</header>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Human evidence <i></i> 29 December 2026</div>
+<h1>Do both types of lesion cells rely on glutathione recycling?</h1>
+<p><strong>A shared dependence remains unproven.</strong> One study found less of a production enzyme in both cell types. In paired tissue, the RNA signal for recycling went up in support cells and down in gland cells.</p>
+</div></div>
+<main class="wrap">
+<noscript>This report uses JavaScript for local comparisons. The full text and tables are available in the <a href="https://github.com/skulitom/endometriosis-targets/tree/main/glutathione">research repository</a>.</noscript>
+<section id="cells">
+<div class="kicker">01 &nbsp; / &nbsp; Human tissue</div>
+<h2>Two ways to replenish an antioxidant</h2>
+<p class="lede">Cells can make fresh glutathione from amino acids or recycle its oxidized form. Glutathione helps protect cell membranes from damage involved in ferroptosis. RNA tells us about the instructions for the enzymes. It cannot tell us how fast they work.</p>
+<div class="slab feature">
+<div class="controls">
+<label for="study">Comparison<select id="study"></select></label>
+<label for="definition">Production RNA summary<select id="definition">
+<option value="main">GCLC and GSS equally</option>
+<option value="mod">Include GCLM equally</option>
+<option value="GCLC">GCLC alone · first step</option>
+<option value="GSS">GSS alone · second step</option>
+</select></label>
+</div>
+<div class="sourcebar small"><span id="description"></span><a id="geo">Source</a></div>
+<div class="key"><span><i class="swatch"></i><span id="production">Production RNA</span></span><span><i class="swatch b"></i><span id="recycling">Recycling RNA</span></span></div>
+<div id="stripes" class="stripes" aria-live="polite"></div>
+<p class="small" id="chartnote"></p>
+<p id="warning" class="note subtle"></p>
+<details><summary>Read the four genes separately</summary>
+<p class="small">GCLC carries out the first synthetic step with help from GCLM. GSS is involved in the second step. GSR recycles oxidized glutathione. A fold change of 1 means no estimated difference.</p>
+<div class="tablewrap" id="components"></div></details>
+<details><summary>How reliable are the paired estimates?</summary>
+<p class="small">In the main paired study, changing the weights on the production genes cannot make the two RNA ratios point in the same direction. Sampling uncertainty is a separate issue. No individual core gene passed the source’s multiple-testing correction in either cell type.</p>
+<p class="small">Conservative log₂ ranges for the main ratio span −1.00 to +1.68 in stroma and −1.84 to +0.76 in glands. Both include zero, the point of no change on this scale. These are sensitivity ranges constructed from the source statistics. The individual donors’ gene correlations were unavailable.</p>
+</details>
+</div>
+<p class="sectiontext"><strong>What is shared?</strong> <a href="https://doi.org/10.1016/j.freeradbiomed.2017.04.362">Marcellin and colleagues</a> reported less GCL protein in both purified lesion cell groups than in control uterine lining. Lower enzyme abundance could reflect a difference in state or demand. The study does not show that either group would die if recycling were disrupted.</p>
+</section>
+
+<section id="controls">
+<div class="kicker">02 &nbsp; / &nbsp; Reproductive tissue</div>
+<h2>Can the same pattern appear without a lesion?</h2>
+<div class="pair">
+<div><h3>Uterine lining</h3>
+<p>In <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51981">27 uterine biopsies</a> without reported endometriosis or other pelvic disease, the recycling-to-production RNA ratio was <b class="num">2.40×</b> as high in the secretory phase as in the proliferative phase. Most of this change came from lower production RNA. Different people contributed the two groups.</p></div>
+<div><h3>Ovary and eggs</h3>
+<p>All three proteins had recorded values together in <b class="num">25 of 26</b> immature and <b class="num">28 of 28</b> mature human eggs in the <a href="https://github.com/SlavovLab/single_cell_oocyte">authors’ analysis sets</a>. These are egg counts. We do not know whether altering these pathways would harm ovarian function or fertility.</p></div>
+</div>
+<figure class="slab subtle">
+<div class="timehead"><h3>Uterine preparation in culture</h3><span class="small">4 series · 10 time points</span></div>
+<p class="small">Average log₂ RNA change from hour zero</p>
+<div id="timechart" role="img" aria-label="At hour 96 the average production RNA change was minus 0.37 and the average recycling RNA change was plus 0.47. All four series showed these directions."></div>
+<div class="key"><span><i class="swatch"></i>Production</span><span><i class="swatch b"></i>Recycling</span></div>
+<figcaption class="subtle">Each series was compared with its own baseline. The same directions appeared in all four series at hour 96. The cells were undergoing decidualization, a change that helps prepare the uterus for pregnancy. This was a different process from recovery after treatment. <a href="https://github.com/PavleV/DecidualisationTimecourse">Source data</a></figcaption>
+<details><summary>See all ten time points</summary><div id="timegrid" class="tablewrap"></div></details>
+</figure>
+</section>
+<section id="models">
+<div class="kicker">03 &nbsp; / &nbsp; Prediction check</div>
+<h2>Amount and dependence give different answers</h2>
+<p class="lede">We tested the method on existing human cancer cell lines. Each tissue lineage was held out of training in turn. The models predicted a glutathione signal better than they predicted how much cells depended on recycling for growth.</p>
+<div class="slab">
+<div class="fitcontrols">
+<label for="features">RNA predictors<select id="features"><option value="S+R">Two separate summaries</option><option value="B">Ratio alone</option><option value="components">Four individual genes</option><option value="context">Four genes plus nine others</option></select></label>
+<label for="scope">Models included<select id="scope"><option value="all">All lineages</option><option value="non-blood">Exclude blood groups</option></select></label>
+<label for="weight">Equal weight per<select id="weight"><option value="lineages">Tissue lineage</option><option value="lines">Cell line</option></select></label></div>
+<div id="prediction" aria-live="polite"></div>
+<p class="note small">Lower mean squared error improves on simply predicting the training average. Tiny differences may be noise. The results are specific to these models and cannot be used to predict an individual lesion.</p>
+<details><summary>Where the predictions come from</summary>
+<p class="small">We used linear regression and ensembles of 96 randomized trees. A relative fitness cost compares the observed cost of losing GSR with the average of two separate costs for GCLC and GSS. It cannot establish ferroptotic death. The measured reduced glutathione signal has relative assay units.</p>
+<p class="small">Across 308 cell lines, the RNA and protein contrasts were correlated (Spearman 0.752). The protein contrast and relative fitness cost were only weakly related (0.045). The ratio in the model uses the default RNA summary. The nine context genes cover transport, reducing power and antioxidant defenses.</p>
+<p class="small"><a href="https://github.com/Li-Hongmin/ferro-arch">Ferro-Arch</a> · <a href="https://depmap.org/portal/">DepMap</a> · <a href="https://doi.org/10.1038/s41591-019-0404-8">CCLE metabolomics</a> · <a href="https://doi.org/10.1016/j.cell.2019.12.023">CCLE proteomics</a></p>
+</details>
+</div>
+</section>
+<section id="rates">
+<div class="kicker">04 &nbsp; / &nbsp; What the chemistry allows</div>
+<h2>Identical levels can hide different rates</h2>
+<p class="lede">Recycling converts one molecule of oxidized glutathione (GSSG) into two molecules of reduced glutathione (GSH). Oxidation does the reverse. If both reactions speed up by the same amount, the measured pools follow exactly the same paths.</p>
+<div class="slab">
+<div class="label" style="color:var(--rust)">Artificial examples · no human parameter estimates</div>
+<label class="example" for="case">Change the hidden rates<select id="case">
+<option value="A">A · Starting example</option>
+<option value="B">B · Faster recycling and oxidation</option>
+<option value="C">C · More production and loss</option>
+<option value="D">D · Less production with import</option>
+</select></label>
+<div id="math" aria-live="polite"></div>
+<details><summary>Why all four examples agree</summary>
+<p class="small">These rates are expressed in arbitrary units for one fixed population. Production and import add GSH. Losses remove the form indicated.</p>
+<div class="equation">Change in GSH = production + import + 2 × recycling − 2 × oxidation − GSH loss<br><br>Change in GSSG = oxidation − recycling − GSSG loss</div>
+<p class="small">Adding the first equation to twice the second cancels both recycling and oxidation. If all losses and import are known, the total can reveal production. It still cannot separate recycling from oxidation.</p>
+<div id="casetable" class="tablewrap"></div>
+</details></div>
+</section>
+<section id="sources">
+<div class="kicker">05 &nbsp; / &nbsp; Research decision</div>
+<h2>What would establish a selective vulnerability?</h2>
+<p class="lede">The available evidence does not show whether both lesion cell types recover more slowly than healthy tissues, whether they can be eliminated without regrowth, or whether fertility would be preserved.</p>
+<div class="between">
+<div><h3>Evidence still needed</h3>
+<p>We need separate measurements of production and recycling in both lesion populations, comparable unaffected uterine cells and ovarian support cells. The outcomes must distinguish lasting cell loss from temporary inactivity and include tissue function after the stress ends.</p></div>
+<div><h3>Why caution matters</h3>
+<p>A human <a href="https://doi.org/10.1093/humrep/deaa363">stromal study</a> reported differential susceptibility during exposure. The regression evidence came from mice. Other model studies raise concerns about <a href="https://pubmed.ncbi.nlm.nih.gov/37302615/">fibrosis</a> and <a href="https://doi.org/10.1093/molehr/gaaf027">blood-vessel formation</a>. Survival alone cannot establish reproductive safety.</p></div>
+</div>
+<details class="slab subtle" id="ledger"><summary>Review 26 selected reports and study records</summary>
+<p class="small">This bounded search relied on public archives and included partial matches and false leads. Direct database access was limited. Each entry describes the source material available and what it could establish. The list is not a systematic review.</p>
+<div class="records" id="records"></div>
+</details>
+</section>
+</main>
+<footer class="wrap"><p>Exploratory secondary research by Codex (OpenAI). No independent human review. This work does not establish a treatment, a safe exposure or a cure. No changes to care or supplements are recommended.</p>
+<div class="linkrow"><a href="https://github.com/skulitom/endometriosis-targets/tree/main/glutathione">Public code and results</a><a href="https://github.com/skulitom/endometriosis-targets/blob/main/glutathione/METHODS.md">Methods and assumptions</a><a href="https://github.com/skulitom/endometriosis-targets/blob/main/glutathione/SOURCES.md">Sources and credits</a></div></footer>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+"use strict";
+const $ = id=>document.getElementById(id);
+const data=JSON.parse($("data").textContent);
+const fmt=x=>x.toFixed(3).replace("-","−");
+const fold=x=>fmt(2**x)+"×";
+const escapeText=s=>String(s).replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[x]);
+function table(caption,head,rows){
+ return "<table><caption>"+escapeText(caption)+"</caption><thead><tr>"+head.map(x=>'<th scope="col">'+escapeText(x)+'</th>').join("")+"</tr></thead><tbody>"+
+ rows.map(r=>'<tr><th scope="row">'+escapeText(r[0])+"</th>"+r.slice(1).map(x=>"<td>"+escapeText(x)+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+}
+data.sets.forEach((v,i)=>$("study").add(new Option(v.title,String(i))));
+function plotTissue(){
+ const item=data.sets[+$("study").value],def=$("definition").value;
+ $("geo").href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc="+item.study;
+ $("geo").textContent=item.study;
+ $("description").textContent=item.description;
+ $("warning").textContent=item.warning;
+ $("production").textContent="Production "+item.metric;
+ $("recycling").textContent="Recycling "+item.metric;
+ let scores=item.rows.map(r=>{
+   const s=def==="main"?(r.GCLC+r.GSS)/2:def==="mod"?(r.GCLC+r.GSS+r.GCLM)/3:r[def];
+   return {...r,s,ratio:r.GSR-s};
+ });
+ const domain=Math.max(1,Math.ceil(Math.max(...scores.flatMap(r=>[Math.abs(r.s),Math.abs(r.GSR)]))*1.06));
+ function track(v,c){
+   const pos=50+50*v/domain;
+   return '<div class="track '+c+'" aria-hidden="true"><i class="stem" style="left:'+Math.min(50,pos)+'%;width:'+Math.abs(pos-50)+'%"></i><i class="mark" style="left:'+pos+'%"></i></div>';
+ }
+ $("stripes").innerHTML=scores.map(r=>'<div class="stripe"><div class="groupname">'+escapeText(r.name)+'<small>'+escapeText(r.n)+'</small></div><div class="marks">'+track(r.s,"p")+track(r.GSR,"r")+'</div><div class="figures num"><span aria-label="Production '+fold(r.s)+'">'+fold(r.s)+'</span><span aria-label="Recycling '+fold(r.GSR)+'">'+fold(r.GSR)+'</span></div><div class="ratio"><span>Ratio</span>'+fold(r.ratio)+'</div></div>').join("")+
+ '<div class="stripe scalegrid"><div class="scale"><span>'+2**(-domain)+'×</span><span>1×</span><span>'+2**domain+'×</span></div></div>';
+ $("chartnote").textContent="Each mark shows a fold change on a log scale. The center is the reference. The ratio divides the recycling "+item.metric+" fold change by the production fold change.";
+ $("components").innerHTML=table("Fold changes in "+item.metric+" by gene",["Cell group","GCLC","GSS","GCLM","GSR"],scores.map(r=>[r.name,...["GCLC","GSS","GCLM","GSR"].map(x=>fold(r[x]))]));
+}
+$("study").addEventListener("change",plotTissue);
+$("definition").addEventListener("change",plotTissue);
+plotTissue();
+function plotTime(){
+ const w=$("timechart").clientWidth;
+ if(w<140)return;
+ const h=w<440?200:218,margin=37,top=25,bottom=h-37;
+ const X=t=>margin+t/96*(w-57),Y=v=>top+(.6-v)/1.2*(bottom-top);
+ let g='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" aria-hidden="true" font-family="system-ui,sans-serif" font-size="12" fill="var(--soft)">';
+ for(const k of [-.5,0,.5]){
+   g+='<line x1="'+margin+'" x2="'+(w-20)+'" y1="'+Y(k)+'" y2="'+Y(k)+'" stroke="'+(k===0?'var(--soft)':'var(--rule)')+'"/><text x="'+(margin-7)+'" y="'+(Y(k)+4)+'" text-anchor="end">'+String(k).replace("-","−")+'</text>';
+ }
+ for(const t of (w<360?[0,24,48,96]:[0,12,24,36,48,72,96])){
+  g+='<text x="'+X(t)+'" y="'+(h-15)+'" text-anchor="middle">'+t+(t===96?" h":"")+'</text>';
+ }
+ for(const [k,c] of [["S","var(--teal)"],["R","var(--blue)"]]){
+   const points=data.time.map(q=>[X(q.hours),Y(q[k])]);
+   g+='<polyline points="'+points.map(p=>p.join(",")).join(" ")+'" stroke="'+c+'" stroke-width="2.5" fill="none"/>';
+   for(const [x,y] of points)g+=k==="S"?'<circle cx="'+x+'" cy="'+y+'" r="3.7" fill="'+c+'"/>':'<rect x="'+(x-3.3)+'" y="'+(y-3.3)+'" width="6.6" height="6.6" fill="'+c+'"/>';
+ }
+ $("timechart").innerHTML=g+'</svg>';
+}
+plotTime();window.addEventListener("resize",plotTime);
+$("timegrid").innerHTML=table("Mean log₂ change from each series’ own baseline",["Hours","Production","Recycling","Difference"],data.time.map(r=>[r.hours,fmt(r.S),fmt(r.R),fmt(r.B)]));
+function fitPanel(){
+ const rows=data.fit.filter(r=>r.scope===$("scope").value && r.features===$("features").value && r.weight===$("weight").value);
+ const labels={GSH_signal:"Amount of reduced glutathione",DR:"Fitness cost of losing recycling",DB:"Recycling cost relative to production costs"};
+ let out="";
+ for(const [key,label] of Object.entries(labels)){
+  const pairs=rows.filter(t=>t.y===key);
+  if(pairs.length!==2)throw Error("Missing model pair");
+  out+='<div class="fit"><div class="fithead">'+label+'</div><div class="small">'+Number(pairs[0].n_lines).toLocaleString("en-US")+' cell lines · '+pairs[0].n_lineages+' lineages</div>';
+  for(const p of pairs){
+    const v=100*Number(p.one_minus_mse_ratio);
+    const dir=v>0?"lower":"higher";
+    const diff=Math.abs(v)<.005?"<0.005":Math.abs(v).toFixed(Math.abs(v)<.1?3:2);
+    out+='<div class="metricrow"><span>'+(p.algorithm==="linear"?"Linear model":"Tree ensemble")+'</span><b>'+escapeText(diff)+'% '+dir+' error</b></div>';
+  }
+  out+="</div>";
+ }
+ $("prediction").innerHTML=out;
+}
+for(const k of ["features","scope","weight"])$(k).addEventListener("change",fitPanel);
+fitPanel();
+function showExample(){
+ const which=$("case").value;
+ const traj=data.artificial.filter(x=>x.example===which),v=traj[0],last=traj[traj.length-1];
+ const explanation={
+ A:"The starting example produces four reduced units and recycles three disulfides per unit time.",
+ B:"Recycling and oxidation each increase by seven. The two effects cancel, so the measured amounts do not move away from example A.",
+ C:"New production increases by six. Six more reduced units are lost, so the observed total stays on the same path.",
+ D:"Two fewer units are made. Import provides the same two units, leaving both measured amounts unchanged."};
+ const cards=[["Production",v.synthesis],["Recycling",v.recycling],["Oxidation",v.oxidation]];
+ $("math").innerHTML='<div class="readouts">'+cards.map(([k,n])=>'<div class="small">'+k+'<span class="measure">'+n+'</span></div>').join("")+'</div><div class="obs"><b>Measured over one time unit</b><p class="num">GSH &nbsp; '+v.GSH+' → '+last.GSH+' &nbsp; · &nbsp; GSSG &nbsp; '+v.GSSG+' → '+last.GSSG+'</p></div><p class="note subtle">'+explanation[which]+'</p>';
+}
+$("case").addEventListener("change",showExample);showExample();
+const base=data.artificial.filter(r=>r.t===0);
+$("casetable").innerHTML=table("All four artificial scenarios",["Rate","A","B","C","D"],[["Production","synthesis"],["Recycling","recycling"],["Oxidation","oxidation"],["GSH loss","loss_H"],["GSSG loss","loss_D"],["GSH import","import_H"]].map(([n,k])=>[n,...base.map(x=>x[k])]));
+for(const r of data.evidence){
+ const a=document.createElement("article"),b=document.createElement("a"),l=document.createElement("span");
+ b.textContent=r.id;b.href=r.url;l.textContent="  ·  "+r.level;l.className="small";a.append(b,l);
+ for(const k of ["observation","limitation"]){const p=document.createElement("p");p.textContent=r[k];if(k==="limitation")p.className="muted";a.append(p)}
+ $("records").append(a);
+}
+</script>
+</body>
+</html>

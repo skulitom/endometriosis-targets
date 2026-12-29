@@ -1,0 +1,9 @@
+mode	label	source_annotation	pairs	assigned_both
+pos	cys	GSH	1	1
+pos	cys	GSSG	4	2
+pos	gln	GSH	1	1
+pos	gln	GSSG	2	2
+neg	cys	GSH	1	1
+neg	cys	GSSG	0	0
+neg	gln	GSH	2	1
+neg	gln	GSSG	1	0

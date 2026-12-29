@@ -1,0 +1,4 @@
+score	stroma	epithelium	smaller_increase	smaller_decrease	both_positive	both_negative
+S	-0.051814	0.0355925	-0.051814	-0.0355925	False	False
+R	0.286463	-0.506456	-0.506456	-0.286463	False	False
+B	0.338277	-0.5420485	-0.5420485	-0.338277	False	False

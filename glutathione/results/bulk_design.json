@@ -1,0 +1,29 @@
+{
+  "GSE11691": {
+    "GPL96_all": 22283,
+    "GPL96_single": 19820,
+    "agreed_other_platforms": 19820,
+    "array_probes": 22283,
+    "genes": 12548,
+    "matched_probes": 19820,
+    "n": 9,
+    "samples": 18
+  },
+  "GSE37837": {
+    "GPL6480_single_noncontrol": 30933,
+    "array_probes": 41093,
+    "endometrioma severity stage": {
+      "Moderate (stage 3)": 8,
+      "Severe (stage 4)": 10
+    },
+    "genes": 19592,
+    "matched_probes": 30933,
+    "menstrual phase": {
+      "Proliferative": 13,
+      "Secretory": 5
+    },
+    "n": 18,
+    "samples": 36
+  },
+  "shared_subjects_GSE141549": 18
+}

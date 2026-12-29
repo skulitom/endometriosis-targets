@@ -1,0 +1,1134 @@
+subset	x	y	lineage	n	rho
+observed fitness	S	DS	Biliary Tract	34	0.207028266
+observed fitness	S	DS	Bladder/Urinary Tract	34	-0.124522536
+observed fitness	S	DS	Bone	49	-0.0641836735
+observed fitness	S	DS	Bowel	59	-0.00777323203
+observed fitness	S	DS	Breast	51	-0.261357466
+observed fitness	S	DS	CNS/Brain	84	-0.129755999
+observed fitness	S	DS	Cervix	18	-0.104231166
+observed fitness	S	DS	Esophagus/Stomach	62	0.132784367
+observed fitness	S	DS	Eye	15	-0.103571429
+observed fitness	S	DS	Head and Neck	63	-0.0525633641
+observed fitness	S	DS	Kidney	32	-0.141495601
+observed fitness	S	DS	Liver	25	-0.0292307692
+observed fitness	S	DS	Lung	123	-0.104061601
+observed fitness	S	DS	Lymphoid	94	-0.27585883
+observed fitness	S	DS	Myeloid	43	-0.354726669
+observed fitness	S	DS	Ovary/Fallopian Tube	56	-0.0968557758
+observed fitness	S	DS	Pancreas	46	-0.201726796
+observed fitness	S	DS	Peripheral Nervous System	40	0.194746717
+observed fitness	S	DS	Pleura	21	-0.0311688312
+observed fitness	S	DS	Prostate	10	-0.103030303
+observed fitness	S	DS	Skin	74	-0.0696186598
+observed fitness	S	DS	Soft Tissue	49	0.0392857143
+observed fitness	S	DS	Thyroid	11	0.309090909
+observed fitness	S	DS	Uterus	34	-0.271199389
+observed fitness	S	DR	Biliary Tract	34	-0.00290297937
+observed fitness	S	DR	Bladder/Urinary Tract	34	-0.132773109
+observed fitness	S	DR	Bone	49	-0.00510204082
+observed fitness	S	DR	Bowel	59	0.0258328463
+observed fitness	S	DR	Breast	51	0.18199095
+observed fitness	S	DR	CNS/Brain	84	-0.109385441
+observed fitness	S	DR	Cervix	18	-0.0732714138
+observed fitness	S	DR	Esophagus/Stomach	62	0.00757976379
+observed fitness	S	DR	Eye	15	-0.364285714
+observed fitness	S	DR	Head and Neck	63	0.00268817204
+observed fitness	S	DR	Kidney	32	0.0681818182
+observed fitness	S	DR	Liver	25	0.0476923077
+observed fitness	S	DR	Lung	123	0.0529078691
+observed fitness	S	DR	Lymphoid	94	0.0189069104
+observed fitness	S	DR	Myeloid	43	0.234974328
+observed fitness	S	DR	Ovary/Fallopian Tube	56	0.163704716
+observed fitness	S	DR	Pancreas	46	-0.0572926303
+observed fitness	S	DR	Peripheral Nervous System	40	0.00281425891
+observed fitness	S	DR	Pleura	21	-0.318181818
+observed fitness	S	DR	Prostate	10	0.406060606
+observed fitness	S	DR	Skin	74	0.0228804147
+observed fitness	S	DR	Soft Tissue	49	0.00540816327
+observed fitness	S	DR	Thyroid	11	-9.97757092e-18
+observed fitness	S	DR	Uterus	34	0.0038197097
+observed fitness	S	DB	Biliary Tract	34	-0.140718105
+observed fitness	S	DB	Bladder/Urinary Tract	34	0.0450725745
+observed fitness	S	DB	Bone	49	0.106428571
+observed fitness	S	DB	Bowel	59	0.00245470485
+observed fitness	S	DB	Breast	51	0.276108597
+observed fitness	S	DB	CNS/Brain	84	-0.00230839324
+observed fitness	S	DB	Cervix	18	-0.0567595459
+observed fitness	S	DB	Esophagus/Stomach	62	-0.063685125
+observed fitness	S	DB	Eye	15	0.0464285714
+observed fitness	S	DB	Head and Neck	63	0.0806451613
+observed fitness	S	DB	Kidney	32	0.132331378
+observed fitness	S	DB	Liver	25	0.0615384615
+observed fitness	S	DB	Lung	123	0.116095497
+observed fitness	S	DB	Lymphoid	94	0.249431059
+observed fitness	S	DB	Myeloid	43	0.475838115
+observed fitness	S	DB	Ovary/Fallopian Tube	56	0.221872864
+observed fitness	S	DB	Pancreas	46	0.161517114
+observed fitness	S	DB	Peripheral Nervous System	40	-0.087804878
+observed fitness	S	DB	Pleura	21	-0.215584416
+observed fitness	S	DB	Prostate	10	0.393939394
+observed fitness	S	DB	Skin	74	0.0125731211
+observed fitness	S	DB	Soft Tissue	49	-0.0184693878
+observed fitness	S	DB	Thyroid	11	-0.163636364
+observed fitness	S	DB	Uterus	34	0.147135218
+observed fitness	S	DB_with_GCLM	Biliary Tract	34	-0.169747899
+observed fitness	S	DB_with_GCLM	Bladder/Urinary Tract	34	0.0741023682
+observed fitness	S	DB_with_GCLM	Bone	49	0.0914285714
+observed fitness	S	DB_with_GCLM	Bowel	59	0.0623027469
+observed fitness	S	DB_with_GCLM	Breast	51	0.251674208
+observed fitness	S	DB_with_GCLM	CNS/Brain	84	-0.0210792751
+observed fitness	S	DB_with_GCLM	Cervix	18	0.0670794634
+observed fitness	S	DB_with_GCLM	Esophagus/Stomach	62	0.0359346277
+observed fitness	S	DB_with_GCLM	Eye	15	-0.171428571
+observed fitness	S	DB_with_GCLM	Head and Neck	63	0.114151306
+observed fitness	S	DB_with_GCLM	Kidney	32	0.195014663
+observed fitness	S	DB_with_GCLM	Liver	25	0.1
+observed fitness	S	DB_with_GCLM	Lung	123	0.222498098
+observed fitness	S	DB_with_GCLM	Lymphoid	94	0.238680779
+observed fitness	S	DB_with_GCLM	Myeloid	43	0.49154334
+observed fitness	S	DB_with_GCLM	Ovary/Fallopian Tube	56	0.172590567
+observed fitness	S	DB_with_GCLM	Pancreas	46	0.174098057
+observed fitness	S	DB_with_GCLM	Peripheral Nervous System	40	-0.0253283302
+observed fitness	S	DB_with_GCLM	Pleura	21	-0.0818181818
+observed fitness	S	DB_with_GCLM	Prostate	10	0.393939394
+observed fitness	S	DB_with_GCLM	Skin	74	0.0326249537
+observed fitness	S	DB_with_GCLM	Soft Tissue	49	0.0517346939
+observed fitness	S	DB_with_GCLM	Thyroid	11	-0.2
+observed fitness	S	DB_with_GCLM	Uterus	34	0.100381971
+observed fitness	S	cost_GCLC	Biliary Tract	34	0.115049656
+observed fitness	S	cost_GCLC	Bladder/Urinary Tract	34	-0.118105424
+observed fitness	S	cost_GCLC	Bone	49	0.0508163265
+observed fitness	S	cost_GCLC	Bowel	59	0.0404441847
+observed fitness	S	cost_GCLC	Breast	51	-0.261447964
+observed fitness	S	cost_GCLC	CNS/Brain	84	-0.0851270629
+observed fitness	S	cost_GCLC	Cervix	18	-0.0608875129
+observed fitness	S	cost_GCLC	Esophagus/Stomach	62	-0.0225881997
+observed fitness	S	cost_GCLC	Eye	15	-0.0142857143
+observed fitness	S	cost_GCLC	Head and Neck	63	0.12139977
+observed fitness	S	cost_GCLC	Kidney	32	-0.193548387
+observed fitness	S	cost_GCLC	Liver	25	0.106153846
+observed fitness	S	cost_GCLC	Lung	123	0.00825476261
+observed fitness	S	cost_GCLC	Lymphoid	94	-0.283329119
+observed fitness	S	cost_GCLC	Myeloid	43	-0.268196919
+observed fitness	S	cost_GCLC	Ovary/Fallopian Tube	56	-0.11872864
+observed fitness	S	cost_GCLC	Pancreas	46	-0.336910268
+observed fitness	S	cost_GCLC	Peripheral Nervous System	40	0.150281426
+observed fitness	S	cost_GCLC	Pleura	21	-0.0428571429
+observed fitness	S	cost_GCLC	Prostate	10	-0.0909090909
+observed fitness	S	cost_GCLC	Skin	74	-0.11757127
+observed fitness	S	cost_GCLC	Soft Tissue	49	0.0710204082
+observed fitness	S	cost_GCLC	Thyroid	11	0.136363636
+observed fitness	S	cost_GCLC	Uterus	34	-0.265087853
+observed fitness	S	cost_GSS	Biliary Tract	34	0.273644003
+observed fitness	S	cost_GSS	Bladder/Urinary Tract	34	-0.18961039
+observed fitness	S	cost_GSS	Bone	49	-0.153979592
+observed fitness	S	cost_GSS	Bowel	59	-0.0156633548
+observed fitness	S	cost_GSS	Breast	51	-0.155837104
+observed fitness	S	cost_GSS	CNS/Brain	84	-0.00228814417
+observed fitness	S	cost_GSS	Cervix	18	-0.0340557276
+observed fitness	S	cost_GSS	Esophagus/Stomach	62	0.147893531
+observed fitness	S	cost_GSS	Eye	15	-0.00714285714
+observed fitness	S	cost_GSS	Head and Neck	63	-0.211645545
+observed fitness	S	cost_GSS	Kidney	32	-0.0608504399
+observed fitness	S	cost_GSS	Liver	25	-0.123076923
+observed fitness	S	cost_GSS	Lung	123	-0.125143491
+observed fitness	S	cost_GSS	Lymphoid	94	-0.239128707
+observed fitness	S	cost_GSS	Myeloid	43	-0.395348837
+observed fitness	S	cost_GSS	Ovary/Fallopian Tube	56	-0.022556391
+observed fitness	S	cost_GSS	Pancreas	46	-0.0181930311
+observed fitness	S	cost_GSS	Peripheral Nervous System	40	-0.0176360225
+observed fitness	S	cost_GSS	Pleura	21	-0.0545454545
+observed fitness	S	cost_GSS	Prostate	10	-0.321212121
+observed fitness	S	cost_GSS	Skin	74	0.0272343576
+observed fitness	S	cost_GSS	Soft Tissue	49	-0.159183673
+observed fitness	S	cost_GSS	Thyroid	11	0.263636364
+observed fitness	S	cost_GSS	Uterus	34	-0.175859435
+observed fitness	S	cost_GCLM	Biliary Tract	34	0.196944232
+observed fitness	S	cost_GCLM	Bladder/Urinary Tract	34	-0.0765469824
+observed fitness	S	cost_GCLM	Bone	49	-0.05
+observed fitness	S	cost_GCLM	Bowel	59	-0.078842782
+observed fitness	S	cost_GCLM	Breast	51	-0.0623529412
+observed fitness	S	cost_GCLM	CNS/Brain	84	0.0106712565
+observed fitness	S	cost_GCLM	Cervix	18	-0.306501548
+observed fitness	S	cost_GCLM	Esophagus/Stomach	62	-0.228979376
+observed fitness	S	cost_GCLM	Eye	15	0.160714286
+observed fitness	S	cost_GCLM	Head and Neck	63	-0.222062212
+observed fitness	S	cost_GCLM	Kidney	32	-0.214076246
+observed fitness	S	cost_GCLM	Liver	25	-0.144615385
+observed fitness	S	cost_GCLM	Lung	123	-0.312391173
+observed fitness	S	cost_GCLM	Lymphoid	94	-0.174077954
+observed fitness	S	cost_GCLM	Myeloid	43	-0.332829961
+observed fitness	S	cost_GCLM	Ovary/Fallopian Tube	56	-0.0180451128
+observed fitness	S	cost_GCLM	Pancreas	46	-0.237126118
+observed fitness	S	cost_GCLM	Peripheral Nervous System	40	-0.169043152
+observed fitness	S	cost_GCLM	Pleura	21	-0.21038961
+observed fitness	S	cost_GCLM	Prostate	10	-0.418181818
+observed fitness	S	cost_GCLM	Skin	74	0.0207774898
+observed fitness	S	cost_GCLM	Soft Tissue	49	-0.0343877551
+observed fitness	S	cost_GCLM	Thyroid	11	0.236363636
+observed fitness	S	cost_GCLM	Uterus	34	-0.0377387319
+observed fitness	S	cost_EIF3A	Biliary Tract	34	0.10802139
+observed fitness	S	cost_EIF3A	Bladder/Urinary Tract	34	0.139190222
+observed fitness	S	cost_EIF3A	Bone	49	-0.0334693878
+observed fitness	S	cost_EIF3A	Bowel	59	0.27019287
+observed fitness	S	cost_EIF3A	Breast	51	-0.0463348416
+observed fitness	S	cost_EIF3A	CNS/Brain	84	0.0279842057
+observed fitness	S	cost_EIF3A	Cervix	18	-0.360165119
+observed fitness	S	cost_EIF3A	Esophagus/Stomach	62	0.100299665
+observed fitness	S	cost_EIF3A	Eye	15	0.0428571429
+observed fitness	S	cost_EIF3A	Head and Neck	63	0.0705645161
+observed fitness	S	cost_EIF3A	Kidney	32	0.135997067
+observed fitness	S	cost_EIF3A	Liver	25	-0.227692308
+observed fitness	S	cost_EIF3A	Lung	123	-0.00105119243
+observed fitness	S	cost_EIF3A	Lymphoid	94	0.0841021566
+observed fitness	S	cost_EIF3A	Myeloid	43	0.16550891
+observed fitness	S	cost_EIF3A	Ovary/Fallopian Tube	56	-0.0505126452
+observed fitness	S	cost_EIF3A	Pancreas	46	0.00709219858
+observed fitness	S	cost_EIF3A	Peripheral Nervous System	40	-0.0213883677
+observed fitness	S	cost_EIF3A	Pleura	21	0.0831168831
+observed fitness	S	cost_EIF3A	Prostate	10	-0.212121212
+observed fitness	S	cost_EIF3A	Skin	74	0.0353794891
+observed fitness	S	cost_EIF3A	Soft Tissue	49	0.193979592
+observed fitness	S	cost_EIF3A	Thyroid	11	-0.272727273
+observed fitness	S	cost_EIF3A	Uterus	34	0.0258212376
+observed fitness	S	cost_PCNA	Biliary Tract	34	0.517799847
+observed fitness	S	cost_PCNA	Bladder/Urinary Tract	34	0.0261268144
+observed fitness	S	cost_PCNA	Bone	49	0.288673469
+observed fitness	S	cost_PCNA	Bowel	59	0.0745762712
+observed fitness	S	cost_PCNA	Breast	51	-0.0424434389
+observed fitness	S	cost_PCNA	CNS/Brain	84	-0.0785258682
+observed fitness	S	cost_PCNA	Cervix	18	0.265221878
+observed fitness	S	cost_PCNA	Esophagus/Stomach	62	0.0489285085
+observed fitness	S	cost_PCNA	Eye	15	-0.214285714
+observed fitness	S	cost_PCNA	Head and Neck	63	-0.0175211214
+observed fitness	S	cost_PCNA	Kidney	32	0.147360704
+observed fitness	S	cost_PCNA	Liver	25	-0.336923077
+observed fitness	S	cost_PCNA	Lung	123	-0.124692059
+observed fitness	S	cost_PCNA	Lymphoid	94	0.174887115
+observed fitness	S	cost_PCNA	Myeloid	43	0.0699184536
+observed fitness	S	cost_PCNA	Ovary/Fallopian Tube	56	0.108817498
+observed fitness	S	cost_PCNA	Pancreas	46	-0.0940487203
+observed fitness	S	cost_PCNA	Peripheral Nervous System	40	-0.034521576
+observed fitness	S	cost_PCNA	Pleura	21	0.138961039
+observed fitness	S	cost_PCNA	Prostate	10	-0.0666666667
+observed fitness	S	cost_PCNA	Skin	74	-0.0973713439
+observed fitness	S	cost_PCNA	Soft Tissue	49	-0.247959184
+observed fitness	S	cost_PCNA	Thyroid	11	-0.390909091
+observed fitness	S	cost_PCNA	Uterus	34	0.0682964095
+observed fitness	S	cost_GPX4	Biliary Tract	34	-0.193277311
+observed fitness	S	cost_GPX4	Bladder/Urinary Tract	34	-0.214667685
+observed fitness	S	cost_GPX4	Bone	49	0.157755102
+observed fitness	S	cost_GPX4	Bowel	59	-0.305552309
+observed fitness	S	cost_GPX4	Breast	51	0.0197285068
+observed fitness	S	cost_GPX4	CNS/Brain	84	-0.0109952415
+observed fitness	S	cost_GPX4	Cervix	18	-0.250773994
+observed fitness	S	cost_GPX4	Esophagus/Stomach	62	-0.233814308
+observed fitness	S	cost_GPX4	Eye	15	0.0142857143
+observed fitness	S	cost_GPX4	Head and Neck	63	-0.18687596
+observed fitness	S	cost_GPX4	Kidney	32	0.090542522
+observed fitness	S	cost_GPX4	Liver	25	-0.105384615
+observed fitness	S	cost_GPX4	Lung	123	-0.159336265
+observed fitness	S	cost_GPX4	Lymphoid	94	0.0403785717
+observed fitness	S	cost_GPX4	Myeloid	43	-0.0567804289
+observed fitness	S	cost_GPX4	Ovary/Fallopian Tube	56	-0.294531784
+observed fitness	S	cost_GPX4	Pancreas	46	-0.250940487
+observed fitness	S	cost_GPX4	Peripheral Nervous System	40	0.167542214
+observed fitness	S	cost_GPX4	Pleura	21	0.0480519481
+observed fitness	S	cost_GPX4	Prostate	10	-0.103030303
+observed fitness	S	cost_GPX4	Skin	74	-0.0648204369
+observed fitness	S	cost_GPX4	Soft Tissue	49	-0.0701020408
+observed fitness	S	cost_GPX4	Thyroid	11	-0.245454545
+observed fitness	S	cost_GPX4	Uterus	34	0.141940413
+observed fitness	R	DS	Biliary Tract	34	0.162719633
+observed fitness	R	DS	Bladder/Urinary Tract	34	0.00351413293
+observed fitness	R	DS	Bone	49	0.0155102041
+observed fitness	R	DS	Bowel	59	-0.00397428404
+observed fitness	R	DS	Breast	51	0.103438914
+observed fitness	R	DS	CNS/Brain	84	0.127913334
+observed fitness	R	DS	Cervix	18	-0.0526315789
+observed fitness	R	DS	Esophagus/Stomach	62	-0.0210269195
+observed fitness	R	DS	Eye	15	0.428571429
+observed fitness	R	DS	Head and Neck	63	0.0844854071
+observed fitness	R	DS	Kidney	32	-0.210410557
+observed fitness	R	DS	Liver	25	-0.156153846
+observed fitness	R	DS	Lung	123	-0.0545007803
+observed fitness	R	DS	Lymphoid	94	0.126669797
+observed fitness	R	DS	Myeloid	43	-0.192237995
+observed fitness	R	DS	Ovary/Fallopian Tube	56	-0.145249487
+observed fitness	R	DS	Pancreas	46	-0.111069997
+observed fitness	R	DS	Peripheral Nervous System	40	0.208630394
+observed fitness	R	DS	Pleura	21	0.37012987
+observed fitness	R	DS	Prostate	10	-0.0181818182
+observed fitness	R	DS	Skin	74	0.104776009
+observed fitness	R	DS	Soft Tissue	49	0.0304081633
+observed fitness	R	DS	Thyroid	11	0.154545455
+observed fitness	R	DS	Uterus	34	-0.142551566
+observed fitness	R	DR	Biliary Tract	34	-0.235446906
+observed fitness	R	DR	Bladder/Urinary Tract	34	0.0997708174
+observed fitness	R	DR	Bone	49	-0.0858163265
+observed fitness	R	DR	Bowel	59	0.139099942
+observed fitness	R	DR	Breast	51	0.074479638
+observed fitness	R	DR	CNS/Brain	84	-0.113232763
+observed fitness	R	DR	Cervix	18	-0.395252838
+observed fitness	R	DR	Esophagus/Stomach	62	-0.0779381028
+observed fitness	R	DR	Eye	15	0.382142857
+observed fitness	R	DR	Head and Neck	63	0.13359255
+observed fitness	R	DR	Kidney	32	0.222140762
+observed fitness	R	DR	Liver	25	0.138461538
+observed fitness	R	DR	Lung	123	0.138544582
+observed fitness	R	DR	Lymphoid	94	0.00656720731
+observed fitness	R	DR	Myeloid	43	0.14859559
+observed fitness	R	DR	Ovary/Fallopian Tube	56	0.262884484
+observed fitness	R	DR	Pancreas	46	-0.0512488437
+observed fitness	R	DR	Peripheral Nervous System	40	-0.0979362101
+observed fitness	R	DR	Pleura	21	-0.415584416
+observed fitness	R	DR	Prostate	10	0.490909091
+observed fitness	R	DR	Skin	74	0.245553499
+observed fitness	R	DR	Soft Tissue	49	-0.177959184
+observed fitness	R	DR	Thyroid	11	-0.6
+observed fitness	R	DR	Uterus	34	-0.178304049
+observed fitness	R	DB	Biliary Tract	34	-0.285255921
+observed fitness	R	DB	Bladder/Urinary Tract	34	-0.0255156608
+observed fitness	R	DB	Bone	49	-0.0208163265
+observed fitness	R	DB	Bowel	59	0.161718293
+observed fitness	R	DB	Breast	51	-0.0812669683
+observed fitness	R	DB	CNS/Brain	84	-0.126576896
+observed fitness	R	DB	Cervix	18	-0.120743034
+observed fitness	R	DB	Esophagus/Stomach	62	0.00697539725
+observed fitness	R	DB	Eye	15	-0.121428571
+observed fitness	R	DB	Head and Neck	63	0.069124424
+observed fitness	R	DB	Kidney	32	0.358504399
+observed fitness	R	DB	Liver	25	0.157692308
+observed fitness	R	DB	Lung	123	0.108988663
+observed fitness	R	DB	Lymphoid	94	-0.0964563089
+observed fitness	R	DB	Myeloid	43	0.318483842
+observed fitness	R	DB	Ovary/Fallopian Tube	56	0.274641148
+observed fitness	R	DB	Pancreas	46	0.160283688
+observed fitness	R	DB	Peripheral Nervous System	40	-0.226454034
+observed fitness	R	DB	Pleura	21	-0.511688312
+observed fitness	R	DB	Prostate	10	0.454545455
+observed fitness	R	DB	Skin	74	0.0938763421
+observed fitness	R	DB	Soft Tissue	49	-0.146734694
+observed fitness	R	DB	Thyroid	11	-0.627272727
+observed fitness	R	DB	Uterus	34	-0.136440031
+observed fitness	R	DB_with_GCLM	Biliary Tract	34	-0.304812834
+observed fitness	R	DB_with_GCLM	Bladder/Urinary Tract	34	0.00443086325
+observed fitness	R	DB_with_GCLM	Bone	49	0.0297959184
+observed fitness	R	DB_with_GCLM	Bowel	59	0.137580362
+observed fitness	R	DB_with_GCLM	Breast	51	-0.0940271493
+observed fitness	R	DB_with_GCLM	CNS/Brain	84	-0.0999493773
+observed fitness	R	DB_with_GCLM	Cervix	18	-0.221878225
+observed fitness	R	DB_with_GCLM	Esophagus/Stomach	62	0.0285311375
+observed fitness	R	DB_with_GCLM	Eye	15	-0.142857143
+observed fitness	R	DB_with_GCLM	Head and Neck	63	0.095094086
+observed fitness	R	DB_with_GCLM	Kidney	32	0.468475073
+observed fitness	R	DB_with_GCLM	Liver	25	0.179230769
+observed fitness	R	DB_with_GCLM	Lung	123	0.170273826
+observed fitness	R	DB_with_GCLM	Lymphoid	94	-0.118216956
+observed fitness	R	DB_with_GCLM	Myeloid	43	0.332527937
+observed fitness	R	DB_with_GCLM	Ovary/Fallopian Tube	56	0.322761449
+observed fitness	R	DB_with_GCLM	Pancreas	46	0.147579402
+observed fitness	R	DB_with_GCLM	Peripheral Nervous System	40	-0.213883677
+observed fitness	R	DB_with_GCLM	Pleura	21	-0.4
+observed fitness	R	DB_with_GCLM	Prostate	10	0.454545455
+observed fitness	R	DB_with_GCLM	Skin	74	0.121895594
+observed fitness	R	DB_with_GCLM	Soft Tissue	49	-0.0664285714
+observed fitness	R	DB_with_GCLM	Thyroid	11	-0.572727273
+observed fitness	R	DB_with_GCLM	Uterus	34	-0.0505729565
+observed fitness	R	cost_GCLC	Biliary Tract	34	0.0878533231
+observed fitness	R	cost_GCLC	Bladder/Urinary Tract	34	-0.0884644767
+observed fitness	R	cost_GCLC	Bone	49	-0.0184693878
+observed fitness	R	cost_GCLC	Bowel	59	0.0423728814
+observed fitness	R	cost_GCLC	Breast	51	0.145882353
+observed fitness	R	cost_GCLC	CNS/Brain	84	0.0490229827
+observed fitness	R	cost_GCLC	Cervix	18	0.0464396285
+observed fitness	R	cost_GCLC	Esophagus/Stomach	62	-0.0883130619
+observed fitness	R	cost_GCLC	Eye	15	0.142857143
+observed fitness	R	cost_GCLC	Head and Neck	63	0.210493472
+observed fitness	R	cost_GCLC	Kidney	32	-0.115835777
+observed fitness	R	cost_GCLC	Liver	25	-0.0138461538
+observed fitness	R	cost_GCLC	Lung	123	-0.0095123241
+observed fitness	R	cost_GCLC	Lymphoid	94	0.138301485
+observed fitness	R	cost_GCLC	Myeloid	43	-0.121564482
+observed fitness	R	cost_GCLC	Ovary/Fallopian Tube	56	-0.137935748
+observed fitness	R	cost_GCLC	Pancreas	46	-0.107246377
+observed fitness	R	cost_GCLC	Peripheral Nervous System	40	0.0649155722
+observed fitness	R	cost_GCLC	Pleura	21	-0.119480519
+observed fitness	R	cost_GCLC	Prostate	10	0.0787878788
+observed fitness	R	cost_GCLC	Skin	74	0.0695001851
+observed fitness	R	cost_GCLC	Soft Tissue	49	0.0543877551
+observed fitness	R	cost_GCLC	Thyroid	11	0.218181818
+observed fitness	R	cost_GCLC	Uterus	34	-0.244308633
+observed fitness	R	cost_GSS	Biliary Tract	34	0.161802903
+observed fitness	R	cost_GSS	Bladder/Urinary Tract	34	0.0337662338
+observed fitness	R	cost_GSS	Bone	49	-0.00469387755
+observed fitness	R	cost_GSS	Bowel	59	-0.0735827002
+observed fitness	R	cost_GSS	Breast	51	-0.000542986425
+observed fitness	R	cost_GSS	CNS/Brain	84	0.175680875
+observed fitness	R	cost_GSS	Cervix	18	-0.0959752322
+observed fitness	R	cost_GSS	Esophagus/Stomach	62	0.0287829569
+observed fitness	R	cost_GSS	Eye	15	0.364285714
+observed fitness	R	cost_GSS	Head and Neck	63	-0.0493471582
+observed fitness	R	cost_GSS	Kidney	32	-0.234604106
+observed fitness	R	cost_GSS	Liver	25	-0.265384615
+observed fitness	R	cost_GSS	Lung	123	-0.0600018057
+observed fitness	R	cost_GSS	Lymphoid	94	0.0744789221
+observed fitness	R	cost_GSS	Myeloid	43	-0.250226518
+observed fitness	R	cost_GSS	Ovary/Fallopian Tube	56	-0.09316473
+observed fitness	R	cost_GSS	Pancreas	46	-0.130681468
+observed fitness	R	cost_GSS	Peripheral Nervous System	40	0.154971857
+observed fitness	R	cost_GSS	Pleura	21	0.388311688
+observed fitness	R	cost_GSS	Prostate	10	-0.539393939
+observed fitness	R	cost_GSS	Skin	74	0.0994742688
+observed fitness	R	cost_GSS	Soft Tissue	49	-0.116734694
+observed fitness	R	cost_GSS	Thyroid	11	0.236363636
+observed fitness	R	cost_GSS	Uterus	34	0.0160427807
+observed fitness	R	cost_GCLM	Biliary Tract	34	-0.0481283422
+observed fitness	R	cost_GCLM	Bladder/Urinary Tract	34	-0.0530175707
+observed fitness	R	cost_GCLM	Bone	49	-0.155714286
+observed fitness	R	cost_GCLM	Bowel	59	0.0157218001
+observed fitness	R	cost_GCLM	Breast	51	0.138642534
+observed fitness	R	cost_GCLM	CNS/Brain	84	-0.0391819378
+observed fitness	R	cost_GCLM	Cervix	18	0.166150671
+observed fitness	R	cost_GCLM	Esophagus/Stomach	62	-0.0361360832
+observed fitness	R	cost_GCLM	Eye	15	0.403571429
+observed fitness	R	cost_GCLM	Head and Neck	63	0.00945660522
+observed fitness	R	cost_GCLM	Kidney	32	-0.265762463
+observed fitness	R	cost_GCLM	Liver	25	-0.193846154
+observed fitness	R	cost_GCLM	Lung	123	-0.224316725
+observed fitness	R	cost_GCLM	Lymphoid	94	0.181100314
+observed fitness	R	cost_GCLM	Myeloid	43	-0.325732407
+observed fitness	R	cost_GCLM	Ovary/Fallopian Tube	56	-0.349692413
+observed fitness	R	cost_GCLM	Pancreas	46	-0.337897009
+observed fitness	R	cost_GCLM	Peripheral Nervous System	40	0.151782364
+observed fitness	R	cost_GCLM	Pleura	21	0.0467532468
+observed fitness	R	cost_GCLM	Prostate	10	-0.236363636
+observed fitness	R	cost_GCLM	Skin	74	0.0972232506
+observed fitness	R	cost_GCLM	Soft Tissue	49	-0.196938776
+observed fitness	R	cost_GCLM	Thyroid	11	0.0636363636
+observed fitness	R	cost_GCLM	Uterus	34	-0.177081742
+observed fitness	R	cost_EIF3A	Biliary Tract	34	0.048433919
+observed fitness	R	cost_EIF3A	Bladder/Urinary Tract	34	0.104660046
+observed fitness	R	cost_EIF3A	Bone	49	-0.0229591837
+observed fitness	R	cost_EIF3A	Bowel	59	-0.104792519
+observed fitness	R	cost_EIF3A	Breast	51	0.0691402715
+observed fitness	R	cost_EIF3A	CNS/Brain	84	0.0215855017
+observed fitness	R	cost_EIF3A	Cervix	18	-0.1124871
+observed fitness	R	cost_EIF3A	Esophagus/Stomach	62	0.25239858
+observed fitness	R	cost_EIF3A	Eye	15	0.0678571429
+observed fitness	R	cost_EIF3A	Head and Neck	63	0.00835253456
+observed fitness	R	cost_EIF3A	Kidney	32	0.193914956
+observed fitness	R	cost_EIF3A	Liver	25	-0.146923077
+observed fitness	R	cost_EIF3A	Lung	123	-0.0505281758
+observed fitness	R	cost_EIF3A	Lymphoid	94	0.0221724524
+observed fitness	R	cost_EIF3A	Myeloid	43	-0.0250679553
+observed fitness	R	cost_EIF3A	Ovary/Fallopian Tube	56	-0.129801777
+observed fitness	R	cost_EIF3A	Pancreas	46	0.0416281221
+observed fitness	R	cost_EIF3A	Peripheral Nervous System	40	0.108818011
+observed fitness	R	cost_EIF3A	Pleura	21	-0.0012987013
+observed fitness	R	cost_EIF3A	Prostate	10	0.0787878788
+observed fitness	R	cost_EIF3A	Skin	74	0.0275305442
+observed fitness	R	cost_EIF3A	Soft Tissue	49	0.00428571429
+observed fitness	R	cost_EIF3A	Thyroid	11	-0.127272727
+observed fitness	R	cost_EIF3A	Uterus	34	-0.374789916
+observed fitness	R	cost_PCNA	Biliary Tract	34	0.377845684
+observed fitness	R	cost_PCNA	Bladder/Urinary Tract	34	0.23605806
+observed fitness	R	cost_PCNA	Bone	49	-0.243367347
+observed fitness	R	cost_PCNA	Bowel	59	-0.106253653
+observed fitness	R	cost_PCNA	Breast	51	0.229049774
+observed fitness	R	cost_PCNA	CNS/Brain	84	-0.0506024096
+observed fitness	R	cost_PCNA	Cervix	18	-0.238390093
+observed fitness	R	cost_PCNA	Esophagus/Stomach	62	0.0190123643
+observed fitness	R	cost_PCNA	Eye	15	0.375
+observed fitness	R	cost_PCNA	Head and Neck	63	-0.087077573
+observed fitness	R	cost_PCNA	Kidney	32	-0.135997067
+observed fitness	R	cost_PCNA	Liver	25	-0.501538462
+observed fitness	R	cost_PCNA	Lung	123	-0.015883969
+observed fitness	R	cost_PCNA	Lymphoid	94	0.0928439837
+observed fitness	R	cost_PCNA	Myeloid	43	0.0862277258
+observed fitness	R	cost_PCNA	Ovary/Fallopian Tube	56	0.0709501025
+observed fitness	R	cost_PCNA	Pancreas	46	-0.272278754
+observed fitness	R	cost_PCNA	Peripheral Nervous System	40	-0.121575985
+observed fitness	R	cost_PCNA	Pleura	21	0.222077922
+observed fitness	R	cost_PCNA	Prostate	10	-0.127272727
+observed fitness	R	cost_PCNA	Skin	74	-0.0108848575
+observed fitness	R	cost_PCNA	Soft Tissue	49	-0.170204082
+observed fitness	R	cost_PCNA	Thyroid	11	0.0727272727
+observed fitness	R	cost_PCNA	Uterus	34	0.175553858
+observed fitness	R	cost_GPX4	Biliary Tract	34	0.127883881
+observed fitness	R	cost_GPX4	Bladder/Urinary Tract	34	-0.0249045073
+observed fitness	R	cost_GPX4	Bone	49	-0.163469388
+observed fitness	R	cost_GPX4	Bowel	59	-0.274400935
+observed fitness	R	cost_GPX4	Breast	51	-0.072760181
+observed fitness	R	cost_GPX4	CNS/Brain	84	-0.0821504505
+observed fitness	R	cost_GPX4	Cervix	18	0.281733746
+observed fitness	R	cost_GPX4	Esophagus/Stomach	62	-0.164412883
+observed fitness	R	cost_GPX4	Eye	15	-0.4
+observed fitness	R	cost_GPX4	Head and Neck	63	-0.36890361
+observed fitness	R	cost_GPX4	Kidney	32	0.0175953079
+observed fitness	R	cost_GPX4	Liver	25	0.0646153846
+observed fitness	R	cost_GPX4	Lung	123	-0.256626382
+observed fitness	R	cost_GPX4	Lymphoid	94	-0.114951414
+observed fitness	R	cost_GPX4	Myeloid	43	-0.0987617034
+observed fitness	R	cost_GPX4	Ovary/Fallopian Tube	56	-0.231168831
+observed fitness	R	cost_GPX4	Pancreas	46	-0.00647548566
+observed fitness	R	cost_GPX4	Peripheral Nervous System	40	0.126829268
+observed fitness	R	cost_GPX4	Pleura	21	-0.0909090909
+observed fitness	R	cost_GPX4	Prostate	10	0.224242424
+observed fitness	R	cost_GPX4	Skin	74	-0.264213254
+observed fitness	R	cost_GPX4	Soft Tissue	49	-0.31255102
+observed fitness	R	cost_GPX4	Thyroid	11	-0.2
+observed fitness	R	cost_GPX4	Uterus	34	-0.229640947
+observed fitness	B	DS	Biliary Tract	34	0.103437739
+observed fitness	B	DS	Bladder/Urinary Tract	34	-0.0313216196
+observed fitness	B	DS	Bone	49	0.0758163265
+observed fitness	B	DS	Bowel	59	-0.0276446523
+observed fitness	B	DS	Breast	51	0.215565611
+observed fitness	B	DS	CNS/Brain	84	0.199149539
+observed fitness	B	DS	Cervix	18	0.0712074303
+observed fitness	B	DS	Esophagus/Stomach	62	-0.14658407
+observed fitness	B	DS	Eye	15	0.560714286
+observed fitness	B	DS	Head and Neck	63	0.135896697
+observed fitness	B	DS	Kidney	32	-0.210777126
+observed fitness	B	DS	Liver	25	-0.198461538
+observed fitness	B	DS	Lung	123	-0.00520436986
+observed fitness	B	DS	Lymphoid	94	0.300393743
+observed fitness	B	DS	Myeloid	43	0.15871338
+observed fitness	B	DS	Ovary/Fallopian Tube	56	-0.0758031442
+observed fitness	B	DS	Pancreas	46	0.0527289547
+observed fitness	B	DS	Peripheral Nervous System	40	0.0318949343
+observed fitness	B	DS	Pleura	21	0.411688312
+observed fitness	B	DS	Prostate	10	0.224242424
+observed fitness	B	DS	Skin	74	0.100570159
+observed fitness	B	DS	Soft Tissue	49	-0.06
+observed fitness	B	DS	Thyroid	11	0.0818181818
+observed fitness	B	DS	Uterus	34	-0.0542398778
+observed fitness	B	DR	Biliary Tract	34	-0.288922842
+observed fitness	B	DR	Bladder/Urinary Tract	34	0.146829641
+observed fitness	B	DR	Bone	49	-0.052244898
+observed fitness	B	DR	Bowel	59	0.149094097
+observed fitness	B	DR	Breast	51	-0.0774660633
+observed fitness	B	DR	CNS/Brain	84	-0.0670041511
+observed fitness	B	DR	Cervix	18	-0.566563467
+observed fitness	B	DR	Esophagus/Stomach	62	-0.0413235627
+observed fitness	B	DR	Eye	15	0.553571429
+observed fitness	B	DR	Head and Neck	63	0.243135561
+observed fitness	B	DR	Kidney	32	0.190982405
+observed fitness	B	DR	Liver	25	0.164615385
+observed fitness	B	DR	Lung	123	0.112671061
+observed fitness	B	DR	Lymphoid	94	0.00545461113
+observed fitness	B	DR	Myeloid	43	-0.0323165207
+observed fitness	B	DR	Ovary/Fallopian Tube	56	0.10355434
+observed fitness	B	DR	Pancreas	46	0.0466851681
+observed fitness	B	DR	Peripheral Nervous System	40	-0.0330206379
+observed fitness	B	DR	Pleura	21	-0.263636364
+observed fitness	B	DR	Prostate	10	0.2
+observed fitness	B	DR	Skin	74	0.24463532
+observed fitness	B	DR	Soft Tissue	49	-0.194897959
+observed fitness	B	DR	Thyroid	11	-0.5
+observed fitness	B	DR	Uterus	34	-0.244919786
+observed fitness	B	DB	Biliary Tract	34	-0.248892284
+observed fitness	B	DB	Bladder/Urinary Tract	34	0.0132925898
+observed fitness	B	DB	Bone	49	-0.114081633
+observed fitness	B	DB	Bowel	59	0.204266511
+observed fitness	B	DB	Breast	51	-0.2560181
+observed fitness	B	DB	CNS/Brain	84	-0.161425534
+observed fitness	B	DB	Cervix	18	-0.254901961
+observed fitness	B	DB	Esophagus/Stomach	62	0.0855430485
+observed fitness	B	DB	Eye	15	-0.196428571
+observed fitness	B	DB	Head and Neck	63	0.0850134409
+observed fitness	B	DB	Kidney	32	0.355571848
+observed fitness	B	DB	Liver	25	0.156923077
+observed fitness	B	DB	Lung	123	0.0474390889
+observed fitness	B	DB	Lymphoid	94	-0.248347361
+observed fitness	B	DB	Myeloid	43	-0.0949864089
+observed fitness	B	DB	Ovary/Fallopian Tube	56	0.0704032809
+observed fitness	B	DB	Pancreas	46	0.0744372495
+observed fitness	B	DB	Peripheral Nervous System	40	-0.0795497186
+observed fitness	B	DB	Pleura	21	-0.388311688
+observed fitness	B	DB	Prostate	10	0.212121212
+observed fitness	B	DB	Skin	74	0.138393188
+observed fitness	B	DB	Soft Tissue	49	-0.122857143
+observed fitness	B	DB	Thyroid	11	-0.509090909
+observed fitness	B	DB	Uterus	34	-0.24644767
+observed fitness	B	DB_with_GCLM	Biliary Tract	34	-0.267532468
+observed fitness	B	DB_with_GCLM	Bladder/Urinary Tract	34	0.0273491215
+observed fitness	B	DB_with_GCLM	Bone	49	-0.0428571429
+observed fitness	B	DB_with_GCLM	Bowel	59	0.153769725
+observed fitness	B	DB_with_GCLM	Breast	51	-0.291945701
+observed fitness	B	DB_with_GCLM	CNS/Brain	84	-0.121717121
+observed fitness	B	DB_with_GCLM	Cervix	18	-0.453044376
+observed fitness	B	DB_with_GCLM	Esophagus/Stomach	62	0.0291858679
+observed fitness	B	DB_with_GCLM	Eye	15	-0.132142857
+observed fitness	B	DB_with_GCLM	Head and Neck	63	0.0961501536
+observed fitness	B	DB_with_GCLM	Kidney	32	0.442082111
+observed fitness	B	DB_with_GCLM	Liver	25	0.169230769
+observed fitness	B	DB_with_GCLM	Lung	123	0.0324708826
+observed fitness	B	DB_with_GCLM	Lymphoid	94	-0.27607557
+observed fitness	B	DB_with_GCLM	Myeloid	43	-0.0659921474
+observed fitness	B	DB_with_GCLM	Ovary/Fallopian Tube	56	0.143062201
+observed fitness	B	DB_with_GCLM	Pancreas	46	0.0427382054
+observed fitness	B	DB_with_GCLM	Peripheral Nervous System	40	-0.106003752
+observed fitness	B	DB_with_GCLM	Pleura	21	-0.402597403
+observed fitness	B	DB_with_GCLM	Prostate	10	0.212121212
+observed fitness	B	DB_with_GCLM	Skin	74	0.144613106
+observed fitness	B	DB_with_GCLM	Soft Tissue	49	-0.128163265
+observed fitness	B	DB_with_GCLM	Thyroid	11	-0.436363636
+observed fitness	B	DB_with_GCLM	Uterus	34	-0.146218487
+observed fitness	B	cost_GCLC	Biliary Tract	34	0.0514896868
+observed fitness	B	cost_GCLC	Bladder/Urinary Tract	34	-0.0988540871
+observed fitness	B	cost_GCLC	Bone	49	-0.00173469388
+observed fitness	B	cost_GCLC	Bowel	59	-0.0430742256
+observed fitness	B	cost_GCLC	Breast	51	0.278733032
+observed fitness	B	cost_GCLC	CNS/Brain	84	0.0891566265
+observed fitness	B	cost_GCLC	Cervix	18	0.0959752322
+observed fitness	B	cost_GCLC	Esophagus/Stomach	62	-0.0851905014
+observed fitness	B	cost_GCLC	Eye	15	0.175
+observed fitness	B	cost_GCLC	Head and Neck	63	0.0856854839
+observed fitness	B	cost_GCLC	Kidney	32	0.00916422287
+observed fitness	B	cost_GCLC	Liver	25	-0.0561538462
+observed fitness	B	cost_GCLC	Lung	123	-0.00136719506
+observed fitness	B	cost_GCLC	Lymphoid	94	0.292995701
+observed fitness	B	cost_GCLC	Myeloid	43	0.152370885
+observed fitness	B	cost_GCLC	Ovary/Fallopian Tube	56	-0.0761449077
+observed fitness	B	cost_GCLC	Pancreas	46	0.230342276
+observed fitness	B	cost_GCLC	Peripheral Nervous System	40	-0.0787992495
+observed fitness	B	cost_GCLC	Pleura	21	-0.0831168831
+observed fitness	B	cost_GCLC	Prostate	10	0.321212121
+observed fitness	B	cost_GCLC	Skin	74	0.110136986
+observed fitness	B	cost_GCLC	Soft Tissue	49	-0.105612245
+observed fitness	B	cost_GCLC	Thyroid	11	0.2
+observed fitness	B	cost_GCLC	Uterus	34	-0.17249809
+observed fitness	B	cost_GSS	Biliary Tract	34	0.0890756303
+observed fitness	B	cost_GSS	Bladder/Urinary Tract	34	0.038961039
+observed fitness	B	cost_GSS	Bone	49	0.0895918367
+observed fitness	B	cost_GSS	Bowel	59	-0.0380479252
+observed fitness	B	cost_GSS	Breast	51	0.0384615385
+observed fitness	B	cost_GSS	CNS/Brain	84	0.15156424
+observed fitness	B	cost_GSS	Cervix	18	-0.0650154799
+observed fitness	B	cost_GSS	Esophagus/Stomach	62	-0.109566619
+observed fitness	B	cost_GSS	Eye	15	0.457142857
+observed fitness	B	cost_GSS	Head and Neck	63	0.163162442
+observed fitness	B	cost_GSS	Kidney	32	-0.327346041
+observed fitness	B	cost_GSS	Liver	25	-0.306153846
+observed fitness	B	cost_GSS	Lung	123	-0.009879919
+observed fitness	B	cost_GSS	Lymphoid	94	0.24031355
+observed fitness	B	cost_GSS	Myeloid	43	0.0765629719
+observed fitness	B	cost_GSS	Ovary/Fallopian Tube	56	-0.0213943951
+observed fitness	B	cost_GSS	Pancreas	46	-0.180881899
+observed fitness	B	cost_GSS	Peripheral Nervous System	40	0.118198874
+observed fitness	B	cost_GSS	Pleura	21	0.403896104
+observed fitness	B	cost_GSS	Prostate	10	-0.296969697
+observed fitness	B	cost_GSS	Skin	74	0.039822288
+observed fitness	B	cost_GSS	Soft Tissue	49	0.0597959184
+observed fitness	B	cost_GSS	Thyroid	11	0.181818182
+observed fitness	B	cost_GSS	Uterus	34	0.094881589
+observed fitness	B	cost_GCLM	Biliary Tract	34	-0.118411001
+observed fitness	B	cost_GCLM	Bladder/Urinary Tract	34	-0.0692131398
+observed fitness	B	cost_GCLM	Bone	49	-0.14122449
+observed fitness	B	cost_GCLM	Bowel	59	0.0382817066
+observed fitness	B	cost_GCLM	Breast	51	0.281085973
+observed fitness	B	cost_GCLM	CNS/Brain	84	-0.0468563329
+observed fitness	B	cost_GCLM	Cervix	18	0.438596491
+observed fitness	B	cost_GCLM	Esophagus/Stomach	62	0.159577951
+observed fitness	B	cost_GCLM	Eye	15	0.407142857
+observed fitness	B	cost_GCLM	Head and Neck	63	0.173771121
+observed fitness	B	cost_GCLM	Kidney	32	-0.203445748
+observed fitness	B	cost_GCLM	Liver	25	-0.188461538
+observed fitness	B	cost_GCLM	Lung	123	-0.0223587984
+observed fitness	B	cost_GCLM	Lymphoid	94	0.32319474
+observed fitness	B	cost_GCLM	Myeloid	43	-0.0800362428
+observed fitness	B	cost_GCLM	Ovary/Fallopian Tube	56	-0.304579631
+observed fitness	B	cost_GCLM	Pancreas	46	-0.147702744
+observed fitness	B	cost_GCLM	Peripheral Nervous System	40	0.209005629
+observed fitness	B	cost_GCLM	Pleura	21	0.262337662
+observed fitness	B	cost_GCLM	Prostate	10	-0.212121212
+observed fitness	B	cost_GCLM	Skin	74	0.0277378749
+observed fitness	B	cost_GCLM	Soft Tissue	49	-0.147346939
+observed fitness	B	cost_GCLM	Thyroid	11	-0.0636363636
+observed fitness	B	cost_GCLM	Uterus	34	-0.157219251
+observed fitness	B	cost_EIF3A	Biliary Tract	34	0.0777692895
+observed fitness	B	cost_EIF3A	Bladder/Urinary Tract	34	0.0169595111
+observed fitness	B	cost_EIF3A	Bone	49	0.0293877551
+observed fitness	B	cost_EIF3A	Bowel	59	-0.225189947
+observed fitness	B	cost_EIF3A	Breast	51	0.0932126697
+observed fitness	B	cost_EIF3A	CNS/Brain	84	0.0466538423
+observed fitness	B	cost_EIF3A	Cervix	18	0.207430341
+observed fitness	B	cost_EIF3A	Esophagus/Stomach	62	0.133388734
+observed fitness	B	cost_EIF3A	Eye	15	0.05
+observed fitness	B	cost_EIF3A	Head and Neck	63	-0.0921658986
+observed fitness	B	cost_EIF3A	Kidney	32	0.0384897361
+observed fitness	B	cost_EIF3A	Liver	25	0.0646153846
+observed fitness	B	cost_EIF3A	Lung	123	-0.0446595555
+observed fitness	B	cost_EIF3A	Lymphoid	94	-0.0571831088
+observed fitness	B	cost_EIF3A	Myeloid	43	-0.207792208
+observed fitness	B	cost_EIF3A	Ovary/Fallopian Tube	56	-0.0622693096
+observed fitness	B	cost_EIF3A	Pancreas	46	0.0459451126
+observed fitness	B	cost_EIF3A	Peripheral Nervous System	40	0.150469043
+observed fitness	B	cost_EIF3A	Pleura	21	-0.103896104
+observed fitness	B	cost_EIF3A	Prostate	10	0.43030303
+observed fitness	B	cost_EIF3A	Skin	74	0.0374527953
+observed fitness	B	cost_EIF3A	Soft Tissue	49	-0.209693878
+observed fitness	B	cost_EIF3A	Thyroid	11	-0.1
+observed fitness	B	cost_EIF3A	Uterus	34	-0.36867838
+observed fitness	B	cost_PCNA	Biliary Tract	34	0.0927425516
+observed fitness	B	cost_PCNA	Bladder/Urinary Tract	34	0.185637892
+observed fitness	B	cost_PCNA	Bone	49	-0.334387755
+observed fitness	B	cost_PCNA	Bowel	59	-0.138690824
+observed fitness	B	cost_PCNA	Breast	51	0.20361991
+observed fitness	B	cost_PCNA	CNS/Brain	84	0.00461678647
+observed fitness	B	cost_PCNA	Cervix	18	-0.37254902
+observed fitness	B	cost_PCNA	Esophagus/Stomach	62	-0.00304701468
+observed fitness	B	cost_PCNA	Eye	15	0.532142857
+observed fitness	B	cost_PCNA	Head and Neck	63	-0.0350422427
+observed fitness	B	cost_PCNA	Kidney	32	-0.248533724
+observed fitness	B	cost_PCNA	Liver	25	-0.502307692
+observed fitness	B	cost_PCNA	Lung	123	0.0765564742
+observed fitness	B	cost_PCNA	Lymphoid	94	-0.0121012896
+observed fitness	B	cost_PCNA	Myeloid	43	-0.0347327092
+observed fitness	B	cost_PCNA	Ovary/Fallopian Tube	56	0.004784689
+observed fitness	B	cost_PCNA	Pancreas	46	-0.18852914
+observed fitness	B	cost_PCNA	Peripheral Nervous System	40	-0.102626642
+observed fitness	B	cost_PCNA	Pleura	21	0.161038961
+observed fitness	B	cost_PCNA	Prostate	10	-0.0545454545
+observed fitness	B	cost_PCNA	Skin	74	0.0514624213
+observed fitness	B	cost_PCNA	Soft Tissue	49	0.005
+observed fitness	B	cost_PCNA	Thyroid	11	0.227272727
+observed fitness	B	cost_PCNA	Uterus	34	0.183193277
+observed fitness	B	cost_GPX4	Biliary Tract	34	0.140106952
+observed fitness	B	cost_GPX4	Bladder/Urinary Tract	34	0.0551566081
+observed fitness	B	cost_GPX4	Bone	49	-0.198265306
+observed fitness	B	cost_GPX4	Bowel	59	-0.0966101695
+observed fitness	B	cost_GPX4	Breast	51	-0.0707692308
+observed fitness	B	cost_GPX4	CNS/Brain	84	-0.0850663157
+observed fitness	B	cost_GPX4	Cervix	18	0.488132095
+observed fitness	B	cost_GPX4	Esophagus/Stomach	62	-0.0329127949
+observed fitness	B	cost_GPX4	Eye	15	-0.496428571
+observed fitness	B	cost_GPX4	Head and Neck	63	-0.235023041
+observed fitness	B	cost_GPX4	Kidney	32	-0.0810117302
+observed fitness	B	cost_GPX4	Liver	25	0.201538462
+observed fitness	B	cost_GPX4	Lung	123	-0.175542686
+observed fitness	B	cost_GPX4	Lymphoid	94	-0.0964996568
+observed fitness	B	cost_GPX4	Myeloid	43	-0.0534581697
+observed fitness	B	cost_GPX4	Ovary/Fallopian Tube	56	-0.110526316
+observed fitness	B	cost_GPX4	Pancreas	46	0.142645698
+observed fitness	B	cost_GPX4	Peripheral Nervous System	40	2.72649639e-17
+observed fitness	B	cost_GPX4	Pleura	21	-0.127272727
+observed fitness	B	cost_GPX4	Prostate	10	0.393939394
+observed fitness	B	cost_GPX4	Skin	74	-0.216082932
+observed fitness	B	cost_GPX4	Soft Tissue	49	-0.191836735
+observed fitness	B	cost_GPX4	Thyroid	11	-0.109090909
+observed fitness	B	cost_GPX4	Uterus	34	-0.249197861
+observed fitness	B_with_GCLM	DB_with_GCLM	Biliary Tract	34	-0.160580596
+observed fitness	B_with_GCLM	DB_with_GCLM	Bladder/Urinary Tract	34	-0.130328495
+observed fitness	B_with_GCLM	DB_with_GCLM	Bone	49	-0.0453061224
+observed fitness	B_with_GCLM	DB_with_GCLM	Bowel	59	0.131268264
+observed fitness	B_with_GCLM	DB_with_GCLM	Breast	51	-0.286063348
+observed fitness	B_with_GCLM	DB_with_GCLM	CNS/Brain	84	-0.0794978232
+observed fitness	B_with_GCLM	DB_with_GCLM	Cervix	18	-0.51496388
+observed fitness	B_with_GCLM	DB_with_GCLM	Esophagus/Stomach	62	-0.0461584951
+observed fitness	B_with_GCLM	DB_with_GCLM	Eye	15	-0.382142857
+observed fitness	B_with_GCLM	DB_with_GCLM	Head and Neck	63	0.0443068356
+observed fitness	B_with_GCLM	DB_with_GCLM	Kidney	32	0.434750733
+observed fitness	B_with_GCLM	DB_with_GCLM	Liver	25	0.0853846154
+observed fitness	B_with_GCLM	DB_with_GCLM	Lung	123	0.0647353962
+observed fitness	B_with_GCLM	DB_with_GCLM	Lymphoid	94	-0.239013113
+observed fitness	B_with_GCLM	DB_with_GCLM	Myeloid	43	-0.0658411356
+observed fitness	B_with_GCLM	DB_with_GCLM	Ovary/Fallopian Tube	56	0.0467532468
+observed fitness	B_with_GCLM	DB_with_GCLM	Pancreas	46	0.081097749
+observed fitness	B_with_GCLM	DB_with_GCLM	Peripheral Nervous System	40	-0.20750469
+observed fitness	B_with_GCLM	DB_with_GCLM	Pleura	21	-0.393506494
+observed fitness	B_with_GCLM	DB_with_GCLM	Prostate	10	0.260606061
+observed fitness	B_with_GCLM	DB_with_GCLM	Skin	74	0.205509071
+observed fitness	B_with_GCLM	DB_with_GCLM	Soft Tissue	49	-0.164387755
+observed fitness	B_with_GCLM	DB_with_GCLM	Thyroid	11	-0.581818182
+observed fitness	B_with_GCLM	DB_with_GCLM	Uterus	34	-0.133384263
+observed fitness	B_with_GCLM	DB	Biliary Tract	34	-0.158441558
+observed fitness	B_with_GCLM	DB	Bladder/Urinary Tract	34	-0.106493506
+observed fitness	B_with_GCLM	DB	Bone	49	-0.134591837
+observed fitness	B_with_GCLM	DB	Bowel	59	0.181648159
+observed fitness	B_with_GCLM	DB	Breast	51	-0.25158371
+observed fitness	B_with_GCLM	DB	CNS/Brain	84	-0.142634403
+observed fitness	B_with_GCLM	DB	Cervix	18	-0.333333333
+observed fitness	B_with_GCLM	DB	Esophagus/Stomach	62	0.00123391504
+observed fitness	B_with_GCLM	DB	Eye	15	-0.389285714
+observed fitness	B_with_GCLM	DB	Head and Neck	63	0.0394105223
+observed fitness	B_with_GCLM	DB	Kidney	32	0.31414956
+observed fitness	B_with_GCLM	DB	Liver	25	0.106153846
+observed fitness	B_with_GCLM	DB	Lung	123	0.057918768
+observed fitness	B_with_GCLM	DB	Lymphoid	94	-0.215995376
+observed fitness	B_with_GCLM	DB	Myeloid	43	-0.0918151616
+observed fitness	B_with_GCLM	DB	Ovary/Fallopian Tube	56	-0.0131237184
+observed fitness	B_with_GCLM	DB	Pancreas	46	0.133888375
+observed fitness	B_with_GCLM	DB	Peripheral Nervous System	40	-0.15272045
+observed fitness	B_with_GCLM	DB	Pleura	21	-0.3
+observed fitness	B_with_GCLM	DB	Prostate	10	0.260606061
+observed fitness	B_with_GCLM	DB	Skin	74	0.189633469
+observed fitness	B_with_GCLM	DB	Soft Tissue	49	-0.200102041
+observed fitness	B_with_GCLM	DB	Thyroid	11	-0.6
+observed fitness	B_with_GCLM	DB	Uterus	34	-0.166080978
+observed fitness	B	DB_with_GCLM	Biliary Tract	34	-0.267532468
+observed fitness	B	DB_with_GCLM	Bladder/Urinary Tract	34	0.0273491215
+observed fitness	B	DB_with_GCLM	Bone	49	-0.0428571429
+observed fitness	B	DB_with_GCLM	Bowel	59	0.153769725
+observed fitness	B	DB_with_GCLM	Breast	51	-0.291945701
+observed fitness	B	DB_with_GCLM	CNS/Brain	84	-0.121717121
+observed fitness	B	DB_with_GCLM	Cervix	18	-0.453044376
+observed fitness	B	DB_with_GCLM	Esophagus/Stomach	62	0.0291858679
+observed fitness	B	DB_with_GCLM	Eye	15	-0.132142857
+observed fitness	B	DB_with_GCLM	Head and Neck	63	0.0961501536
+observed fitness	B	DB_with_GCLM	Kidney	32	0.442082111
+observed fitness	B	DB_with_GCLM	Liver	25	0.169230769
+observed fitness	B	DB_with_GCLM	Lung	123	0.0324708826
+observed fitness	B	DB_with_GCLM	Lymphoid	94	-0.27607557
+observed fitness	B	DB_with_GCLM	Myeloid	43	-0.0659921474
+observed fitness	B	DB_with_GCLM	Ovary/Fallopian Tube	56	0.143062201
+observed fitness	B	DB_with_GCLM	Pancreas	46	0.0427382054
+observed fitness	B	DB_with_GCLM	Peripheral Nervous System	40	-0.106003752
+observed fitness	B	DB_with_GCLM	Pleura	21	-0.402597403
+observed fitness	B	DB_with_GCLM	Prostate	10	0.212121212
+observed fitness	B	DB_with_GCLM	Skin	74	0.144613106
+observed fitness	B	DB_with_GCLM	Soft Tissue	49	-0.128163265
+observed fitness	B	DB_with_GCLM	Thyroid	11	-0.436363636
+observed fitness	B	DB_with_GCLM	Uterus	34	-0.146218487
+CCLE	S	GSH_signal	Bladder/Urinary Tract	23	0.226284585
+CCLE	S	GSH_signal	Bone	13	0.549450549
+CCLE	S	GSH_signal	Bowel	40	0.238649156
+CCLE	S	GSH_signal	Breast	33	0.194518717
+CCLE	S	GSH_signal	CNS/Brain	44	0.323044397
+CCLE	S	GSH_signal	Esophagus/Stomach	50	0.36182473
+CCLE	S	GSH_signal	Head and Neck	28	0.3136289
+CCLE	S	GSH_signal	Kidney	19	0.715789474
+CCLE	S	GSH_signal	Liver	22	0.329192547
+CCLE	S	GSH_signal	Lung	102	0.491345822
+CCLE	S	GSH_signal	Lymphoid	58	0.0773016703
+CCLE	S	GSH_signal	Myeloid	31	0.320564516
+CCLE	S	GSH_signal	Ovary/Fallopian Tube	40	0.279549719
+CCLE	S	GSH_signal	Pancreas	35	0.403921569
+CCLE	S	GSH_signal	Peripheral Nervous System	16	-0.15
+CCLE	S	GSH_signal	Skin	35	0.348459384
+CCLE	S	GSH_signal	Uterus	24	0.413913043
+CCLE	S	GSSG_signal	Bladder/Urinary Tract	23	0.366600791
+CCLE	S	GSSG_signal	Bone	13	0.32967033
+CCLE	S	GSSG_signal	Bowel	40	0.289493433
+CCLE	S	GSSG_signal	Breast	33	0.181818182
+CCLE	S	GSSG_signal	CNS/Brain	44	0.338548273
+CCLE	S	GSSG_signal	Esophagus/Stomach	50	0.254453782
+CCLE	S	GSSG_signal	Head and Neck	28	0.0421455939
+CCLE	S	GSSG_signal	Kidney	19	0.666666667
+CCLE	S	GSSG_signal	Liver	22	0.212874082
+CCLE	S	GSSG_signal	Lung	102	0.409536842
+CCLE	S	GSSG_signal	Lymphoid	58	0.113414747
+CCLE	S	GSSG_signal	Myeloid	31	0.225403226
+CCLE	S	GSSG_signal	Ovary/Fallopian Tube	40	0.178986867
+CCLE	S	GSSG_signal	Pancreas	35	0.330252101
+CCLE	S	GSSG_signal	Peripheral Nervous System	16	-0.111764706
+CCLE	S	GSSG_signal	Skin	35	0.304201681
+CCLE	S	GSSG_signal	Uterus	24	0.300869565
+CCLE	R	GSH_signal	Bladder/Urinary Tract	23	0.160079051
+CCLE	R	GSH_signal	Bone	13	0.032967033
+CCLE	R	GSH_signal	Bowel	40	-0.0932457786
+CCLE	R	GSH_signal	Breast	33	0.185160428
+CCLE	R	GSH_signal	CNS/Brain	44	0.437914024
+CCLE	R	GSH_signal	Esophagus/Stomach	50	0.406866747
+CCLE	R	GSH_signal	Head and Neck	28	0.538587849
+CCLE	R	GSH_signal	Kidney	19	0.326315789
+CCLE	R	GSH_signal	Liver	22	0.364201016
+CCLE	R	GSH_signal	Lung	102	0.547947142
+CCLE	R	GSH_signal	Lymphoid	58	0.0588452429
+CCLE	R	GSH_signal	Myeloid	31	0.0141129032
+CCLE	R	GSH_signal	Ovary/Fallopian Tube	40	0.35684803
+CCLE	R	GSH_signal	Pancreas	35	0.22464986
+CCLE	R	GSH_signal	Peripheral Nervous System	16	0.570588235
+CCLE	R	GSH_signal	Skin	35	0.331652661
+CCLE	R	GSH_signal	Uterus	24	0.355652174
+CCLE	R	GSSG_signal	Bladder/Urinary Tract	23	0.182806324
+CCLE	R	GSSG_signal	Bone	13	0.274725275
+CCLE	R	GSSG_signal	Bowel	40	0.012195122
+CCLE	R	GSSG_signal	Breast	33	0.248997326
+CCLE	R	GSSG_signal	CNS/Brain	44	0.547145877
+CCLE	R	GSSG_signal	Esophagus/Stomach	50	0.267418968
+CCLE	R	GSSG_signal	Head and Neck	28	0.1893815
+CCLE	R	GSSG_signal	Kidney	19	0.385964912
+CCLE	R	GSSG_signal	Liver	22	0.200451722
+CCLE	R	GSSG_signal	Lung	102	0.477718531
+CCLE	R	GSSG_signal	Lymphoid	58	0.0528776646
+CCLE	R	GSSG_signal	Myeloid	31	0.0201612903
+CCLE	R	GSSG_signal	Ovary/Fallopian Tube	40	0.197185741
+CCLE	R	GSSG_signal	Pancreas	35	0.107002801
+CCLE	R	GSSG_signal	Peripheral Nervous System	16	0.467647059
+CCLE	R	GSSG_signal	Skin	35	0.18907563
+CCLE	R	GSSG_signal	Uterus	24	0.08
+CCLE	B	GSH_signal	Bladder/Urinary Tract	23	-0.0286561265
+CCLE	B	GSH_signal	Bone	13	-0.43956044
+CCLE	B	GSH_signal	Bowel	40	-0.124202627
+CCLE	B	GSH_signal	Breast	33	0.0614973262
+CCLE	B	GSH_signal	CNS/Brain	44	0.149682875
+CCLE	B	GSH_signal	Esophagus/Stomach	50	0.164465786
+CCLE	B	GSH_signal	Head and Neck	28	0.226600985
+CCLE	B	GSH_signal	Kidney	19	0.0561403509
+CCLE	B	GSH_signal	Liver	22	0.203839639
+CCLE	B	GSH_signal	Lung	102	0.227587065
+CCLE	B	GSH_signal	Lymphoid	58	-0.042788151
+CCLE	B	GSH_signal	Myeloid	31	-0.190725806
+CCLE	B	GSH_signal	Ovary/Fallopian Tube	40	0.167542214
+CCLE	B	GSH_signal	Pancreas	35	-0.0263305322
+CCLE	B	GSH_signal	Peripheral Nervous System	16	0.473529412
+CCLE	B	GSH_signal	Skin	35	0.208963585
+CCLE	B	GSH_signal	Uterus	24	0.204347826
+CCLE	B	GSSG_signal	Bladder/Urinary Tract	23	-0.0820158103
+CCLE	B	GSSG_signal	Bone	13	-0.269230769
+CCLE	B	GSSG_signal	Bowel	40	-0.0810506567
+CCLE	B	GSSG_signal	Breast	33	0.163435829
+CCLE	B	GSSG_signal	CNS/Brain	44	0.240591966
+CCLE	B	GSSG_signal	Esophagus/Stomach	50	0.103193277
+CCLE	B	GSSG_signal	Head and Neck	28	0.0492610837
+CCLE	B	GSSG_signal	Kidney	19	0.219298246
+CCLE	B	GSSG_signal	Liver	22	0.0491247883
+CCLE	B	GSSG_signal	Lung	102	0.160536271
+CCLE	B	GSSG_signal	Lymphoid	58	-0.077547756
+CCLE	B	GSSG_signal	Myeloid	31	-0.141935484
+CCLE	B	GSSG_signal	Ovary/Fallopian Tube	40	0.0943714822
+CCLE	B	GSSG_signal	Pancreas	35	-0.169467787
+CCLE	B	GSSG_signal	Peripheral Nervous System	16	0.423529412
+CCLE	B	GSSG_signal	Skin	35	0.103921569
+CCLE	B	GSSG_signal	Uterus	24	-0.0634782609
+CCLE	DS	GSH_signal	Bladder/Urinary Tract	23	0.245059289
+CCLE	DS	GSH_signal	Bone	13	-0.0494505495
+CCLE	DS	GSH_signal	Bowel	40	-0.3630394
+CCLE	DS	GSH_signal	Breast	33	-0.0802139037
+CCLE	DS	GSH_signal	CNS/Brain	44	0.0111346018
+CCLE	DS	GSH_signal	Esophagus/Stomach	50	-0.155342137
+CCLE	DS	GSH_signal	Head and Neck	28	-0.178434592
+CCLE	DS	GSH_signal	Kidney	19	-0.435087719
+CCLE	DS	GSH_signal	Liver	22	-0.483907397
+CCLE	DS	GSH_signal	Lung	102	-0.0526940758
+CCLE	DS	GSH_signal	Lymphoid	58	-0.0725029992
+CCLE	DS	GSH_signal	Myeloid	31	-0.0173387097
+CCLE	DS	GSH_signal	Ovary/Fallopian Tube	40	-0.294371482
+CCLE	DS	GSH_signal	Pancreas	35	-0.159383754
+CCLE	DS	GSH_signal	Peripheral Nervous System	16	0.255882353
+CCLE	DS	GSH_signal	Skin	35	0.0521008403
+CCLE	DS	GSH_signal	Uterus	24	-0.133043478
+CCLE	DS	GSSG_signal	Bladder/Urinary Tract	23	0.273715415
+CCLE	DS	GSSG_signal	Bone	13	-0.181318681
+CCLE	DS	GSSG_signal	Bowel	40	-0.352345216
+CCLE	DS	GSSG_signal	Breast	33	-0.0327540107
+CCLE	DS	GSSG_signal	CNS/Brain	44	0.0704721635
+CCLE	DS	GSSG_signal	Esophagus/Stomach	50	-0.241680672
+CCLE	DS	GSSG_signal	Head and Neck	28	-0.177339901
+CCLE	DS	GSSG_signal	Kidney	19	-0.436842105
+CCLE	DS	GSSG_signal	Liver	22	-0.3608131
+CCLE	DS	GSSG_signal	Lung	102	-0.0259710151
+CCLE	DS	GSSG_signal	Lymphoid	58	-0.133163124
+CCLE	DS	GSSG_signal	Myeloid	31	-0.089516129
+CCLE	DS	GSSG_signal	Ovary/Fallopian Tube	40	-0.241838649
+CCLE	DS	GSSG_signal	Pancreas	35	-0.334733894
+CCLE	DS	GSSG_signal	Peripheral Nervous System	16	0.0411764706
+CCLE	DS	GSSG_signal	Skin	35	-0.062464986
+CCLE	DS	GSSG_signal	Uterus	24	-0.159130435
+CCLE	DR	GSH_signal	Bladder/Urinary Tract	23	-0.100790514
+CCLE	DR	GSH_signal	Bone	13	0.0164835165
+CCLE	DR	GSH_signal	Bowel	40	0.116510319
+CCLE	DR	GSH_signal	Breast	33	0.322860963
+CCLE	DR	GSH_signal	CNS/Brain	44	-0.169415081
+CCLE	DR	GSH_signal	Esophagus/Stomach	50	0.0765906363
+CCLE	DR	GSH_signal	Head and Neck	28	0.237000547
+CCLE	DR	GSH_signal	Kidney	19	0.131578947
+CCLE	DR	GSH_signal	Liver	22	0.304347826
+CCLE	DR	GSH_signal	Lung	102	-0.0798581857
+CCLE	DR	GSH_signal	Lymphoid	58	0.0359592728
+CCLE	DR	GSH_signal	Myeloid	31	0.235887097
+CCLE	DR	GSH_signal	Ovary/Fallopian Tube	40	-0.025891182
+CCLE	DR	GSH_signal	Pancreas	35	-0.0773109244
+CCLE	DR	GSH_signal	Peripheral Nervous System	16	-0.0529411765
+CCLE	DR	GSH_signal	Skin	35	0.281792717
+CCLE	DR	GSH_signal	Uterus	24	-0.112173913
+CCLE	DR	GSSG_signal	Bladder/Urinary Tract	23	0.0622529644
+CCLE	DR	GSSG_signal	Bone	13	-0.043956044
+CCLE	DR	GSSG_signal	Bowel	40	0.135272045
+CCLE	DR	GSSG_signal	Breast	33	0.317847594
+CCLE	DR	GSSG_signal	CNS/Brain	44	-0.265116279
+CCLE	DR	GSSG_signal	Esophagus/Stomach	50	0.108379352
+CCLE	DR	GSSG_signal	Head and Neck	28	0.173508484
+CCLE	DR	GSSG_signal	Kidney	19	0.0157894737
+CCLE	DR	GSSG_signal	Liver	22	0.131564088
+CCLE	DR	GSSG_signal	Lung	102	-0.0212891078
+CCLE	DR	GSSG_signal	Lymphoid	58	-0.0654280353
+CCLE	DR	GSSG_signal	Myeloid	31	0.231048387
+CCLE	DR	GSSG_signal	Ovary/Fallopian Tube	40	-0.0168855535
+CCLE	DR	GSSG_signal	Pancreas	35	-0.175070028
+CCLE	DR	GSSG_signal	Peripheral Nervous System	16	0.0441176471
+CCLE	DR	GSSG_signal	Skin	35	0.151540616
+CCLE	DR	GSSG_signal	Uterus	24	-0.0617391304
+CCLE	DB	GSH_signal	Bladder/Urinary Tract	23	-0.336956522
+CCLE	DB	GSH_signal	Bone	13	-0.043956044
+CCLE	DB	GSH_signal	Bowel	40	0.251407129
+CCLE	DB	GSH_signal	Breast	33	0.224264706
+CCLE	DB	GSH_signal	CNS/Brain	44	-0.141789993
+CCLE	DB	GSH_signal	Esophagus/Stomach	50	0.131236495
+CCLE	DB	GSH_signal	Head and Neck	28	0.348111658
+CCLE	DB	GSH_signal	Kidney	19	0.447368421
+CCLE	DB	GSH_signal	Liver	22	0.412761152
+CCLE	DB	GSH_signal	Lung	102	-0.0146846781
+CCLE	DB	GSH_signal	Lymphoid	58	0.0824079486
+CCLE	DB	GSH_signal	Myeloid	31	0.166532258
+CCLE	DB	GSH_signal	Ovary/Fallopian Tube	40	0.184803002
+CCLE	DB	GSH_signal	Pancreas	35	0.0383753501
+CCLE	DB	GSH_signal	Peripheral Nervous System	16	-0.0617647059
+CCLE	DB	GSH_signal	Skin	35	0.157983193
+CCLE	DB	GSH_signal	Uterus	24	0.146086957
+CCLE	DB	GSSG_signal	Bladder/Urinary Tract	23	-0.230237154
+CCLE	DB	GSSG_signal	Bone	13	0.043956044
+CCLE	DB	GSSG_signal	Bowel	40	0.318386492
+CCLE	DB	GSSG_signal	Breast	33	0.192513369
+CCLE	DB	GSSG_signal	CNS/Brain	44	-0.251585624
+CCLE	DB	GSSG_signal	Esophagus/Stomach	50	0.194621849
+CCLE	DB	GSSG_signal	Head and Neck	28	0.287356322
+CCLE	DB	GSSG_signal	Kidney	19	0.343859649
+CCLE	DB	GSSG_signal	Liver	22	0.263692829
+CCLE	DB	GSSG_signal	Lung	102	0.0342265523
+CCLE	DB	GSSG_signal	Lymphoid	58	0.104371097
+CCLE	DB	GSSG_signal	Myeloid	31	0.191935484
+CCLE	DB	GSSG_signal	Ovary/Fallopian Tube	40	0.184990619
+CCLE	DB	GSSG_signal	Pancreas	35	-0.0554621849
+CCLE	DB	GSSG_signal	Peripheral Nervous System	16	0.152941176
+CCLE	DB	GSSG_signal	Skin	35	0.168627451
+CCLE	DB	GSSG_signal	Uterus	24	0.150434783
+CCLE	GSH_signal	GSSG_signal	Bladder/Urinary Tract	23	0.838932806
+CCLE	GSH_signal	GSSG_signal	Bone	13	0.813186813
+CCLE	GSH_signal	GSSG_signal	Bowel	40	0.802251407
+CCLE	GSH_signal	GSSG_signal	Breast	33	0.830882353
+CCLE	GSH_signal	GSSG_signal	CNS/Brain	44	0.902889359
+CCLE	GSH_signal	GSSG_signal	Esophagus/Stomach	50	0.888787515
+CCLE	GSH_signal	GSSG_signal	Head and Neck	28	0.625068418
+CCLE	GSH_signal	GSSG_signal	Kidney	19	0.861403509
+CCLE	GSH_signal	GSSG_signal	Liver	22	0.872388481
+CCLE	GSH_signal	GSSG_signal	Lung	102	0.800182074
+CCLE	GSH_signal	GSSG_signal	Lymphoid	58	0.767633578
+CCLE	GSH_signal	GSSG_signal	Myeloid	31	0.8375
+CCLE	GSH_signal	GSSG_signal	Ovary/Fallopian Tube	40	0.824953096
+CCLE	GSH_signal	GSSG_signal	Pancreas	35	0.610084034
+CCLE	GSH_signal	GSSG_signal	Peripheral Nervous System	16	0.855882353
+CCLE	GSH_signal	GSSG_signal	Skin	35	0.776190476
+CCLE	GSH_signal	GSSG_signal	Uterus	24	0.63826087
+CTD2	S	CTD2	Bladder/Urinary Tract	18	-0.345717234
+CTD2	S	CTD2	Bone	11	-0.336363636
+CTD2	S	CTD2	Bowel	35	-0.353040081
+CTD2	S	CTD2	Breast	25	0.280985457
+CTD2	S	CTD2	CNS/Brain	41	-0.075622932
+CTD2	S	CTD2	Esophagus/Stomach	47	-0.0139916744
+CTD2	S	CTD2	Head and Neck	26	0.0639316239
+CTD2	S	CTD2	Kidney	17	0.129901961
+CTD2	S	CTD2	Liver	20	-0.333834586
+CTD2	S	CTD2	Lung	79	-0.422982126
+CTD2	S	CTD2	Lymphoid	55	0.0217893218
+CTD2	S	CTD2	Myeloid	28	0.252326218
+CTD2	S	CTD2	Ovary/Fallopian Tube	32	-0.106671554
+CTD2	S	CTD2	Pancreas	34	-0.294117647
+CTD2	S	CTD2	Peripheral Nervous System	14	0.032967033
+CTD2	S	CTD2	Skin	30	-0.143207216
+CTD2	S	CTD2	Uterus	20	-0.25112782
+CTD2	R	CTD2	Bladder/Urinary Tract	18	-0.415892673
+CTD2	R	CTD2	Bone	11	-0.0727272727
+CTD2	R	CTD2	Bowel	35	-0.436817053
+CTD2	R	CTD2	Breast	25	0.0284834572
+CTD2	R	CTD2	CNS/Brain	41	-0.314514729
+CTD2	R	CTD2	Esophagus/Stomach	47	0.0997918594
+CTD2	R	CTD2	Head and Neck	26	0.215726496
+CTD2	R	CTD2	Kidney	17	0.0710784314
+CTD2	R	CTD2	Liver	20	-0.291729323
+CTD2	R	CTD2	Lung	79	-0.431867283
+CTD2	R	CTD2	Lymphoid	55	0.0101010101
+CTD2	R	CTD2	Myeloid	28	-0.0711548987
+CTD2	R	CTD2	Ovary/Fallopian Tube	32	-0.193548387
+CTD2	R	CTD2	Pancreas	34	-0.0499618029
+CTD2	R	CTD2	Peripheral Nervous System	14	0.0725274725
+CTD2	R	CTD2	Skin	30	-0.334744083
+CTD2	R	CTD2	Uterus	20	-0.22556391
+CTD2	B	CTD2	Bladder/Urinary Tract	18	-0.0464396285
+CTD2	B	CTD2	Bone	11	-0.0363636364
+CTD2	B	CTD2	Bowel	35	-0.294200068
+CTD2	B	CTD2	Breast	25	-0.114703652
+CTD2	B	CTD2	CNS/Brain	41	-0.228437013
+CTD2	B	CTD2	Esophagus/Stomach	47	0.0651017576
+CTD2	B	CTD2	Head and Neck	26	0.228717949
+CTD2	B	CTD2	Kidney	17	-0.110294118
+CTD2	B	CTD2	Liver	20	-0.14887218
+CTD2	B	CTD2	Lung	79	-0.178883757
+CTD2	B	CTD2	Lymphoid	55	-0.0424963925
+CTD2	B	CTD2	Myeloid	28	-0.23316913
+CTD2	B	CTD2	Ovary/Fallopian Tube	32	-0.148093842
+CTD2	B	CTD2	Pancreas	34	0.187165775
+CTD2	B	CTD2	Peripheral Nervous System	14	-0.107692308
+CTD2	B	CTD2	Skin	30	-0.105345277
+CTD2	B	CTD2	Uterus	20	-0.129323308
+CTD2	DB	CTD2	Bladder/Urinary Tract	18	0.360165119
+CTD2	DB	CTD2	Bone	11	0.445454545
+CTD2	DB	CTD2	Bowel	35	-0.119921551
+CTD2	DB	CTD2	Breast	25	-0.0238645182
+CTD2	DB	CTD2	CNS/Brain	41	0.207178954
+CTD2	DB	CTD2	Esophagus/Stomach	47	0.0139916744
+CTD2	DB	CTD2	Head and Neck	26	0.0598290598
+CTD2	DB	CTD2	Kidney	17	-0.00490196078
+CTD2	DB	CTD2	Liver	20	-0.4
+CTD2	DB	CTD2	Lung	79	-0.0359909688
+CTD2	DB	CTD2	Lymphoid	55	-0.230952381
+CTD2	DB	CTD2	Myeloid	28	-0.0339354132
+CTD2	DB	CTD2	Ovary/Fallopian Tube	32	-0.129765396
+CTD2	DB	CTD2	Pancreas	34	0.0814362108
+CTD2	DB	CTD2	Peripheral Nervous System	14	-0.265934066
+CTD2	DB	CTD2	Skin	30	-0.0521158452
+CTD2	DB	CTD2	Uterus	20	-0.0015037594
+PRISM	S	PRISM	Bladder/Urinary Tract	19	-0.269416437
+PRISM	S	PRISM	Bowel	19	-0.247476987
+PRISM	S	PRISM	Breast	13	-0.335164835
+PRISM	S	PRISM	CNS/Brain	26	0.0912820513
+PRISM	S	PRISM	Esophagus/Stomach	28	-0.134099617
+PRISM	S	PRISM	Head and Neck	19	0.049122807
+PRISM	S	PRISM	Kidney	12	-0.0909090909
+PRISM	S	PRISM	Liver	12	-0.713286713
+PRISM	S	PRISM	Lung	56	-0.505263158
+PRISM	S	PRISM	Ovary/Fallopian Tube	25	-0.140769231
+PRISM	S	PRISM	Pancreas	25	-0.0853846154
+PRISM	S	PRISM	Skin	24	0.19826087
+PRISM	S	PRISM	Uterus	16	-0.635294118
+PRISM	R	PRISM	Bladder/Urinary Tract	19	-0.275559482
+PRISM	R	PRISM	Bowel	19	0.179903484
+PRISM	R	PRISM	Breast	13	0.241758242
+PRISM	R	PRISM	CNS/Brain	26	-0.225982906
+PRISM	R	PRISM	Esophagus/Stomach	28	0.111111111
+PRISM	R	PRISM	Head and Neck	19	0.0210526316
+PRISM	R	PRISM	Kidney	12	0.0839160839
+PRISM	R	PRISM	Liver	12	-0.846153846
+PRISM	R	PRISM	Lung	56	-0.354135338
+PRISM	R	PRISM	Ovary/Fallopian Tube	25	-0.165384615
+PRISM	R	PRISM	Pancreas	25	0.124615385
+PRISM	R	PRISM	Skin	24	-0.331304348
+PRISM	R	PRISM	Uterus	16	-0.264705882
+PRISM	B	PRISM	Bladder/Urinary Tract	19	-0.270294015
+PRISM	B	PRISM	Bowel	19	0.380868839
+PRISM	B	PRISM	Breast	13	0.313186813
+PRISM	B	PRISM	CNS/Brain	26	-0.380512821
+PRISM	B	PRISM	Esophagus/Stomach	28	0.271483306
+PRISM	B	PRISM	Head and Neck	19	-0.147368421
+PRISM	B	PRISM	Kidney	12	0.118881119
+PRISM	B	PRISM	Liver	12	-0.629370629
+PRISM	B	PRISM	Lung	56	0.0265208476
+PRISM	B	PRISM	Ovary/Fallopian Tube	25	-0.0184615385
+PRISM	B	PRISM	Pancreas	25	0.179230769
+PRISM	B	PRISM	Skin	24	-0.487826087
+PRISM	B	PRISM	Uterus	16	0.111764706
+PRISM	DB	PRISM	Bladder/Urinary Tract	19	-0.12110576
+PRISM	DB	PRISM	Bowel	19	0.491443663
+PRISM	DB	PRISM	Breast	13	-0.39010989
+PRISM	DB	PRISM	CNS/Brain	26	-0.112478632
+PRISM	DB	PRISM	Esophagus/Stomach	28	0.0180623974
+PRISM	DB	PRISM	Head and Neck	19	0.214035088
+PRISM	DB	PRISM	Kidney	12	-0.517482517
+PRISM	DB	PRISM	Liver	12	0.370629371
+PRISM	DB	PRISM	Lung	56	-0.310868079
+PRISM	DB	PRISM	Ovary/Fallopian Tube	25	-0.194615385
+PRISM	DB	PRISM	Pancreas	25	-0.297692308
+PRISM	DB	PRISM	Skin	24	0.0991304348
+PRISM	DB	PRISM	Uterus	16	-0.435294118

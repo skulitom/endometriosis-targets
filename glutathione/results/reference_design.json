@@ -1,0 +1,39 @@
+{
+  "all_samples": 148,
+  "excluded_overlap": 7,
+  "included": 27,
+  "negative_pathology": 34,
+  "phase_counts": {
+    "ESE": 6,
+    "MSE": 4,
+    "PE": 17
+  },
+  "probe_counts": {
+    "AIFM2": 2,
+    "CBS": 3,
+    "CTH": 2,
+    "DHODH": 3,
+    "G6PD": 1,
+    "GCH1": 1,
+    "GCLC": 3,
+    "GCLM": 3,
+    "GPX4": 1,
+    "GSR": 2,
+    "GSS": 2,
+    "IDH1": 3,
+    "ME1": 3,
+    "PGD": 3,
+    "SLC3A2": 1,
+    "SLC7A11": 3
+  },
+  "years": {
+    "2010": {
+      "proliferative": 8,
+      "secretory": 7
+    },
+    "2011": {
+      "proliferative": 9,
+      "secretory": 3
+    }
+  }
+}

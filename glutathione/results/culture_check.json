@@ -1,0 +1,14 @@
+{
+  "FPKM_order_check": {
+    "largest_other_correlation": 0.6403415712105136,
+    "nonpanel_genes": 10009,
+    "smallest_matching_correlation": 0.9749959016695465
+  },
+  "case_cultures": 4,
+  "case_site": "ovarian ectopic stroma",
+  "control_cultures": 5,
+  "control_site": "uterine stroma",
+  "count_rows": 39376,
+  "reference_rows_all_positive": 18390,
+  "treatment_or_withdrawal": false
+}

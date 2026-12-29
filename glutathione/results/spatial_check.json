@@ -1,0 +1,11 @@
+{
+  "core_failing_either": [
+    "GCLC",
+    "GSS",
+    "GSR"
+  ],
+  "joint_estimate": null,
+  "people": 5,
+  "quality": "incomplete",
+  "study": "GSE263897"
+}

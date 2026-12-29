@@ -1,0 +1,20 @@
+{
+  "lineages": 22,
+  "matched_CTD2": 272,
+  "matched_PRISM": 181,
+  "matched_pools": 306,
+  "n_complete": 308,
+  "n_proteome": 375,
+  "protein_ids": {
+    "GCLC": "P48506",
+    "GCLM": "P48507",
+    "GSR": "P00390",
+    "GSS": "P48637"
+  },
+  "zero_values_by_protein": {
+    "P00390": 0,
+    "P48506": 0,
+    "P48507": 0,
+    "P48637": 0
+  }
+}
