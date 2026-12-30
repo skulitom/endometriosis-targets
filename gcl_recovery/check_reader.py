@@ -63,7 +63,7 @@ def check(p, width, d, shots):
 
     if shots:
         p.screenshot(path=str(shots / f"home-{width}.png"))
-    assert p.locator(".chart svg").count() == 6
+    assert p.locator(".chart svg").count() == 7
     assert p.locator("#study option").count() == len(d["studies"])
     assert p.locator("#entries article").count() == 6
     p.locator("details").evaluate_all("d=>d.forEach(e=>e.open=true)")
@@ -153,6 +153,32 @@ def check(p, width, d, shots):
                 assert (
                     abs(rounded - entry["fixed_" + group + "_weights_ratio"]) < 0.00055
                 )
+    for site, refs in d["donors"]["sites"].items():
+        p.select_option("#signal-site", site)
+        for ref, genes in refs.items():
+            p.select_option("#signal-ref", ref)
+            for gene, series in genes.items():
+                p.select_option("#signal-gene", gene)
+                assert text("signal-caption").startswith(gene + " ")
+                assert text("signal-caption").endswith(d["donors"]["refs"][ref].lower())
+                assert ("Only 30" in text("signal-limit")) == (site == "EcO")
+                expected = []
+                for key in ["detection_ratio", "per_detection_ratio", "mean_ratio"]:
+                    expected.extend(
+                        fold(series[t][key]) for t in ["Stromal", "Epithelial"]
+                    )
+                assert (
+                    p.locator("#signal-table tbody td").all_text_contents() == expected
+                )
+                for group in series.values():
+                    for key in ["test_count", "reference_count"]:
+                        hits, n = group[key]
+                        assert f"{hits:,} of {n:,}" in text("signal-counts")
+                assert p.locator("#signal-plot circle").count() == 3
+                bounds((site, ref, gene))
+    p.select_option("#signal-site", "EcP")
+    p.select_option("#signal-ref", "Ctrl")
+    p.select_option("#signal-gene", "GCLC")
     for row, source in zip(
         p.locator("#fluid-table tbody tr").all_text_contents(), d["fluid"], strict=True
     ):
@@ -207,6 +233,7 @@ def check(p, width, d, shots):
             "states",
             "lesions",
             "composition",
+            "donors",
             "ovary",
             "pool",
             "model",

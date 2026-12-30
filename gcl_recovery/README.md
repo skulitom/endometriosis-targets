@@ -4,15 +4,15 @@
 
 **30 December 2026 · Exploratory analysis by Codex (OpenAI) · No independent human review**
 
-[Read the six-page brief](gcl-recovery.pdf) · [Download the interactive report](https://raw.githubusercontent.com/skulitom/endometriosis-targets/main/gcl_recovery/gcl-recovery.html) · [Rebuild the reports](METHODS.md#reading-copies)
+[Read the seven-page brief](gcl-recovery.pdf) · [Download the interactive report](https://raw.githubusercontent.com/skulitom/endometriosis-targets/main/gcl_recovery/gcl-recovery.html) · [Rebuild the reports](METHODS.md#reading-copies)
 
-Save the HTML file and open it in a browser to change the reference group, examine the cell mix or try a mathematical example. The controls and tables work offline.
+Save the HTML file and open it in a browser to change the reference group, see RNA detections, examine the cell mix or try a mathematical example. The controls and tables work offline.
 
 [Lesion cells and donor comparisons](DONORS.md) · [Timed uterine study and ovarian fluid](REPRODUCTIVE.md) · [Cell states and choice of reference](REFERENCES.md) · [Results and data tables](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Sources and coverage](SOURCES.md) · [Earlier work on synthesis and recycling](../glutathione/README.md)
 
 ## What the human lesion cells show
 
-In one single-cell study, more peritoneal lesion cells had detectable GCLC RNA than in unrelated uterine controls, yet average GCLC was lower. Dividing the average by the fraction with a detection gave **63% of the control signal in stromal cells and 80% in epithelial cells**. Using adjacent peritoneal tissue from people with endometriosis instead gave **84% and nearly 100%**. Adjacent tissue itself showed a similar reduction against uterine controls.
+In one single-cell study, a larger fraction of peritoneal lesion cells had detectable GCLC RNA than in unrelated uterine controls, yet average GCLC was lower. Dividing the average by the fraction with a detection gave **63% of the control signal in stromal cells and 80% in epithelial cells**. Using adjacent peritoneal tissue from people with endometriosis instead gave **84% and nearly 100%**. Adjacent tissue itself showed a similar reduction against uterine controls.
 
 Seven people contributed both cell classes in both peritoneal lesions and their own uterine lining. The pooled counts permit lower GCLC detection in both lesion classes for all seven and also the opposite for all seven. These are possible allocations of RNA detections. They leave the actual individual patterns unresolved. [See the counts, comparison tissues and donor checks](DONORS.md)
 

@@ -93,6 +93,10 @@ th:last-child,td:last-child{padding-right:0}
 caption{text-align:left;font-weight:650;color:var(--sub);padding:10px 0 6px}
 thead th{color:var(--sub);font-size:.79rem}
 th{font-weight:650}
+#signal-table tbody tr:last-child{background:var(--pale);color:var(--main);font-weight:bold}
+#signal-table th:first-child{padding-left:6px}
+#signal-table td:last-child,#signal-table th:last-child{padding-right:6px}
+#signal-limit{font-size:.87rem;color:var(--sub)}
 #study-rows span{display:block;font-size:.75rem;font-weight:450;color:var(--sub)}
 .controls{justify-content:flex-start;gap:16px 30px;margin-bottom:23px}
 .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,70px);align-items:center}

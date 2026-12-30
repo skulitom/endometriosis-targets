@@ -1,4 +1,4 @@
-"""Generate the five-page brief from aggregate results with ReportLab and static fonts."""
+"""Generate the seven-page brief from aggregate results with ReportLab and static fonts."""
 
 import csv
 import math
@@ -135,7 +135,7 @@ class Report:
             SOFT,
         )
         self.links(765, [("Data and code", HOME + "README.md")], 424, 8.3)
-        self.text(END, 765, f"0{self.num}   /   06", 8.5, "bold", TEAL, "right")
+        self.text(END, 765, f"0{self.num}   /   07", 8.5, "bold", TEAL, "right")
 
     def circle(self, x, y, r, fill):
         self.page.setFillColor(color(fill))
@@ -520,6 +520,121 @@ class Report:
         )
         self.page.showPage()
 
+    def detection(self):
+        self.begin("Donor comparisons")
+        self.heading(85, "More frequent detection, lower RNA signal", 20.8)
+        self.para(
+            111,
+            "In a second analysis of the same study, both peritoneal lesion cell classes had lower average GCLC signal than unrelated uterine controls. A larger share of cells registered GCLC. Each detection accounted for less signal on average.",
+            148,
+            size=11.1,
+            step=16.2,
+            fill=INK,
+        )
+        d = self.data["donors"]
+        self.text(
+            M,
+            173,
+            "PERITONEAL LESIONS    /    GCLC RNA BY REFERENCE",
+            9.15,
+            "bold",
+            TEAL,
+        )
+        self.rect(M, 185, TW, 201, SOFTGRAY, 6)
+        cols = [M + 11, 222, 366, 466, END - 11]
+        for i, (x, label) in enumerate(
+            zip(
+                cols,
+                [
+                    "Reference tissue",
+                    "Cell class",
+                    "Detected¹",
+                    "Per detection²",
+                    "Mean signal",
+                ],
+                strict=True,
+            )
+        ):
+            self.text(x, 204, label, 8.75, "bold", SOFT, "left" if i < 2 else "right")
+        self.rule(M + 11, 214, END - 11)
+        for j, (ref, label) in enumerate(d["refs"].items()):
+            y = 232 + 55 * j
+            if j:
+                self.rule(M + 11, y - 17, END - 11)
+            self.text(cols[0], y, label, 10, "bold", INK)
+            self.text(
+                cols[0],
+                y + 21,
+                ["3 control donors", "9 affected donors", "6 affected donors³"][j],
+                9,
+                "reg",
+                SOFT,
+            )
+            for i, (kind, row) in enumerate(d["sites"]["EcP"][ref]["GCLC"].items()):
+                yy = y + i * 21
+                self.text(cols[1], yy, kind, 10)
+                for k, key in enumerate(
+                    ["detection_ratio", "per_detection_ratio", "mean_ratio"]
+                ):
+                    self.text(
+                        cols[2 + k],
+                        yy,
+                        f"{row[key]:.3f}×",
+                        10.7,
+                        "bold" if k == 1 else "reg",
+                        TEAL if k == 1 else INK,
+                        "right",
+                    )
+        self.para(
+            406,
+            "¹ Ratio of the fractions of cells with detectable RNA.   ² Mean signal divided by that fraction. Multiply the two ratios to get the mean ratio, before rounding.   ³ Five contributed adjacent epithelial cells.",
+            437,
+            size=9.9,
+            step=14.0,
+        )
+        self.para(
+            455,
+            "Against nearby peritoneum the epithelial signal per detection was nearly equal. Adjacent tissue and affected lining came from people with endometriosis. Sequencing depth and cell composition also affect these values. No row measures enzyme activity.",
+            490,
+            size=10.55,
+            step=15.2,
+        )
+        self.rect(M, 508, TW, 105, MINT)
+        self.text(
+            M + 13, 531, "What happened in the same seven people?", 13.1, "bold", TEAL
+        )
+        self.para(
+            552,
+            "Seven people contributed both cell classes from peritoneal lesions and their own uterine lining. The pooled counts permit all seven to have lower GCLC detection in both lesion classes. They also permit all seven to have higher detection in both. Neither pattern was observed directly.",
+            601,
+            M + 13,
+            TW - 26,
+            size=10.65,
+            step=15,
+            fill=INK,
+        )
+        lo, hi = [
+            d["limits"]["Stromal"][f"difference_{k}"] * 100 for k in ["low", "high"]
+        ]
+        self.point(
+            641,
+            "Why the number of cells can mislead",
+            f"Giving each person equal weight, stromal GCLC detection in peritoneal lesions could be {abs(lo):.1f} percentage points below or {hi:.1f} points above the unrelated control average. These are limits from the counts. They do not estimate sampling error or recovery rates.",
+            707,
+            RUST,
+        )
+        self.links(
+            728,
+            [
+                ("Donor analysis", HOME + "DONORS.md"),
+                ("RNA estimates", HOME + "results/donor_site.tsv"),
+                ("Paired checks", HOME + "results/donor_pair_directions.tsv"),
+                ("Bounds", HOME + "results/donor_bounds.tsv"),
+                ("Verification", HOME + "verify_donors.py"),
+            ],
+        )
+        self.page.showPage()
+
     def ovary(self):
         self.begin("Ovarian evidence")
         self.heading(85, "A possible trace in fluid around the egg")
@@ -823,6 +938,7 @@ class Report:
         self.first()
         self.timed()
         self.lesion()
+        self.detection()
         self.ovary()
         self.validation()
         self.final()

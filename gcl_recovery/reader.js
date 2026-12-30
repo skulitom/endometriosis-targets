@@ -124,6 +124,22 @@
       });
     });
   }
+  options("signal-ref",Object.entries(D.donors.refs));
+  options("signal-gene",Object.keys(D.donors.genes).map(k=>[k,k]));
+  function signals(){
+    const site=by("signal-site").value, ref=by("signal-ref").value, g=by("signal-gene").value;
+    const d=D.donors.sites[site][ref][g], groups=["Stromal","Epithelial"];
+    const measures=[["Fraction detected","detection_ratio"],["Signal per detection","per_detection_ratio"],["Mean signal","mean_ratio"]];
+    const points=measures.map(([label,k])=>({label,points:groups.map(c=>({v:d[c][k]}))}));
+    const title=g+" in "+(site==="EcP"?"peritoneal":"ovarian")+" lesions vs "+D.donors.refs[ref].toLowerCase();
+    by("signal-caption").textContent=title;
+    by("signal-kind").textContent=g+" · "+D.donors.genes[g]+". Multiply the first two ratios in each class to get its mean signal ratio, before rounding.";
+    logarithmic("signal-plot",title,points,-2,2,[.25,.5,1,2,4]);
+    rows("signal-table",measures.map(([label,k])=>[label,...groups.map(c=>fold(d[c][k]))]));
+    const fmt=x=>x.map(n=>n.toLocaleString("en-US")).join(" of ");
+    by("signal-counts").textContent="Cells with detectable RNA in lesion vs reference. "+groups.map(c=>c+" "+fmt(d[c].test_count)+" vs "+fmt(d[c].reference_count)+".").join(" ");
+    by("signal-limit").textContent=(site==="EcO"?"Only 30 epithelial cells came from ovarian lesions. ":"")+(ref==="Ctrl"?"Three people contributed control lining. ":ref==="EuE"?"These pooled ratios mix contributors with different cell counts. ":"Nearby peritoneum is a disease-associated reference. ")+"Sequencing depth can affect the signal. RNA does not measure glutathione production or recovery.";
+  }
   function tissue(){
     const key=by("study").value, v=D.studies[key], wide=key==="RNA";
     by("study-desc").textContent=v.description;
@@ -301,6 +317,7 @@
   bind("parallel",()=>{denominator="parallel";timed();});
   bind("timed-gene",timed,"change");
   bind("study",tissue,"change");
+  for(const id of ["signal-site","signal-gene","signal-ref"]) bind(id,signals,"change");
   bind("ep-share",()=>mixing(),"input");
   bind("site",()=>mixing("reference"),"change");
   bind("mix-gene",()=>mixing(),"change");
@@ -314,7 +331,7 @@
   bind("search",()=>{limit=6;evidence();},"input");
   bind("clear",()=>{by("search").value="";limit=6;evidence();by("search").focus();});
   bind("more",()=>{limit+=10;evidence();});
-  function draw(){timed();tissue();states();fluid();pool();simulate();}
+  function draw(){signals();timed();tissue();states();fluid();pool();simulate();}
   draw();mixing("reference");evidence();
   let frame=0;
   window.addEventListener("resize",()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);});

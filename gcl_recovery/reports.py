@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
-REVISION = "cff28dc76467bf56a0edcf0e74ca3dbc24cf2aa6"
+REVISION = "7901b5c701225c7a8dc301c006186828ef2033fa"
 HOME = (
     "https://github.com/skulitom/endometriosis-targets/blob/"
     + REVISION
@@ -53,6 +53,68 @@ def numeric(row, *keys):
 
 def meta(name):
     return json.loads((ROOT / "results" / (name + ".json")).read_text())
+
+
+def donor_data():
+    """RNA ratios, denominators and bounds for each compartment."""
+    if meta("donor_audit")["kinetic_inference"]:
+        raise ValueError("Revisit RNA interpretation")
+    refs = {
+        "Ctrl": "Control uterine lining",
+        "EuE": "Affected uterine lining",
+        "EcPA": "Adjacent peritoneum",
+    }
+    values = {}
+    for site in ["EcP", "EcO"]:
+        values[site] = {}
+        for ref in refs:
+            values[site][ref] = {}
+            for g in GENES:
+                keep = {}
+                for r in rows("donor_site", test=site, reference=ref, gene=g):
+                    point = numeric(
+                        r, "mean_ratio", "detection_ratio", "per_detection_ratio"
+                    )
+                    if not math.isclose(
+                        point["mean_ratio"],
+                        point["detection_ratio"] * point["per_detection_ratio"],
+                        rel_tol=1e-7,
+                    ):
+                        raise ValueError("Inconsistent signal")
+                    for k in ["test", "reference"]:
+                        n = int(r[k + "_cells"])
+                        count = n * float(r[k + "_detected_fraction"])
+                        if not 0 < count <= n or abs(count - round(count)) > 0.0001:
+                            raise ValueError("Inconsistent detection")
+                        point[k + "_count"] = [round(count), n]
+                    keep[r["class"]] = point
+                if list(keep) != ["Stromal", "Epithelial"]:
+                    raise ValueError("Unexpected RNA groups")
+                values[site][ref][g] = keep
+    paired = rows(
+        "donor_pair_directions",
+        lesion="EcP",
+        reference="EuE",
+        minimum_cells=1,
+        gene="GCLC",
+    )
+    if len(paired) != 2 or not all(
+        r["all_strictly_higher_possible"] == r["all_strictly_lower_possible"] == "True"
+        and r["lesion_codes"] == r["reference_codes"] == "7"
+        for r in paired
+    ):
+        raise ValueError("Reassess paired inference")
+    limits = {}
+    for r in rows(
+        "donor_bounds",
+        lesion="EcP",
+        reference="Ctrl",
+        minimum_cells=1,
+        gene="GCLC",
+        measure="detection",
+    ):
+        limits[r["class"]] = numeric(r, "difference_low", "difference_high")
+    return {"sites": values, "refs": refs, "genes": GENES, "limits": limits}
 
 
 def make_data():
@@ -366,6 +428,7 @@ def make_data():
         )
     return {
         "states": states,
+        "donors": donor_data(),
         "pool": {
             "matched": meta("pool_coverage")["matched_lines"],
             "groups": int(one("pool_checks", check="protein split")["lineages_used"]),

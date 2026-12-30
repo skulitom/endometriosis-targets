@@ -34,7 +34,7 @@
   </div>
 </header>
 <nav aria-label="In this report"><div class="frame">
-  <a href="#uterus">Uterine timing</a><a href="#lesions">Lesions</a><a href="#composition">Cell mix</a><a href="#ovary">Ovarian fluid</a><a href="#pool">Protein check</a><a href="#model">Model</a><a href="#records">Evidence</a>
+  <a href="#uterus">Uterine timing</a><a href="#lesions">Lesions</a><a href="#composition">Cell mix</a><a href="#donors">RNA detection</a><a href="#ovary">Ovarian fluid</a><a href="#pool">Protein check</a><a href="#model">Model</a><a href="#records">Evidence</a>
 </div></nav>
 <noscript><p class="frame">This report uses offline JavaScript for its controls and data tables. <a href="{{REPORT_BASE}}README.md">Read the full static summary on GitHub</a>.</p></noscript>
 <main class="frame" id="main">
@@ -128,6 +128,35 @@
     <p class="fine">Both ratios compare mean RNA in the lesion with unrelated control lining. Captured cells do not measure tissue proportions. This exercise cannot correct the separate protein study. <a href="{{REPORT_BASE}}results/mixing.tsv">All estimates and six-class check</a></p>
   </div>
 </section>
+<section class="spread follow" id="donors">
+  <div class="intro">
+    <div class="eyebrow">GSE179640 &nbsp; / &nbsp; RNA detection</div>
+    <h2>How can RNA show up more often yet have a lower average signal?</h2>
+    <p>Compared with unrelated uterine controls, a larger share of both peritoneal lesion cell classes registered GCLC. Each detection accounted for less RNA signal on average.</p>
+    <p>Switch to adjacent peritoneal tissue. The epithelial signal per detection is almost identical there and in peritoneal lesions. Both adjacent tissue and affected lining come from people with endometriosis.</p>
+    <p class="caution"><strong>Which people had lower detection?</strong> Seven people contributed both cell classes from peritoneal lesions and their own uterine lining. The pooled counts fit two opposite cases. All seven could have lower GCLC detection in both lesion classes, or all seven could have higher detection in both. Neither pattern was directly observed.</p>
+    <div class="sources"><a href="{{REPORT_BASE}}DONORS.md">Donor analysis</a><a href="{{REPORT_BASE}}results/donor_site.tsv">RNA estimates</a><a href="{{REPORT_BASE}}results/donor_pair_directions.tsv">Paired checks</a></div>
+  </div>
+  <div class="panel">
+    <div class="controls">
+      <label>Lesion site<select id="signal-site"><option value="EcP">Peritoneal</option><option value="EcO">Ovarian</option></select></label>
+      <label>Gene<select id="signal-gene"></select></label>
+    </div>
+    <label class="stack">Compare the lesion with<select id="signal-ref"></select></label>
+    <p class="fine" id="signal-kind"></p>
+    <div class="legend"><span><i class="dot"></i>Stromal</span><span><i class="square"></i>Epithelial</span><span>Fold change · log scale</span></div>
+    <div id="signal-plot" class="chart"></div>
+    <div aria-live="polite">
+      <table id="signal-table">
+        <caption id="signal-caption"></caption>
+        <thead><tr><th>RNA measure</th><th>Stromal</th><th>Epithelial</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="fine" id="signal-counts"></p>
+      <p class="caution" id="signal-limit"></p>
+    </div>
+  </div>
+</section>
 <section class="spread" id="ovary">
   <div class="intro">
     <div class="eyebrow">04 &nbsp; / &nbsp; Human IVF samples</div>
@@ -217,7 +246,7 @@
   <div class="sources"><a href="{{REPORT_BASE}}README.md">Public analysis</a><a href="{{REPORT_BASE}}METHODS.md">Methods</a><a href="{{REPORT_BASE}}SOURCES.md">Sources and limits</a><a href="{{REPORT_BASE}}RESULTS.md">Data tables</a></div>
 </section>
 </main>
-<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision cff28dc</div></footer>
+<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision 7901b5c</div></footer>
 <script type="application/json" id="data">{{REPORT_DATA}}</script>
 <script>{{REPORT_SCRIPT}}</script>
 </body>
