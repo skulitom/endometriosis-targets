@@ -1,0 +1,121 @@
+panel	omitted	minimum_absolute_difference_both_genes	remaining	opposed	same
+organoid	pre-ciliated	0	105	14	91
+organoid	ciliated stress responsive	0	105	18	87
+organoid	ciliated wound responsive 12h	0	105	17	88
+organoid	ciliated wound responsive 24h	0	105	14	91
+organoid	ciliated immunomodulatory	0	105	14	91
+organoid	ciliated cycling	0	105	15	90
+organoid	ciliated	0	105	12	93
+organoid	cycling	0	105	17	88
+organoid	stress responsive	0	105	13	92
+organoid	wound responsive 12h	0	105	17	88
+organoid	immunomodulatory	0	105	18	87
+organoid	wound responsive 24h	0	105	15	90
+organoid	OxPhos high	0	105	16	89
+organoid	secretory late	0	105	17	88
+organoid	secretory early	0	105	17	88
+organoid	hormone responsive	0	105	18	87
+organoid	pre-ciliated	0.05	82	7	75
+organoid	ciliated stress responsive	0.05	79	8	71
+organoid	ciliated wound responsive 12h	0.05	79	7	72
+organoid	ciliated wound responsive 24h	0.05	82	6	76
+organoid	ciliated immunomodulatory	0.05	84	6	78
+organoid	ciliated cycling	0.05	84	7	77
+organoid	ciliated	0.05	84	5	79
+organoid	cycling	0.05	85	8	77
+organoid	stress responsive	0.05	84	5	79
+organoid	wound responsive 12h	0.05	82	8	74
+organoid	immunomodulatory	0.05	84	8	76
+organoid	wound responsive 24h	0.05	83	7	76
+organoid	OxPhos high	0.05	81	7	74
+organoid	secretory late	0.05	79	7	72
+organoid	secretory early	0.05	81	8	73
+organoid	hormone responsive	0.05	83	8	75
+organoid	pre-ciliated	0.1	70	5	65
+organoid	ciliated stress responsive	0.1	66	6	60
+organoid	ciliated wound responsive 12h	0.1	66	5	61
+organoid	ciliated wound responsive 24h	0.1	70	4	66
+organoid	ciliated immunomodulatory	0.1	72	4	68
+organoid	ciliated cycling	0.1	73	5	68
+organoid	ciliated	0.1	74	4	70
+organoid	cycling	0.1	73	6	67
+organoid	stress responsive	0.1	71	3	68
+organoid	wound responsive 12h	0.1	70	6	64
+organoid	immunomodulatory	0.1	74	6	68
+organoid	wound responsive 24h	0.1	73	6	67
+organoid	OxPhos high	0.1	70	6	64
+organoid	secretory late	0.1	68	6	62
+organoid	secretory early	0.1	71	6	65
+organoid	hormone responsive	0.1	73	6	67
+organoid	pre-ciliated	0.2	48	1	47
+organoid	ciliated stress responsive	0.2	38	1	37
+organoid	ciliated wound responsive 12h	0.2	39	1	38
+organoid	ciliated wound responsive 24h	0.2	47	1	46
+organoid	ciliated immunomodulatory	0.2	50	1	49
+organoid	ciliated cycling	0.2	50	1	49
+organoid	ciliated	0.2	49	0	49
+organoid	cycling	0.2	50	1	49
+organoid	stress responsive	0.2	45	0	45
+organoid	wound responsive 12h	0.2	46	1	45
+organoid	immunomodulatory	0.2	49	1	48
+organoid	wound responsive 24h	0.2	49	1	48
+organoid	OxPhos high	0.2	42	1	41
+organoid	secretory late	0.2	46	1	45
+organoid	secretory early	0.2	47	1	46
+organoid	hormone responsive	0.2	47	1	46
+atlas	pre-ciliated	0	76	34	42
+atlas	ciliated	0	75	34	41
+atlas	secretory late	0	78	43	35
+atlas	secretory mid	0	75	41	34
+atlas	secretory early	0	75	41	34
+atlas	luminal late	0	75	41	34
+atlas	transcriptionally active	0	75	39	36
+atlas	luminal early	0	75	39	36
+atlas	MUC5B+	0	76	38	38
+atlas	KRT5+	0	76	36	40
+atlas	remodeling	0	75	38	37
+atlas	cycling	0	75	39	36
+atlas	hormone responsive early	0	75	38	37
+atlas	hormone responsive late	0	75	39	36
+atlas	pre-ciliated	0.05	24	14	10
+atlas	ciliated	0.05	27	18	9
+atlas	secretory late	0.05	32	24	8
+atlas	secretory mid	0.05	30	22	8
+atlas	secretory early	0.05	33	23	10
+atlas	luminal late	0.05	33	23	10
+atlas	transcriptionally active	0.05	32	22	10
+atlas	luminal early	0.05	33	22	11
+atlas	MUC5B+	0.05	27	20	7
+atlas	KRT5+	0.05	30	19	11
+atlas	remodeling	0.05	30	20	10
+atlas	cycling	0.05	29	20	9
+atlas	hormone responsive early	0.05	29	20	9
+atlas	hormone responsive late	0.05	31	21	10
+atlas	pre-ciliated	0.1	7	6	1
+atlas	ciliated	0.1	13	11	2
+atlas	secretory late	0.1	18	16	2
+atlas	secretory mid	0.1	16	15	1
+atlas	secretory early	0.1	17	15	2
+atlas	luminal late	0.1	17	15	2
+atlas	transcriptionally active	0.1	16	14	2
+atlas	luminal early	0.1	16	14	2
+atlas	MUC5B+	0.1	16	15	1
+atlas	KRT5+	0.1	17	15	2
+atlas	remodeling	0.1	16	14	2
+atlas	cycling	0.1	14	13	1
+atlas	hormone responsive early	0.1	16	14	2
+atlas	hormone responsive late	0.1	17	15	2
+atlas	pre-ciliated	0.2	1	1	0
+atlas	ciliated	0.2	7	7	0
+atlas	secretory late	0.2	8	8	0
+atlas	secretory mid	0.2	8	8	0
+atlas	secretory early	0.2	7	7	0
+atlas	luminal late	0.2	8	8	0
+atlas	transcriptionally active	0.2	7	7	0
+atlas	luminal early	0.2	8	8	0
+atlas	MUC5B+	0.2	8	8	0
+atlas	KRT5+	0.2	7	7	0
+atlas	remodeling	0.2	7	7	0
+atlas	cycling	0.2	6	6	0
+atlas	hormone responsive early	0.2	7	7	0
+atlas	hormone responsive late	0.2	7	7	0

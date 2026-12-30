@@ -1,0 +1,15 @@
+{
+  "GSH_pattern": 234,
+  "both_patterns": [
+    "PMC12203772",
+    "PMC12307867",
+    "PMC12383386",
+    "PMC12503608",
+    "PMC12506294",
+    "PMC12824594",
+    "PMC13071597"
+  ],
+  "files": 33,
+  "scope": "Triage only. Generated summaries can contain errors or omit experiments. The index overlaps the earlier archived titles.",
+  "unique_ids": 9536
+}

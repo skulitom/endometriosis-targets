@@ -1,0 +1,82 @@
+batch	index	method	query	limit	returned
+U	0	code	"""harmonized_MS_CCLE_Gygi"""	55	30
+U	1	code	"""CCLE_protein_expression"" ""P48507"""	55	0
+U	2	code	"""CCLE_Proteomics_20200128"""	55	0
+U	3	code	"""CCLE_Proteomics_201912"""	55	0
+U	4	code	"""protein_quant_current_normalized"" ""CCLE"""	55	55
+U	5	code	"""CCLE_protein"" ""GCLM"""	55	0
+U	6	code	"""P48507"" ""Kidney"" ""GCLM"" ""Ovary"" ""CCLE"""	55	0
+U	7	code	"""GCLM"" ""P48507"" ""P48506"" ""HELA_CERVIX"""	55	0
+U	8	code	"""GCLC"" ""protein"" ""GCLM"" ""ACH-000001"" extension:csv"	55	0
+U	9	code	"""P48507"" ""P48506"" ""ACH-000001"" extension:csv"	55	0
+U	10	code	"""CCLE proteomics"" ""uniprot"" ""Gygi"""	55	14
+U	11	code	"""CCLE_protein_expression.csv"""	55	0
+U	12	code	"""protein"" ""CCLE"" ""P48506"" ""P48507"""	55	0
+U	13	code	"""P48507"" ""GCLM"" ""LUNG"" ""BREAST"" ""SKIN"" extension:tsv"	55	1
+U	14	code	"""CCLE"" ""Gygi"" ""TMT"" ""Imputed"""	55	30
+U	15	code	"""harmonized_MS_CCLE_Gygi_24Q4.csv"" ""impute"""	55	0
+U	16	code	"""GYGI"" ""proteomics"" ""DepMap"" ""imputed"""	55	8
+U	17	code	"""CCLE_Proteomics_20200128.csv"" extension:csv"	55	0
+V	0	repo	"""CCLE proteomics"" ""data"" in:readme"	50	42
+V	1	repo	"""CCLE_Proteomics"" normalized in:readme"	50	6
+V	2	repo	"""CCLE"" ""Ghandi"" ""metabolomics"" in:readme"	50	35
+V	3	repo	"""CCLE"" ""Nusinow"" ""data"" in:readme"	50	22
+V	4	repo	"""CCLE"" ""GYGI"" proteomics in:readme"	50	18
+V	5	repo	"""ProCan"" ""proteome"" cancer cell lines in:readme"	50	7
+V	6	repo	"""glutathione"" ""CCLE"" ""metabolomics"" in:readme"	50	2
+V	7	repo	"""metabolic flux"" ""cysteine"" ""CCLE"" in:readme"	50	0
+V	8	repo	"""NCI60"" ""metabolomics"" ""glutathione"" in:readme"	50	0
+V	9	repo	"""NCI60"" ""proteomics"" ""metabolomics"" in:readme"	50	50
+V	10	repo	"""glutathione"" ""13C"" ""cell lines"" in:readme flux"	50	0
+V	11	repo	"""isotope tracing"" ""glutathione"" ""cancer"" in:readme"	50	3
+V	12	repo	"""metabolite labeling"" ""GSH"" cells in:readme"	50	2
+V	13	repo	"""cystine"" ""tracing"" ""GSH"" in:readme"	50	1
+V	14	repo	"""ovary"" ""glutathione"" ""isotope tracing"" in:readme"	50	0
+V	15	repo	"""GCLM"" ""GCLC"" ""activity"" ""human"" in:readme"	50	2
+W	0	code	"""GSE192636"""	55	3
+W	1	code	"""GSE243720"""	55	2
+W	2	code	"""GSE127718"" decidual"	55	1
+W	3	code	"""Human Endometrial Stromal Cells"" ""withdrawal"""	55	55
+W	4	code	"""decidualized"" ""withdrawal"" ""stromal"" ""cells"""	55	55
+W	5	code	"""decidualization"" ""washout"" ""withdrawal"" "	55	55
+W	6	code	"""decidualisation"" ""withdrawal"" RNA"	55	33
+W	7	code	"""senescent"" ""decidual"" ""GCLC"""	55	14
+W	8	code	"""decidual"" ""GCLM"" ""GCLC"""	55	54
+W	9	code	"""decidualisation"" ""GCLM"""	55	0
+W	10	code	"""GCLM"" ""decidualizing"""	55	1
+W	11	code	"""GCLM"" ""decidualising"""	55	0
+W	12	code	"""GCLM"" ""endometrioma"" ""GCLC"""	55	5
+W	13	code	"""GCLM"" ""endometriotic"" ""GCLC"" ""GSH"""	55	3
+W	14	code	"""GCLM"" ""endometriosis"" ""GSH"" ""glutamate"""	55	15
+W	15	code	"""GCLM"" ""endometrial"" ""ferroptosis"" ""GCLC"""	55	55
+W	16	code	"""synthesis of GSH"" ""endometriosis"" ""ferroptosis"""	55	0
+W	17	code	"""Nrf2"" ""GCL"" ""endometriotic epithelial"""	55	0
+W	18	code	"""glutamylcysteine"" ""endometriotic"""	55	8
+W	19	code	"""stromal cells"" ""glutathione content"" ""endometriotic"""	55	0
+W	20	code	"""glutathione level"" ""endometriotic cells"""	55	2
+W	21	code	"""glutathione depletion"" ""endometriotic"""	55	3
+W	22	code	"""glutathione synthesis"" ""endometriotic"" ""stromal"""	55	2
+W	23	code	"""glutathione"" ""endometriotic"" ""replenish"""	55	53
+X	0	repo	"""decidualization"" ""endometrial"" in:readme"	60	15
+X	1	repo	"""decidualisation"" ""stromal"" in:readme"	60	1
+X	2	repo	"""uterine"" ""hormone withdrawal"" in:readme"	60	2
+X	3	repo	"""decidual"" ""senescent"" ""endometrial"" in:readme"	60	1
+X	4	repo	"""luteal withdrawal"" ""decidual"" in:readme"	60	0
+X	5	repo	"""menstrual breakdown"" in:readme"	60	0
+X	6	repo	"""progesterone withdrawal"" endometrium in:readme"	60	0
+X	7	repo	"""Lucas"" ""decidualization"" in:readme"	60	0
+X	8	repo	"""single-cell"" ""granulosa"" ""endometriosis"" in:readme"	60	4
+X	9	repo	"""ovarian"" ""granulosa"" ""glutathione"" in:readme"	60	0
+X	10	repo	"""granulosa cells"" ferroptosis in:readme"	60	1
+X	11	repo	"""GSE192636"" in:readme"	60	0
+X	12	repo	"""GSE243720"" in:readme"	60	0
+X	13	repo	"""ferroptosis"" ""endometriosis"" in:readme"	60	10
+X	14	repo	"""ferroptosis"" ""endometrium"" in:readme"	60	2
+X	15	repo	"""glutathione"" ""endometriosis"" in:readme"	60	5
+X	16	repo	"""oxidative stress"" ""endometrioma"" in:readme"	60	0
+X	17	repo	"""iron overload"" ""endometriosis"" in:readme"	60	2
+X	18	repo	"""single cell"" ""endometrioma"" in:readme"	60	18
+X	19	repo	"""endometriosis"" ""GSH"" in:readme"	60	3
+X	20	repo	"""Nrf2"" ""endometriotic"" in:readme"	60	0
+X	21	repo	"""oxidative stress"" ""endometrial stromal"" in:readme"	60	1
+X	22	repo	"""reversible"" ""GSH depletion"" in:readme"	60	1

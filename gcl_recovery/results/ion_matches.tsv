@@ -1,0 +1,7 @@
+target	formula	mode	assumed_charge	reported_label	reported_accession	reported_mz	retention_value	signed_ppm	formula_matches	label_matches	mass_within_10ppm	identity_verified
+glutamate	C5H9NO4	positive	1	O-Acetyl-L-serine	CHEBI:17981	148.0602947	411.053	-0.942448951	True	False	True	False
+glutamate	C5H9NO4	positive	1	N-Methyl-D-aspartic acid	CHEBI:31882	148.0601659	80.4635	-1.812364	True	False	True	False
+GCL product	C8H14N2O5S	positive	1	gamma-Glutamylcysteine	CHEBI:17515	251.0696223	226.7595	0.0123513511	True	True	True	False
+glutamate	C5H9NO4	negative	-1	N-Acetylserine	CHEBI:45441	146.0456644	311.8555	-1.48519189	True	False	True	False
+glutamate	C5H9NO4	negative	-1	DL-Glutamate	CHEBI:18237	146.0460022	411.585	0.827779872	True	True	True	False
+glycine	C2H5NO2	negative	-1	Glycine	CHEBI:15428	74.02472611	311.951	-0.348911659	True	True	True	False

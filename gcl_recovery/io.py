@@ -24,9 +24,12 @@ SNAP = json.loads((HERE / "sources.json").read_text())
 REUSE = json.loads((HERE / "reuse.json").read_text())
 CORE_KEYS = tuple(SNAP)
 POOL_PINS = json.loads((HERE / "pool_sources.json").read_text())
-if SNAP.keys() & POOL_PINS["added"].keys():
-    raise ValueError("Duplicate input key")
-SNAP.update(POOL_PINS["added"])
+CONTEXT_PINS = json.loads((HERE / "context_sources.json").read_text())
+EPITHELIAL_PINS = json.loads((HERE / "epithelial_sources.json").read_text())
+for pins in (POOL_PINS, CONTEXT_PINS, EPITHELIAL_PINS):
+    if SNAP.keys() & pins["added"].keys():
+        raise ValueError("Duplicate input key")
+    SNAP.update(pins["added"])
 
 
 def require(ok, reason):
@@ -63,9 +66,11 @@ def source(key):
     d = pin(key)
     p = CACHE / key
     if not p.is_file():
-        module = (
-            "gcl_recovery.pool_check" if d.get("group") == "pool" else "gcl_recovery"
-        )
+        module = {
+            "pool": "gcl_recovery.pool_check",
+            "context": "gcl_recovery.context_check",
+            "epithelium": "gcl_recovery.epithelium",
+        }.get(d.get("group"), "gcl_recovery")
         raise FileNotFoundError(f"Missing {key}. Use python -m {module} --fetch")
     prior.check(p, d)
     return p

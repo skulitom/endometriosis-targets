@@ -1,0 +1,352 @@
+{
+  "added": {
+    "IV_barplot_leiden_res0.125_annot.pdf": {
+      "bytes": 5532,
+      "group": "epithelium",
+      "role": "Source plot for organoid composition",
+      "sha256": "d1d656af9f3aae64bc514c32f87e8e878571eb89c40aa30fe0e4ab9aea329759",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/paper_figures/relative_abundance_barplot_leiden_res0.125_annot.pdf"
+    },
+    "IV_barplot_leiden_res0.125_annot_legend.pdf": {
+      "bytes": 4651,
+      "group": "epithelium",
+      "role": "Source plot for organoid composition",
+      "sha256": "b16861a334d4f7f72adc3aa6d0af0943f344ba1d8aeec0ceedc532c67bbc0e59",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/paper_figures/relative_abundance_barplot_leiden_res0.125_annot_legend.pdf"
+    },
+    "IV_cluster_leiden_res0.125_annot.pdf": {
+      "bytes": 28164,
+      "group": "epithelium",
+      "role": "Source plot for organoid composition",
+      "sha256": "40dd5497c9d61b59039c296946ab3aaaf5d4dbbe486f8527fad037ba76c51cf8",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/paper_figures/relative_abundance_cluster_leiden_res0.125_annot.pdf"
+    },
+    "IV_epi_method.txt": {
+      "bytes": 38460,
+      "group": "epithelium",
+      "role": "Epithelial cell atlas processing",
+      "sha256": "a0ea79f1b6df5b39fc11851efb9a0d09722ed6071f921b71253e9bfa300dbf48",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/process_epithelial_cell_atlas.qmd"
+    },
+    "IV_leiden_res0.125_annot_ciliated.pdf": {
+      "bytes": 7004,
+      "group": "epithelium",
+      "role": "Source plot for organoid composition",
+      "sha256": "51af6444236229cb0691ff039083bf574a45ae9d1c3da46a19a88c71f92d9b4a",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/paper_figures/relative_abundance_leiden_res0.125_annot_ciliated.pdf"
+    },
+    "IV_leiden_res0.125_annot_nonciliated.pdf": {
+      "bytes": 7695,
+      "group": "epithelium",
+      "role": "Source plot for organoid composition",
+      "sha256": "5a921e1f180e5f20a096b33f6b498be866ef914506b99035e5c370c1e3d99e57",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/paper_figures/relative_abundance_leiden_res0.125_annot_nonciliated.pdf"
+    },
+    "IV_sc_0_html.txt": {
+      "bytes": 22051017,
+      "group": "epithelium",
+      "role": "Rendered sample and cluster totals, read as inert text",
+      "sha256": "5177948d745e5fb410a1b5cf4d5d95739f4694d49f6f8cb5b1ce71fbb8eda470",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/process_organoid_scrnaseq_timecourse.html"
+    },
+    "IV_sc_0_qmd.txt": {
+      "bytes": 34615,
+      "group": "epithelium",
+      "role": "Single-cell interpretation of organoid data",
+      "sha256": "e05c0580b77267ee10debab5a779c782e296b0bd93c69f716a84438d964ad09d",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/process_organoid_scrnaseq_timecourse.qmd"
+    },
+    "IV_sc_1_qmd.txt": {
+      "bytes": 32618,
+      "group": "epithelium",
+      "role": "Single-cell interpretation of organoid data",
+      "sha256": "655fee1819d1ee03f3cf4f830d2f2cb8863ec591f8aa936ab9b49cc4c486b106",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/scRNAseq_timecourse_figures_for_paper.qmd"
+    },
+    "sc_atlas_KRT5_plus.tsv": {
+      "bytes": 4358110,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "3a48e0bbe8c31918b3d1d208dc9fd50dfea63c561b083d0cadb4b82fcfd4c3dd",
+      "state": "KRT5+",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_KRT5%2B_markers.txt"
+    },
+    "sc_atlas_MUC5B_plus.tsv": {
+      "bytes": 4516864,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "4110eb4266f3e65dd0887a8804ef1da95a4af13ddb6dcf5e5cdef495d43bf3e8",
+      "state": "MUC5B+",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_MUC5B%2B_markers.txt"
+    },
+    "sc_atlas_ciliated.tsv": {
+      "bytes": 4900014,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "62c421e9717e44e508df6dd68c7f5b00369fb9351c29621d107279ffe8e6ff9e",
+      "state": "ciliated",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_ciliated_markers.txt"
+    },
+    "sc_atlas_cycling.tsv": {
+      "bytes": 4792640,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "3ff4dec94ac39e2b7a9fb034e944b82dcebf6c8de07cd7a6a5c4eebc64cca632",
+      "state": "cycling",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_cycling_markers.txt"
+    },
+    "sc_atlas_hormone_responsive_early.tsv": {
+      "bytes": 4888451,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "73124e9dada2dc2a9a062e3d6556d3c74c613bfb259807612e2ad78658474f55",
+      "state": "hormone responsive early",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_hormone%20responsive%20early_markers.txt"
+    },
+    "sc_atlas_hormone_responsive_late.tsv": {
+      "bytes": 4809848,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "18e9ab5f7a732a81e2808627cf6c87e56efa0671387d331b2f7ddc516c115052",
+      "state": "hormone responsive late",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_hormone%20responsive%20late_markers.txt"
+    },
+    "sc_atlas_luminal_early.tsv": {
+      "bytes": 4821327,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "e971e7fef865105ff969acf3998b794744b75f6a8dc5d281dfaa26d72c041d25",
+      "state": "luminal early",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_luminal%20early_markers.txt"
+    },
+    "sc_atlas_luminal_late.tsv": {
+      "bytes": 4864197,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "213e4377f0ef254d1296ae4f80b4eea09a8484db0d7e5ddb89f41db3ad21ecd1",
+      "state": "luminal late",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_luminal%20late_markers.txt"
+    },
+    "sc_atlas_pre_ciliated.tsv": {
+      "bytes": 4442749,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "39ae0d24818db3453be89e369cff90ae5ad3958f202be2d4d8e530b9b658cebb",
+      "state": "pre-ciliated",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_pre-ciliated_markers.txt"
+    },
+    "sc_atlas_remodeling.tsv": {
+      "bytes": 4791539,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "6eaf5bb01de622f786aa8421dbca8569c6db362aa998cbdbba68335cbe77d51d",
+      "state": "remodeling",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_remodeling_markers.txt"
+    },
+    "sc_atlas_secretory_early.tsv": {
+      "bytes": 4835011,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "8961af56ebc92e0740e62612664a1a9fdedfeb1103b5941395c73d082f8f83b7",
+      "state": "secretory early",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_secretory%20early_markers.txt"
+    },
+    "sc_atlas_secretory_late.tsv": {
+      "bytes": 3775158,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "e2e273bb1079a38a5b3cdadfaae5060b643d69095a08ce7a9cc18cd79946feea",
+      "state": "secretory late",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_secretory%20late_markers.txt"
+    },
+    "sc_atlas_secretory_mid.tsv": {
+      "bytes": 4899013,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "c82c4a0afc63e48713f925a40692f1d5607afd4932586c7c14868fb5623905f8",
+      "state": "secretory mid",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_secretory%20mid_markers.txt"
+    },
+    "sc_atlas_transcriptionally_active.tsv": {
+      "bytes": 4797342,
+      "group": "epithelium",
+      "panel": "atlas",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "448106ce3fa037620a4e8be3b3e56021713e651da2fe4b751c9b3caafea5fc38",
+      "state": "transcriptionally active",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_invivo_endometrium_epithelial_cell_atlas/marker_genes_all_leiden_res0.4_annot/leiden_res0.4_annot_cluster_transcriptionally%20active_markers.txt"
+    },
+    "sc_organoid_OxPhos_high.tsv": {
+      "bytes": 5291471,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "0f4131c3e80ff82eca4e34206fd403dbaaf5be4a019cce94d4290d82a34e0ff5",
+      "state": "OxPhos high",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_OxPhos%20high_markers.txt"
+    },
+    "sc_organoid_ciliated.tsv": {
+      "bytes": 5346289,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "0bfdb20d76143e04473d8d96ef0d1e115fba2bb7f364f9119b29ae26190d5297",
+      "state": "ciliated",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_ciliated_markers.txt"
+    },
+    "sc_organoid_ciliated_cycling.tsv": {
+      "bytes": 5340949,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "d9cd82cc54f785e8b98b15d358ece1b195ec5d835d8a0e60d56174059e7e995a",
+      "state": "ciliated cycling",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_ciliated%20cycling_markers.txt"
+    },
+    "sc_organoid_ciliated_immunomodulatory.tsv": {
+      "bytes": 5365414,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "a4ff63956002c0d60acdf63f4087310462e5f94b93a9a90a9fa9729f46059f69",
+      "state": "ciliated immunomodulatory",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_ciliated%20immunomodulatory_markers.txt"
+    },
+    "sc_organoid_ciliated_stress_responsive.tsv": {
+      "bytes": 5343633,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "80c007c4266322caf0d2ecb556d4dca0fd38b4ad8786b65cf48c320abe33366c",
+      "state": "ciliated stress responsive",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_ciliated%20stress%20responsive_markers.txt"
+    },
+    "sc_organoid_ciliated_wound_responsive_12h.tsv": {
+      "bytes": 5348347,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "0bf4f7ab3724eaa1ca400bc35cdf40435c6eb1d393835a117f1c510bbeb84e5c",
+      "state": "ciliated wound responsive 12h",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_ciliated%20wound%20responsive%2012h_markers.txt"
+    },
+    "sc_organoid_ciliated_wound_responsive_24h.tsv": {
+      "bytes": 5346270,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "4f20b874ee5a5abc28ccdabcf4e790cc1e14493ce9d6181e530714480f461571",
+      "state": "ciliated wound responsive 24h",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_ciliated%20wound%20responsive%2024h_markers.txt"
+    },
+    "sc_organoid_cycling.tsv": {
+      "bytes": 5380595,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "f7879891fcb45fbcf5471efcc78c777d9fc7d407606a5467f2c0ae151ff9aad6",
+      "state": "cycling",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_cycling_markers.txt"
+    },
+    "sc_organoid_hormone_responsive.tsv": {
+      "bytes": 5337199,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "21e15612cdafc48ef78f937310fb73aff9704d2043303aaca109e69a28d84379",
+      "state": "hormone responsive",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_hormone%20responsive_markers.txt"
+    },
+    "sc_organoid_immunomodulatory.tsv": {
+      "bytes": 5348218,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "06c46926fb6cf4095256a462b48526ce464ae67dc9c767cf8e887f35113189b1",
+      "state": "immunomodulatory",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_immunomodulatory_markers.txt"
+    },
+    "sc_organoid_pre_ciliated.tsv": {
+      "bytes": 5354627,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "8066cddc205fe13faf3bcb02602800b005cb473f791d0b82ad889a8fa5bf4594",
+      "state": "pre-ciliated",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_pre-ciliated_markers.txt"
+    },
+    "sc_organoid_secretory_early.tsv": {
+      "bytes": 5346120,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "0e7c296b1d25c4c839593dbfe97571051bd43b9710c8793bc8bf3388150879e1",
+      "state": "secretory early",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_secretory%20early_markers.txt"
+    },
+    "sc_organoid_secretory_late.tsv": {
+      "bytes": 5304631,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "23d00857e50d0e33cbe79760f13edace4daa6630d1d11e159456c4cff695df07",
+      "state": "secretory late",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_secretory%20late_markers.txt"
+    },
+    "sc_organoid_stress_responsive.tsv": {
+      "bytes": 5319041,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "bbea680865c7682c5f4d44037b9a08130e458eaa2148431ddb87b2bd8fa80ae6",
+      "state": "stress responsive",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_stress%20responsive_markers.txt"
+    },
+    "sc_organoid_wound_responsive_12h.tsv": {
+      "bytes": 5358727,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "4b6f6da300fb80babc462ab0d8b7714ef9c4377272c8f89bd3256784f81a496e",
+      "state": "wound responsive 12h",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_wound%20responsive%2012h_markers.txt"
+    },
+    "sc_organoid_wound_responsive_24h.tsv": {
+      "bytes": 5342542,
+      "group": "epithelium",
+      "panel": "organoid",
+      "role": "Human uterine epithelium, pairwise RNA differences between states",
+      "sha256": "8c40c8d571d881cfbebc081f68ad0ab9bf560687d6530f98a3c95c4124a99a54",
+      "state": "wound responsive 24h",
+      "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/scRNAseq_timecourse/marker_genes_all_leiden_res0.125_annot/leiden_res0.125_annot_cluster_wound%20responsive%2024h_markers.txt"
+    }
+  },
+  "core": {
+    "IVMC.txt": "44a5632262f602f4e11e68ef730f30d020baeeb10a24ea2a006672494576b20e",
+    "IVMC_3A.tsv": "a2018327220dfbb1a019e392597d2f07841b87a9ffa0895752e66d6f586fd890",
+    "IVMC_3C.tsv": "0243ca8acbb0cb20cc1ab320211430be99ad9786992009ce91c64fd6ead50413",
+    "IVMC_design.txt": "843ddbdc3f5ba205e4cbf84863ffe5bdb0a38276b9ca0fcdfdf4fb209a89b1e0",
+    "IVMC_method.txt": "0c979869c9b50a4fee9ee5624b49ca51ebda3107cdb7847437c8aed7d972e3f9",
+    "IVMC_params.txt": "7b59fad706d1de9541695014f4da815c16db066e7ffb3604ce1a7d59a4e4712e",
+    "IVMC_tp0.tsv": "fbfcf4040e7d10dd82275a58117877fc9cde4723c1f3d617040e8f05f2b6650c",
+    "IVMC_tp1.tsv": "e9a94f36e274e2192cf1aad4ece5937f37c8c2b1cc6cdf551c9c23ba0a188070",
+    "IVMC_tp2.tsv": "90a71ad95f504e3457f8d95a707aeadd7af77f7c4aa61e374faef799427897ca",
+    "IVMC_tp3.tsv": "80919ade0e9ef991ff389563b57525b9cf7299d286b9f68def63955f2faa2ec9",
+    "IVMC_tp4.tsv": "8d9c5783385c53ae0e5dbece35cbce85356d6323a0fad56674358c0a27d73d93",
+    "IVMC_tp5.tsv": "475f120093588397c5247b0cd829f15d88910e4f4cbf2ca79d9d6a61298a1dbd",
+    "IVMC_tp6.tsv": "4df589c0b3d9ac603b4a9da9868fe016c77e0a13f973d665fc99f0a6674d38b1"
+  }
+}

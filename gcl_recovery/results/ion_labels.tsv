@@ -1,0 +1,5 @@
+formula	positive_label	negative_label	same_nonempty_accession	absolute_retention_difference	rho_all	rho_cases	rho_controls	rho_all_scaled	rho_cases_scaled	rho_controls_scaled
+C5H9NO4	O-Acetyl-L-serine	N-Acetylserine	False	99.1975	0.507333279	0.459649123	0.670948617	0.164897496	0.215789474	0.206521739
+C5H9NO4	O-Acetyl-L-serine	DL-Glutamate	False	0.532	0.975852848	0.984210526	0.966403162	0.953164249	0.952631579	0.933794466
+C5H9NO4	N-Methyl-D-aspartic acid	N-Acetylserine	False	231.392	0.23604246	0.352631579	0.0494071146	0.0621505551	-0.122807018	0.0741106719
+C5H9NO4	N-Methyl-D-aspartic acid	DL-Glutamate	False	331.1215	0.138805607	0.421052632	-0.103754941	-0.229884126	-0.19122807	-0.325098814

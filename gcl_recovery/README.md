@@ -8,11 +8,13 @@
 
 Save the HTML file and open it in a browser to change the reference group, examine the cell mix or try a mathematical example. The controls and tables work offline.
 
-[Timed uterine study and ovarian fluid](REPRODUCTIVE.md) · [Results and data tables](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Sources and coverage](SOURCES.md) · [Earlier work on synthesis and recycling](../glutathione/README.md)
+[Timed uterine study and ovarian fluid](REPRODUCTIVE.md) · [Cell states and choice of reference](REFERENCES.md) · [Results and data tables](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Sources and coverage](SOURCES.md) · [Earlier work on synthesis and recycling](../glutathione/README.md)
 
 ## What a real withdrawal experiment showed
 
 In [six human uterine epithelial organoid lines](https://doi.org/10.1016/j.stem.2026.04.005), estimated GCLC RNA fell to **49% at 24 hours and 47% at 48 hours** relative to the stage just before hormone withdrawal. Yet the parallel comparison put it at **126% of the no-hormone cultures at 48 hours**, down from 281%. A fall from an elevated starting point can be mistaken for a deficit. The study measured a response to hormones. These data cannot establish recovery after ferroptotic stress or the amount of glutathione produced.
+
+When compared with the stage **before differentiation**, the same study at 48 hours gives a third picture. GCLC was 0.77× and GCLM was 1.13×. That resembles the opposing directions in the whole-tissue lesion result below. This example in uterine cells shows why we cannot read a disease-specific vulnerability from the two signs. The companion single-cell series begins at 48 hours, too late to observe the initial fall. [Three references, epithelial states and two stromal cohorts](REFERENCES.md)
 
 In an [IVF study](https://www.ebi.ac.uk/metabolights/MTBLS8621), a signal tentatively attributed to the immediate product of GCL had a geometric mean ratio of **0.97×** in ovarian endometriosis versus infertility controls. The 95% interval spanned **0.35 to 2.69**. This is fluid around the egg. No intracellular rate, equivalent response or fertility protection can be inferred. [See the time points, chemical checks and control comparisons](REPRODUCTIVE.md).
 
@@ -76,9 +78,11 @@ From the repository root with Python 3.12 and curl, run
 python -m pip install -r gcl_recovery/requirements.txt
 python -m gcl_recovery --fetch --texts
 python -m gcl_recovery.pool_check --fetch
+python -m gcl_recovery.context_check --fetch
+python -m gcl_recovery.epithelium --fetch
 python -m unittest discover -s gcl_recovery -t .
 ```
 
-The separate `pool_check` command reproduces the optional baseline check in cancer lines. Omit `--texts` to skip the optional manuscript and metabolomics catalog searches. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
+The last three analyses check baseline glutathione in cancer cell lines, uterine stroma and ovarian fluid, and epithelial references and cell states, respectively. Omit `--texts` to skip the optional manuscript and metabolomics catalog searches. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
 
 [Study note](PLAN.md) · [Follow-up decisions](FOLLOWUP.md) · [Mixing checks](MIXING.md) · [Reproductive evidence](TIMED.md) · [Reference checks](CONTEXT.md) · [Code licence](../LICENSE) · [Original reports and results](../LICENSE-docs.md)

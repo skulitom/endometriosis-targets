@@ -1,0 +1,30 @@
+{
+  "abundance": {
+    "cells": 85628,
+    "donor_codes": 3,
+    "maximum_bar_facet_difference_pp": 0.004889772149547333,
+    "maximum_bar_grouped_curves_difference_pp": 0.006171062731125332,
+    "maximum_error_fitting_cell_state_totals_cells": 0.44590710244938236,
+    "maximum_stage_sum_error_pp": 0.0031774275546467834,
+    "passage_label_coincides_with_first_vs_later": true,
+    "post_passage_rows": 15,
+    "pre_passage_rows": 3,
+    "sample_rows": 18,
+    "source": "Pooled bar widths, checked against pooled curves and anonymous donor ranges",
+    "stage_count": 6
+  },
+  "atlas": {
+    "all_gene_missing_unordered_entries": 32680,
+    "genes": 16340,
+    "max_additivity_error_unblocked": null,
+    "max_reciprocal_error": 0.0,
+    "states": 14
+  },
+  "organoid": {
+    "all_gene_missing_unordered_entries": 0,
+    "genes": 16352,
+    "max_additivity_error_unblocked": 1.0658141036401503e-14,
+    "max_reciprocal_error": 0.0,
+    "states": 16
+  }
+}

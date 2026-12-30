@@ -1,0 +1,25 @@
+{
+  "GSH_concentration": null,
+  "GSSG_concentration": null,
+  "all_cross_mode_pairs_sharing_formula": 34,
+  "assignment_rule": "Exact source formula and accepted name with mass within 10 ppm for a specified assumed ion. No chemical identity is verified.",
+  "clinical_profiles": 42,
+  "features_with_nonzero_clinical_signals": 571,
+  "fertility": null,
+  "missing_formula_metadata": 19,
+  "ovarian_recovery": null,
+  "raw_spectra_checked": false,
+  "reported_charge_or_fragmentation_fields": 0,
+  "same_formula_pairs_absolute_retention_distance_under_one": 5,
+  "same_formula_pairs_with_rho_over_0_8": 6,
+  "scans": [
+    "positive",
+    "negative"
+  ],
+  "shared_formulas": 17,
+  "shared_formulas_with_multiple_rows_in_either_mode": 7,
+  "shared_named_accessions": 1,
+  "synthesis_rate": null,
+  "table_features": 626,
+  "warning": "A shared formula, close retention or rank co-variation cannot determine chemical identity. Correlations use profile codes. Acquisition alignment is unverified."
+}

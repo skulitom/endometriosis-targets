@@ -1,0 +1,332 @@
+{
+  "added": {
+    "X7_README.md": {
+      "bytes": 15692,
+      "group": "context",
+      "role": "Secondary analysis description and restrictions",
+      "sha256": "c032a4c315ba15cbfadbb37c627e609f16da50e80b2d125c68cec8d6e0ad0cb0",
+      "url": "https://raw.githubusercontent.com/alesgarces/endometriosis_study/27eb46dc76c3a0006aa6e6ded22f304198e787ae/README.md"
+    },
+    "cell_audit.csv": {
+      "bytes": 1627,
+      "group": "context",
+      "role": "Cell-state model coverage",
+      "sha256": "ad767719da0d7e1e304e214af6e8de99faa6ad2985570ede097a4198d8d9aa21",
+      "url": "https://raw.githubusercontent.com/alesgarces/endometriosis_study/27eb46dc76c3a0006aa6e6ded22f304198e787ae/results/differential_expression/revised_analysis/cell_type_pathways/celltype_deseq2_model_audit.csv"
+    },
+    "d_labels.csv": {
+      "bytes": 2713,
+      "group": "context",
+      "role": "Uterine lining sample groups and phase coverage only",
+      "sha256": "c7848d6cf52516feedb55f02d25168c20062f6e23e281e56b0cb5603bbe3a507",
+      "url": "https://raw.githubusercontent.com/alesgarces/endometriosis_study/27eb46dc76c3a0006aa6e6ded22f304198e787ae/results/differential_expression/revised_analysis/dstromal_early_pseudobulk_metadata.csv"
+    },
+    "w299_s_0.json": {
+      "bytes": 525829,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "4e389238a01f822b2c69565e25c752556f7dcf8dc78add7d018b5665bd5aa715",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/0.json"
+    },
+    "w299_s_1.json": {
+      "bytes": 142584,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "0efd47302c958799ed64369455daae975d969fd8d8e9583e0bad18de5e4946ce",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/1.json"
+    },
+    "w299_s_10.json": {
+      "bytes": 148327,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "4192f95595ffde2f450c3389a773ac552e4c195edb6693647854bab6002b9447",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/10.json"
+    },
+    "w299_s_11.json": {
+      "bytes": 494083,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "86a0faa8d1f7a48a6ace0bbe1fd75ae7039d305984a203a6150219ca56645a41",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/11.json"
+    },
+    "w299_s_12.json": {
+      "bytes": 556147,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "dfee4a823ee8b8b08a497660f309baa890e0fe0994794fd82bd135ea03fb7af4",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/12.json"
+    },
+    "w299_s_13.json": {
+      "bytes": 419649,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "fe665d335ace9954aec49e1ad0e50dd93353c71830b8c66f15eac960589a7a97",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/13.json"
+    },
+    "w299_s_14.json": {
+      "bytes": 528843,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "ecdf328d13a26bfc95ff65eab60227a6d5c6faf19b3f1b32da340e85ad8b5b1c",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/14.json"
+    },
+    "w299_s_15.json": {
+      "bytes": 645236,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "77c63f21c8c0a316320dcfb2765c7f86e65dea886d5e0892416ae974aaa4709d",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/15.json"
+    },
+    "w299_s_16.json": {
+      "bytes": 355431,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "26927d2b1b9cc354a637c78289ae41124ab3667b10636071e84ea4d08deba591",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/16.json"
+    },
+    "w299_s_17.json": {
+      "bytes": 496858,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "35a2b08bad44d3ae720219ee2036ed0482bb046ae31477d9e72d535ab68a3f32",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/17.json"
+    },
+    "w299_s_18.json": {
+      "bytes": 626768,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "485d826c8bf80f65b099200a922244289bab68afd82675f92dce8ab042bab894",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/18.json"
+    },
+    "w299_s_19.json": {
+      "bytes": 269585,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "04fdc267ff6bd84b836f66ade8573124f27afeaa3aedbbe3a0a87481a8624eb2",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/19.json"
+    },
+    "w299_s_2.json": {
+      "bytes": 716126,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "d92f6562c51dc56b7019125922eca4db4131453d5f914cbaa76075564934dd12",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/2.json"
+    },
+    "w299_s_20.json": {
+      "bytes": 360612,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "589ab75b15c26d7d9304947ac3356cbe5c2c94074db4a1089e43b462ce2dfe6a",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/20.json"
+    },
+    "w299_s_21.json": {
+      "bytes": 429405,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "3c0de3ecf0ea1bcb0b172512933f800e8ccf201a142c45f2ef2127f52602489a",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/21.json"
+    },
+    "w299_s_22.json": {
+      "bytes": 352366,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "424a59c5cbec3cba1c6df9036fca561628a46e244207e951c0d899d2f531bcf1",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/22.json"
+    },
+    "w299_s_23.json": {
+      "bytes": 440606,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "9953709fb9c0280c67bcd35855db532b7d2cad85e6775c4379b64360c53204dd",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/23.json"
+    },
+    "w299_s_24.json": {
+      "bytes": 201951,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "9f53b27e1c5095972725b5ad5537773002163c826b4f95517d9a84c3a7c3464f",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/24.json"
+    },
+    "w299_s_26.json": {
+      "bytes": 446855,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "dca27b19321de26cbb41a144a10f9dcf9fb8adec79bc01d79a41ebd95a37bc9e",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/26.json"
+    },
+    "w299_s_27.json": {
+      "bytes": 381867,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "8bc66d5b3ed9c85b272910fab958a5779816f8b8c06b87abcef3af4b6e5d005d",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/27.json"
+    },
+    "w299_s_28.json": {
+      "bytes": 310222,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "6d89c6ec5c0f742150d56dbc1b4285f9765ca3004ca8335beb83e4b5e4e66db9",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/28.json"
+    },
+    "w299_s_29.json": {
+      "bytes": 658490,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "5f99a3fafb6e5c34673e35afac5e20b591cb2b05f0db8951949cab3fc6782143",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/29.json"
+    },
+    "w299_s_3.json": {
+      "bytes": 651217,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "9ca09d4af501d53d3c184d12477795d8c1b644072ce6eab0c4d728ef3ac43880",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/3.json"
+    },
+    "w299_s_30.json": {
+      "bytes": 162068,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "0ecb5ffbde6da6dcd9a26107332e3eaed75ab3e4b1fa7fb5d79c9b6f192c6d55",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/30.json"
+    },
+    "w299_s_31.json": {
+      "bytes": 340883,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "dd28252c20b440ac4fbd1971e135d20308cb57a0ececb903daa61a8884eab2a0",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/31.json"
+    },
+    "w299_s_32.json": {
+      "bytes": 371849,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "da53175ec9350e8693f6f4626c2eb756cd3c6823dd89af3dbaac7865482c1732",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/32.json"
+    },
+    "w299_s_33.json": {
+      "bytes": 327754,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "b5018b356516c8812f095b4734eb8e57a466bc2aee52d36731054e4aaca855c4",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/33.json"
+    },
+    "w299_s_34.json": {
+      "bytes": 472627,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "c0f4cad3923955ed75b20e24aadb5975e12c89a6a7f40939950d896175560d3d",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/34.json"
+    },
+    "w299_s_4.json": {
+      "bytes": 377957,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "21dd141327a627e67a5f4c1d89037d7fdfcc1c6790ac3e74abe04ef0818eee7c",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/4.json"
+    },
+    "w299_s_6.json": {
+      "bytes": 663494,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "209c245a72b680ab23cb3c0bc4f56fc6c2b42e9740a1b122561c6e99cb7def2d",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/6.json"
+    },
+    "w299_s_7.json": {
+      "bytes": 454584,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "2728319c30a2208e35a4d18b77827d5904005e4c0cba7c7cdb31259eb110fbef",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/7.json"
+    },
+    "w299_s_8.json": {
+      "bytes": 542135,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "f6e0539a44cd8f6743353a245e93f1aa28e485765d61a5d188093b3612175e5b",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/8.json"
+    },
+    "w299_s_9.json": {
+      "bytes": 516626,
+      "group": "context",
+      "role": "Secondary search leads only",
+      "sha256": "a25298d72041ec4477bbf689a981d335584e111e7d65e11b86ab5c308906af53",
+      "type": "secondary_index",
+      "url": "https://raw.githubusercontent.com/rmaitra/endometriosis-researcher/286b59f5fd85903abaab16a6b911fecec9f00679/summaries/articles/9.json"
+    },
+    "x7_dstromal_early_analysis_manifest.csv": {
+      "bytes": 873,
+      "group": "context",
+      "role": "Early decidualized stromal processing and sample audit",
+      "sha256": "6913787bb53d2a4d04e6ff6d757dd18ef490d807050ec1fa320f5e72e3e41b03",
+      "url": "https://raw.githubusercontent.com/alesgarces/endometriosis_study/27eb46dc76c3a0006aa6e6ded22f304198e787ae/results/differential_expression/revised_analysis/dstromal_early_analysis_manifest.csv"
+    },
+    "x7_dstromal_early_deseq2_Huang_GSE214411.csv": {
+      "bytes": 3895221,
+      "group": "context",
+      "role": "Cell state RNA in uterine lining from Huang et al.",
+      "sha256": "572764593eaa44eda1e2b2e7b0f9074d7cb020aee681c46424d868f8555006df",
+      "url": "https://raw.githubusercontent.com/alesgarces/endometriosis_study/27eb46dc76c3a0006aa6e6ded22f304198e787ae/results/differential_expression/revised_analysis/dstromal_early_deseq2_Huang_GSE214411.csv"
+    },
+    "x7_dstromal_early_deseq2_Mareckova_E_MTAB_14039.csv": {
+      "bytes": 3893069,
+      "group": "context",
+      "role": "Cell state RNA in uterine lining from Mare\u010dkov\u00e1 et al.",
+      "sha256": "607cea2d9f85bcd4156e8f70cc3d2b555b34dd5874634fcadf48451dd2562ad5",
+      "url": "https://raw.githubusercontent.com/alesgarces/endometriosis_study/27eb46dc76c3a0006aa6e6ded22f304198e787ae/results/differential_expression/revised_analysis/dstromal_early_deseq2_Mareckova_E_MTAB_14039.csv"
+    },
+    "x7_dstromal_early_deseq2_all_study_results.csv": {
+      "bytes": 7788010,
+      "group": "context",
+      "role": "Consolidated cell-state summaries to audit both tables",
+      "sha256": "5a4c362a9a6bb8c18d6885ea58e7e91b7b9fe4958e92845ec38f746b6ba8aed4",
+      "url": "https://raw.githubusercontent.com/alesgarces/endometriosis_study/27eb46dc76c3a0006aa6e6ded22f304198e787ae/results/differential_expression/revised_analysis/dstromal_early_deseq2_all_study_results.csv"
+    }
+  },
+  "core": {
+    "mtbls8621_negative.json": "6f758c1482f8a01b911217069f2a37e3f8d7be0ba210fb81e4514a27692a6360",
+    "mtbls8621_negative.txt": "320d4b1349b09e765ba22847e55bc200ecbe6e5c1ddbf82966ab879d487d2795",
+    "mtbls8621_positive.json": "5f2cbc5baf25f3463637f9a20c0769c2e9deb807cb44540ad82897ab83b19aa9",
+    "mtbls8621_positive.txt": "14bf878df525dbf1be068fc6924288ddde2a462bba822545b11373ab5aeb989f"
+  },
+  "reuse": {
+    "S3_pb_GSE214411_Epithelial_A.csv": "288b88bfca03888fc1a16c870510cda0898358f163cb6ac972900206cf8131dd",
+    "S3_pb_GSE214411_Epithelial_B.csv": "e885cb61dc2329d0da5e10db16228454b0e0678ef44773cff827f162976fb548",
+    "S3_pb_GSE214411_Stromal_A.csv": "61f8637a5005c52c1757a231e2ea5ec20fa416fc5c71001f3264f0aaddc982fe",
+    "S3_pb_GSE214411_Stromal_B.csv": "d3ba4342f4c95ae8341e80d5b2a0d776525bb0af02eaae46ac5bd12e660b2f06",
+    "b21_S3_03_scrna_pseudobulk.R": "0a8a915126090b347af85082de2ed4ae10967ea9845d67dc8cc13f83459c032c",
+    "b21_S3_common.R": "3145543443c6f0c8a6c77bb3a1926e1b03eea6f723a37281acda8d7b94953008",
+    "b21_S3_group_map.tsv": "643ebd35eda7f189eb2b3a02056ba0a96046bbf1c050727bba63665b100bc75b"
+  }
+}

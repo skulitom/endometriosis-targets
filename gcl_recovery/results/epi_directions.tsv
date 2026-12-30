@@ -1,0 +1,9 @@
+panel	minimum_absolute_difference_both_genes	all_pairs	unavailable	ties	eligible	opposed	same
+organoid	0	120	0	0	120	18	102
+organoid	0.05	120	0	0	94	8	86
+organoid	0.1	120	0	0	81	6	75
+organoid	0.2	120	0	0	53	1	52
+atlas	0	91	2	1	88	45	43
+atlas	0.05	91	2	1	35	24	11
+atlas	0.1	91	2	1	18	16	2
+atlas	0.2	91	2	1	8	8	0

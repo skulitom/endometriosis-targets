@@ -1,0 +1,97 @@
+index	stage	passage_label	state	cells_across_all_stages	approx_pooled_percent	approx_min_of_three_percent	approx_max_of_three_percent
+0	Horm Withdr 48h	pre_psg	ciliated	9757	67	52.52	74.35
+0	Horm Withdr 48h	pre_psg	ciliated immunomodulatory	5299	0.5	0.3	0.86
+0	Horm Withdr 48h	pre_psg	ciliated wound responsive 24h	3030	0.16	0.04	0.49
+0	Horm Withdr 48h	pre_psg	ciliated wound responsive 12h	6598	0.32	0.21	0.53
+0	Horm Withdr 48h	pre_psg	ciliated stress responsive	500	0.02	0	0.07
+0	Horm Withdr 48h	pre_psg	ciliated cycling	821	0.34	0.04	0.51
+0	Horm Withdr 48h	pre_psg	pre-ciliated	1046	1.12	0.2	1.79
+0	Horm Withdr 48h	pre_psg	secretory late	1634	11.81	0.74	18.99
+0	Horm Withdr 48h	pre_psg	secretory early	2289	13.23	1.01	39.03
+0	Horm Withdr 48h	pre_psg	hormone responsive	5711	2.49	0.66	5.74
+0	Horm Withdr 48h	pre_psg	immunomodulatory	3463	0.45	0.36	0.49
+0	Horm Withdr 48h	pre_psg	OxPhos high	836	0.03	0	0.08
+0	Horm Withdr 48h	pre_psg	wound responsive 24h	16592	1.57	0.64	3.16
+0	Horm Withdr 48h	pre_psg	wound responsive 12h	8645	0.17	0.12	0.2
+0	Horm Withdr 48h	pre_psg	stress responsive	398	0.01	0	0.04
+0	Horm Withdr 48h	pre_psg	cycling	19009	0.78	0.22	1.76
+1	Post-breakdown 12h	post_psg	ciliated	9757	1.39	0.46	3.02
+1	Post-breakdown 12h	post_psg	ciliated immunomodulatory	5299	0.49	0.13	0.69
+1	Post-breakdown 12h	post_psg	ciliated wound responsive 24h	3030	2.75	0.91	3.67
+1	Post-breakdown 12h	post_psg	ciliated wound responsive 12h	6598	29.76	23.86	37.01
+1	Post-breakdown 12h	post_psg	ciliated stress responsive	500	0.23	0.07	0.41
+1	Post-breakdown 12h	post_psg	ciliated cycling	821	0.03	0	0.08
+1	Post-breakdown 12h	post_psg	pre-ciliated	1046	0.32	0.06	0.74
+1	Post-breakdown 12h	post_psg	secretory late	1634	0.14	0.07	0.23
+1	Post-breakdown 12h	post_psg	secretory early	2289	0.12	0	0.18
+1	Post-breakdown 12h	post_psg	hormone responsive	5711	0.09	0.01	0.23
+1	Post-breakdown 12h	post_psg	immunomodulatory	3463	0.45	0.06	1.17
+1	Post-breakdown 12h	post_psg	OxPhos high	836	0.22	0.15	0.29
+1	Post-breakdown 12h	post_psg	wound responsive 24h	16592	22.3	16.37	31.62
+1	Post-breakdown 12h	post_psg	wound responsive 12h	8645	39.42	26.24	52.07
+1	Post-breakdown 12h	post_psg	stress responsive	398	2.08	2.06	2.13
+1	Post-breakdown 12h	post_psg	cycling	19009	0.21	0.12	0.25
+2	Post-breakdown 24h	post_psg	ciliated	9757	3.18	0.7	7.15
+2	Post-breakdown 24h	post_psg	ciliated immunomodulatory	5299	2.07	1.55	2.85
+2	Post-breakdown 24h	post_psg	ciliated wound responsive 24h	3030	13	10.14	16.85
+2	Post-breakdown 24h	post_psg	ciliated wound responsive 12h	6598	12.74	8.37	18.67
+2	Post-breakdown 24h	post_psg	ciliated stress responsive	500	3.1	0.45	4.38
+2	Post-breakdown 24h	post_psg	ciliated cycling	821	0.63	0.11	1.25
+2	Post-breakdown 24h	post_psg	pre-ciliated	1046	0.46	0.3	0.66
+2	Post-breakdown 24h	post_psg	secretory late	1634	0.08	0	0.19
+2	Post-breakdown 24h	post_psg	secretory early	2289	0.11	0.04	0.23
+2	Post-breakdown 24h	post_psg	hormone responsive	5711	0.98	0.11	1.82
+2	Post-breakdown 24h	post_psg	immunomodulatory	3463	2.4	0.21	4.67
+2	Post-breakdown 24h	post_psg	OxPhos high	836	1.34	0.62	1.99
+2	Post-breakdown 24h	post_psg	wound responsive 24h	16592	39.9	34.9	45.83
+2	Post-breakdown 24h	post_psg	wound responsive 12h	8645	16.05	11.82	22.05
+2	Post-breakdown 24h	post_psg	stress responsive	398	0.49	0.36	0.74
+2	Post-breakdown 24h	post_psg	cycling	19009	3.47	1.3	5.91
+3	Post-breakdown 48h	post_psg	ciliated	9757	1.66	0.58	3.16
+3	Post-breakdown 48h	post_psg	ciliated immunomodulatory	5299	15.64	12.18	17.25
+3	Post-breakdown 48h	post_psg	ciliated wound responsive 24h	3030	4.16	1.71	5.41
+3	Post-breakdown 48h	post_psg	ciliated wound responsive 12h	6598	0.6	0.41	0.99
+3	Post-breakdown 48h	post_psg	ciliated stress responsive	500	0.1	0.08	0.14
+3	Post-breakdown 48h	post_psg	ciliated cycling	821	1.46	0.27	2.85
+3	Post-breakdown 48h	post_psg	pre-ciliated	1046	0.15	0.13	0.23
+3	Post-breakdown 48h	post_psg	secretory late	1634	0.04	0	0.1
+3	Post-breakdown 48h	post_psg	secretory early	2289	0.17	0	0.39
+3	Post-breakdown 48h	post_psg	hormone responsive	5711	3.74	0.81	7.54
+3	Post-breakdown 48h	post_psg	immunomodulatory	3463	10.09	4.04	16.2
+3	Post-breakdown 48h	post_psg	OxPhos high	836	3.36	0.76	5.31
+3	Post-breakdown 48h	post_psg	wound responsive 24h	16592	33.74	24.29	44.77
+3	Post-breakdown 48h	post_psg	wound responsive 12h	8645	1.17	0.64	1.86
+3	Post-breakdown 48h	post_psg	stress responsive	398	0.03	0	0.06
+3	Post-breakdown 48h	post_psg	cycling	19009	23.89	18.63	36.58
+4	E2-diff 24h	post_psg	ciliated	9757	1.59	0.28	3.93
+4	E2-diff 24h	post_psg	ciliated immunomodulatory	5299	11.95	9.65	14.16
+4	E2-diff 24h	post_psg	ciliated wound responsive 24h	3030	0.78	0.5	0.98
+4	E2-diff 24h	post_psg	ciliated wound responsive 12h	6598	0.12	0.05	0.17
+4	E2-diff 24h	post_psg	ciliated stress responsive	500	0	0	0
+4	E2-diff 24h	post_psg	ciliated cycling	821	1.9	0.79	3.03
+4	E2-diff 24h	post_psg	pre-ciliated	1046	1.88	1.16	2.46
+4	E2-diff 24h	post_psg	secretory late	1634	0.27	0	0.78
+4	E2-diff 24h	post_psg	secretory early	2289	1.27	0	3.63
+4	E2-diff 24h	post_psg	hormone responsive	5711	9.26	2.86	16.15
+4	E2-diff 24h	post_psg	immunomodulatory	3463	5.38	3.04	6.99
+4	E2-diff 24h	post_psg	OxPhos high	836	0.8	0.28	1.16
+4	E2-diff 24h	post_psg	wound responsive 24h	16592	11.65	7.94	16.78
+4	E2-diff 24h	post_psg	wound responsive 12h	8645	0.18	0.02	0.3
+4	E2-diff 24h	post_psg	stress responsive	398	0.01	0	0.02
+4	E2-diff 24h	post_psg	cycling	19009	52.96	41.49	61.53
+5	E2-diff 48h	post_psg	ciliated	9757	1.55	0.17	3.91
+5	E2-diff 48h	post_psg	ciliated immunomodulatory	5299	6.95	4.14	10.98
+5	E2-diff 48h	post_psg	ciliated wound responsive 24h	3030	0.37	0.13	0.93
+5	E2-diff 48h	post_psg	ciliated wound responsive 12h	6598	0.14	0.07	0.21
+5	E2-diff 48h	post_psg	ciliated stress responsive	500	0	0	0
+5	E2-diff 48h	post_psg	ciliated cycling	821	1.35	1.05	1.85
+5	E2-diff 48h	post_psg	pre-ciliated	1046	3.16	1.78	5.95
+5	E2-diff 48h	post_psg	secretory late	1634	0.49	0	1.08
+5	E2-diff 48h	post_psg	secretory early	2289	2.49	0.26	7.65
+5	E2-diff 48h	post_psg	hormone responsive	5711	22.07	2.31	32.92
+5	E2-diff 48h	post_psg	immunomodulatory	3463	5.89	5.23	7.33
+5	E2-diff 48h	post_psg	OxPhos high	836	0.4	0.12	0.69
+5	E2-diff 48h	post_psg	wound responsive 24h	16592	7.49	3.96	12.08
+5	E2-diff 48h	post_psg	wound responsive 12h	8645	0.23	0.19	0.28
+5	E2-diff 48h	post_psg	stress responsive	398	0	0	0
+5	E2-diff 48h	post_psg	cycling	19009	47.42	33.44	60.62

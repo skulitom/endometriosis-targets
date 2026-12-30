@@ -25,6 +25,18 @@ The [follow-up report](REPRODUCTIVE.md) explains the source contrasts and their 
 | [Marker sensitivity](results/epithelial_sensitivity.tsv) · [Diagnosis in uterine lining](results/uterine_diagnosis.tsv) · [Cycle-matched background](results/cycle_matched.tsv) · [Matching audit](results/cycle_match_check.json) | Strict matching by menstrual phase and scan date leaves sparse strata. Few genes resemble GCLC in both phase response and normal tissue staining. |
 | [Metabolite catalogs](results/metabolite_catalogs.tsv) · [Flags](results/metabolite_flags.tsv) · [Coverage](results/metabolite_search.json) · [Further searches](additional_queries.tsv) | Six endometriosis matches in the selected public metabolite resources. Workbench annotation sets were available for only 734 of 1,890 human titles. |
 
+## Further tests of a uterine or ovarian reference
+
+[Read the interpretation and methods](REFERENCES.md). The comparisons remain separate from the [lesion decision](results/decision.json).
+
+| Files | Interpretation |
+|---|---|
+| [Three references](results/epi_reference.tsv) · [Other genes](results/epi_background.tsv) | At 48 hours both GCL RNAs were lower, split or both higher depending on the comparison. |
+| [Pairwise differences](results/epi_pairs.tsv) · [Directions](results/epi_directions.tsv) · [State omissions](results/epi_leave_one_out.tsv) · [Composition](results/epi_composition.tsv) · [Panel audit](results/epi_audit.json) | The tissue atlas and organoid time course use distinct epithelial labels. Time-specific fractions cannot recover time-specific gene expression. |
+| [Stromal estimates](results/state_lining.tsv) · [Contrasts](results/state_balance.tsv) · [Design](results/state_audit.tsv) · [Broader cells](results/state_comparators.tsv) | Early decidualized stroma in the uterine lining, with no withdrawal times. |
+| [Ion coverage](results/ion_check.tsv) · [Candidates](results/ion_matches.tsv) · [Group results](results/ion_context.tsv) · [Cross-mode readings](results/ion_labels.tsv) · [Audit](results/ion_audit.json) | The processed fluid tables did not resolve GSH or GSSG. |
+| [Search log](context_queries.tsv) · [Secondary triage](results/secondary_leads.json) | Discovery only. No kinetic estimates from generated summaries. |
+
 ## Whole tissue versus a cell type
 
 | Files | Interpretation |
