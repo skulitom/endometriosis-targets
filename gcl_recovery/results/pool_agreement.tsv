@@ -1,0 +1,6 @@
+agreement_given_lower_C_higher_M_RNA	lineages	rna_pairs	pairs	equal_lineage_fraction	pair_weighted_fraction
+protein tie	18	1314	0	0	0
+both protein directions	18	1314	592	0.41253822	0.450532725
+C only	18	1314	361	0.305546694	0.274733638
+M only	18	1314	324	0.245296777	0.246575342
+neither	18	1314	37	0.0366183094	0.0281582953

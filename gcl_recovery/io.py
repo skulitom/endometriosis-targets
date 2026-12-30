@@ -23,6 +23,10 @@ OUT = HERE / "results"
 SNAP = json.loads((HERE / "sources.json").read_text())
 REUSE = json.loads((HERE / "reuse.json").read_text())
 CORE_KEYS = tuple(SNAP)
+POOL_PINS = json.loads((HERE / "pool_sources.json").read_text())
+if SNAP.keys() & POOL_PINS["added"].keys():
+    raise ValueError("Duplicate input key")
+SNAP.update(POOL_PINS["added"])
 
 
 def require(ok, reason):
@@ -59,7 +63,10 @@ def source(key):
     d = pin(key)
     p = CACHE / key
     if not p.is_file():
-        raise FileNotFoundError(f"Missing {key}. Use python -m gcl_recovery --fetch")
+        module = (
+            "gcl_recovery.pool_check" if d.get("group") == "pool" else "gcl_recovery"
+        )
+        raise FileNotFoundError(f"Missing {key}. Use python -m {module} --fetch")
     prior.check(p, d)
     return p
 

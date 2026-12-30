@@ -48,6 +48,16 @@ The [follow-up report](REPRODUCTIVE.md) explains the source contrasts and their 
 | [Uterine differentiation](results/uterine_series.tsv) · [Separate schedules](results/uterine_schedules.tsv) · [Stromal phase](results/phase_stroma.tsv) | The four biopsy series show the split at hours 9 and 12. In a separate two-schedule comparison, 3/6 control donors have both changes. Two additional stromal models give lower secretory GCLC RNA (0.44× and 0.53×). |
 | [Ovarian coverage](results/ovarian_coverage.tsv) | An average positive for both genes does not imply both were observed in the same cell. The rounded frequencies require some co-detection in one granulosa donor code. No ovarian recovery or oocyte tolerance can be inferred. |
 
+## A baseline assumption tested in human cancer cell lines
+
+[Read the interpretation and methods](POOL.md). The outputs below concern ordering baseline glutathione in other human cells. The lesion recovery fields remain empty.
+
+| Files | Interpretation |
+|---|---|
+| [Coverage](results/pool_coverage.json) · [Within-lineage counts](results/pool_pairs.tsv) · [Uncertainty](results/pool_uncertainty.json) · [Alternate checks](results/pool_checks.tsv) | Matched protein, expression and metabolite measurements. Pairs can share the same line. |
+| [Separation](results/pool_spacing.tsv) · [Rank matching](results/pool_overlap.tsv) · [RNA to protein](results/pool_agreement.tsv) · [Chance expectation](results/pool_random_alignment.tsv) | Exploratory dependence on the size of the rank gap and agreement across measurement levels. |
+| [Ordering models](results/pool_ranks.tsv) · [Held-out results](results/pool_folds.tsv) | Comparisons within withheld lineages, without a lesion prediction. |
+
 ## Assumptions and identifiability
 
 | Files | Interpretation |

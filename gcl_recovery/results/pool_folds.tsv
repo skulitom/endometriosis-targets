@@ -1,0 +1,545 @@
+setting	comparison	lineage	model	lines	pairs	score_ties	outcome_ties	fraction	C_coefficient	M_coefficient
+protein	all	Bladder/Urinary Tract	lower C	11	55	0	0	0.618181818	NA	NA
+protein	split protein	Bladder/Urinary Tract	lower C	11	19	0	0	0.684210526	NA	NA
+protein	all	Bladder/Urinary Tract	lower M	11	55	0	0	0.490909091	NA	NA
+protein	split protein	Bladder/Urinary Tract	lower M	11	19	0	0	0.315789474	NA	NA
+protein	all	Bladder/Urinary Tract	equal ranks	11	55	4	0	0.563636364	NA	NA
+protein	split protein	Bladder/Urinary Tract	equal ranks	11	19	4	0	0.526315789	NA	NA
+protein	all	Bladder/Urinary Tract	fitted ranks	11	55	0	0	0.563636364	0.144904664	0.163926448
+protein	split protein	Bladder/Urinary Tract	fitted ranks	11	19	0	0	0.526315789	0.144904664	0.163926448
+protein	all	Bone	lower C	7	21	0	0	0.714285714	NA	NA
+protein	split protein	Bone	lower C	7	8	0	0	1	NA	NA
+protein	all	Bone	lower M	7	21	0	0	0.333333333	NA	NA
+protein	split protein	Bone	lower M	7	8	0	0	0	NA	NA
+protein	all	Bone	equal ranks	7	21	4	0	0.476190476	NA	NA
+protein	split protein	Bone	equal ranks	7	8	4	0	0.375	NA	NA
+protein	all	Bone	fitted ranks	7	21	0	0	0.380952381	0.123594918	0.191684409
+protein	split protein	Bone	fitted ranks	7	8	0	0	0.125	0.123594918	0.191684409
+protein	all	Bowel	lower C	29	406	0	0	0.598522167	NA	NA
+protein	split protein	Bowel	lower C	29	137	0	0	0.554744526	NA	NA
+protein	all	Bowel	lower M	29	406	0	0	0.561576355	NA	NA
+protein	split protein	Bowel	lower M	29	137	0	0	0.445255474	NA	NA
+protein	all	Bowel	equal ranks	29	406	7	0	0.589901478	NA	NA
+protein	split protein	Bowel	equal ranks	29	137	7	0	0.52919708	NA	NA
+protein	all	Bowel	fitted ranks	29	406	0	0	0.586206897	0.153215411	0.149265448
+protein	split protein	Bowel	fitted ranks	29	137	0	0	0.518248175	0.153215411	0.149265448
+protein	all	Breast	lower C	29	406	0	0	0.625615764	NA	NA
+protein	split protein	Breast	lower C	29	124	0	0	0.677419355	NA	NA
+protein	all	Breast	lower M	29	406	0	0	0.517241379	NA	NA
+protein	split protein	Breast	lower M	29	124	0	0	0.322580645	NA	NA
+protein	all	Breast	equal ranks	29	406	7	0	0.577586207	NA	NA
+protein	split protein	Breast	equal ranks	29	124	7	0	0.52016129	NA	NA
+protein	all	Breast	fitted ranks	29	406	0	0	0.57635468	0.146598858	0.159614602
+protein	split protein	Breast	fitted ranks	29	124	0	0	0.516129032	0.146598858	0.159614602
+protein	all	CNS/Brain	lower C	13	78	0	0	0.602564103	NA	NA
+protein	split protein	CNS/Brain	lower C	13	22	0	0	0.318181818	NA	NA
+protein	all	CNS/Brain	lower M	13	78	0	0	0.705128205	NA	NA
+protein	split protein	CNS/Brain	lower M	13	22	0	0	0.681818182	NA	NA
+protein	all	CNS/Brain	equal ranks	13	78	1	0	0.698717949	NA	NA
+protein	split protein	CNS/Brain	equal ranks	13	22	1	0	0.659090909	NA	NA
+protein	all	CNS/Brain	fitted ranks	13	78	0	0	0.679487179	0.16330404	0.127460729
+protein	split protein	CNS/Brain	fitted ranks	13	22	0	0	0.590909091	0.16330404	0.127460729
+protein	all	Esophagus/Stomach	lower C	28	378	0	0	0.671957672	NA	NA
+protein	split protein	Esophagus/Stomach	lower C	28	142	0	0	0.471830986	NA	NA
+protein	all	Esophagus/Stomach	lower M	28	378	0	0	0.693121693	NA	NA
+protein	split protein	Esophagus/Stomach	lower M	28	142	0	0	0.528169014	NA	NA
+protein	all	Esophagus/Stomach	equal ranks	28	378	6	0	0.732804233	NA	NA
+protein	split protein	Esophagus/Stomach	equal ranks	28	142	6	0	0.633802817	NA	NA
+protein	all	Esophagus/Stomach	fitted ranks	28	378	0	0	0.735449735	0.150582058	0.129042857
+protein	split protein	Esophagus/Stomach	fitted ranks	28	142	0	0	0.64084507	0.150582058	0.129042857
+protein	all	Head and Neck	lower C	9	36	0	0	0.722222222	NA	NA
+protein	split protein	Head and Neck	lower C	9	21	0	0	0.571428571	NA	NA
+protein	all	Head and Neck	lower M	9	36	0	0	0.638888889	NA	NA
+protein	split protein	Head and Neck	lower M	9	21	0	0	0.428571429	NA	NA
+protein	all	Head and Neck	equal ranks	9	36	3	0	0.763888889	NA	NA
+protein	split protein	Head and Neck	equal ranks	9	21	3	0	0.642857143	NA	NA
+protein	all	Head and Neck	fitted ranks	9	36	0	0	0.722222222	0.131853908	0.138486662
+protein	split protein	Head and Neck	fitted ranks	9	21	0	0	0.571428571	0.131853908	0.138486662
+protein	all	Kidney	lower C	14	91	0	0	0.758241758	NA	NA
+protein	split protein	Kidney	lower C	14	29	0	0	0.551724138	NA	NA
+protein	all	Kidney	lower M	14	91	0	0	0.725274725	NA	NA
+protein	split protein	Kidney	lower M	14	29	0	0	0.448275862	NA	NA
+protein	all	Kidney	equal ranks	14	91	2	0	0.791208791	NA	NA
+protein	split protein	Kidney	equal ranks	14	29	2	0	0.655172414	NA	NA
+protein	all	Kidney	fitted ranks	14	91	0	0	0.802197802	0.137817565	0.13028175
+protein	split protein	Kidney	fitted ranks	14	29	0	0	0.689655172	0.137817565	0.13028175
+protein	all	Liver	lower C	14	91	0	0	0.527472527	NA	NA
+protein	split protein	Liver	lower C	14	29	0	0	0.344827586	NA	NA
+protein	all	Liver	lower M	14	91	0	0	0.626373626	NA	NA
+protein	split protein	Liver	lower M	14	29	0	0	0.655172414	NA	NA
+protein	all	Liver	equal ranks	14	91	2	0	0.582417582	NA	NA
+protein	split protein	Liver	equal ranks	14	29	2	0	0.517241379	NA	NA
+protein	all	Liver	fitted ranks	14	91	0	0	0.593406593	0.175024271	0.131163926
+protein	split protein	Liver	fitted ranks	14	29	0	0	0.551724138	0.175024271	0.131163926
+protein	all	Lung	lower C	76	2850	0	0	0.66877193	NA	NA
+protein	split protein	Lung	lower C	76	978	0	0	0.523517382	NA	NA
+protein	all	Lung	lower M	76	2850	0	0	0.652631579	NA	NA
+protein	split protein	Lung	lower M	76	978	0	0	0.476482618	NA	NA
+protein	all	Lung	equal ranks	76	2850	21	0	0.688245614	NA	NA
+protein	split protein	Lung	equal ranks	76	978	21	0	0.580265849	NA	NA
+protein	all	Lung	fitted ranks	76	2850	0	0	0.689122807	0.146894038	0.138113554
+protein	split protein	Lung	fitted ranks	76	978	0	0	0.582822086	0.146894038	0.138113554
+protein	all	Lymphoid	lower C	24	276	0	0	0.554347826	NA	NA
+protein	split protein	Lymphoid	lower C	24	79	0	0	0.544303797	NA	NA
+protein	all	Lymphoid	lower M	24	276	0	0	0.528985507	NA	NA
+protein	split protein	Lymphoid	lower M	24	79	0	0	0.455696203	NA	NA
+protein	all	Lymphoid	equal ranks	24	276	5	0	0.541666667	NA	NA
+protein	split protein	Lymphoid	equal ranks	24	79	5	0	0.5	NA	NA
+protein	all	Lymphoid	fitted ranks	24	276	0	0	0.543478261	0.161649798	0.151084276
+protein	split protein	Lymphoid	fitted ranks	24	79	0	0	0.506329114	0.161649798	0.151084276
+protein	all	Myeloid	lower C	16	120	0	0	0.483333333	NA	NA
+protein	split protein	Myeloid	lower C	16	65	0	0	0.461538462	NA	NA
+protein	all	Myeloid	lower M	16	120	0	0	0.525	NA	NA
+protein	split protein	Myeloid	lower M	16	65	0	0	0.538461538	NA	NA
+protein	all	Myeloid	equal ranks	16	120	8	0	0.466666667	NA	NA
+protein	split protein	Myeloid	equal ranks	16	65	8	0	0.430769231	NA	NA
+protein	all	Myeloid	fitted ranks	16	120	0	0	0.475	0.172291052	0.142722941
+protein	split protein	Myeloid	fitted ranks	16	65	0	0	0.446153846	0.172291052	0.142722941
+protein	all	Ovary/Fallopian Tube	lower C	17	136	0	0	0.639705882	NA	NA
+protein	split protein	Ovary/Fallopian Tube	lower C	17	30	0	0	0.4	NA	NA
+protein	all	Ovary/Fallopian Tube	lower M	17	136	0	0	0.683823529	NA	NA
+protein	split protein	Ovary/Fallopian Tube	lower M	17	30	0	0	0.6	NA	NA
+protein	all	Ovary/Fallopian Tube	equal ranks	17	136	1	0	0.680147059	NA	NA
+protein	split protein	Ovary/Fallopian Tube	equal ranks	17	30	1	0	0.583333333	NA	NA
+protein	all	Ovary/Fallopian Tube	fitted ranks	17	136	0	0	0.691176471	0.15756507	0.130337546
+protein	split protein	Ovary/Fallopian Tube	fitted ranks	17	30	0	0	0.633333333	0.15756507	0.130337546
+protein	all	Pancreas	lower C	19	171	0	0	0.502923977	NA	NA
+protein	split protein	Pancreas	lower C	19	77	0	0	0.337662338	NA	NA
+protein	all	Pancreas	lower M	19	171	0	0	0.649122807	NA	NA
+protein	split protein	Pancreas	lower M	19	77	0	0	0.662337662	NA	NA
+protein	all	Pancreas	equal ranks	19	171	7	0	0.576023392	NA	NA
+protein	split protein	Pancreas	equal ranks	19	77	7	0	0.5	NA	NA
+protein	all	Pancreas	fitted ranks	19	171	0	0	0.561403509	0.17805878	0.123444306
+protein	split protein	Pancreas	fitted ranks	19	77	0	0	0.467532468	0.17805878	0.123444306
+protein	all	Prostate	lower C	5	10	0	0	0.3	NA	NA
+protein	split protein	Prostate	lower C	5	6	0	0	0.333333333	NA	NA
+protein	all	Prostate	lower M	5	10	0	0	0.5	NA	NA
+protein	split protein	Prostate	lower M	5	6	0	0	0.666666667	NA	NA
+protein	all	Prostate	equal ranks	5	10	6	0	0.4	NA	NA
+protein	split protein	Prostate	equal ranks	5	6	6	0	0.5	NA	NA
+protein	all	Prostate	fitted ranks	5	10	0	0	0.3	0.215775733	0.130501323
+protein	split protein	Prostate	fitted ranks	5	6	0	0	0.333333333	0.215775733	0.130501323
+protein	all	Skin	lower C	33	528	0	0	0.424242424	NA	NA
+protein	split protein	Skin	lower C	33	197	0	0	0.314720812	NA	NA
+protein	all	Skin	lower M	33	528	0	0	0.5625	NA	NA
+protein	split protein	Skin	lower M	33	197	0	0	0.685279188	NA	NA
+protein	all	Skin	equal ranks	33	528	11	0	0.502840909	NA	NA
+protein	split protein	Skin	equal ranks	33	197	11	0	0.525380711	NA	NA
+protein	all	Skin	fitted ranks	33	528	0	0	0.490530303	0.185888252	0.134429714
+protein	split protein	Skin	fitted ranks	33	197	0	0	0.492385787	0.185888252	0.134429714
+protein	all	Soft Tissue	lower C	5	10	0	0	0.4	NA	NA
+protein	split protein	Soft Tissue	lower C	5	1	0	0	0	NA	NA
+protein	all	Soft Tissue	lower M	5	10	0	0	0.5	NA	NA
+protein	split protein	Soft Tissue	lower M	5	1	0	0	1	NA	NA
+protein	all	Soft Tissue	equal ranks	5	10	1	0	0.45	NA	NA
+protein	split protein	Soft Tissue	equal ranks	5	1	1	0	0.5	NA	NA
+protein	all	Soft Tissue	fitted ranks	5	10	0	0	0.4	0.196646002	0.144703313
+protein	split protein	Soft Tissue	fitted ranks	5	1	0	0	0	0.196646002	0.144703313
+protein	all	Uterus	lower C	14	91	0	0	0.648351648	NA	NA
+protein	split protein	Uterus	lower C	14	26	0	0	0.846153846	NA	NA
+protein	all	Uterus	lower M	14	91	0	0	0.450549451	NA	NA
+protein	split protein	Uterus	lower M	14	26	0	0	0.153846154	NA	NA
+protein	all	Uterus	equal ranks	14	91	2	0	0.538461538	NA	NA
+protein	split protein	Uterus	equal ranks	14	26	2	0	0.461538462	NA	NA
+protein	all	Uterus	fitted ranks	14	91	0	0	0.549450549	0.13384921	0.174959519
+protein	split protein	Uterus	fitted ranks	14	26	0	0	0.5	0.13384921	0.174959519
+protein min 10	all	Bladder/Urinary Tract	lower C	11	55	0	0	0.618181818	NA	NA
+protein min 10	split protein	Bladder/Urinary Tract	lower C	11	19	0	0	0.684210526	NA	NA
+protein min 10	all	Bladder/Urinary Tract	lower M	11	55	0	0	0.490909091	NA	NA
+protein min 10	split protein	Bladder/Urinary Tract	lower M	11	19	0	0	0.315789474	NA	NA
+protein min 10	all	Bladder/Urinary Tract	equal ranks	11	55	4	0	0.563636364	NA	NA
+protein min 10	split protein	Bladder/Urinary Tract	equal ranks	11	19	4	0	0.526315789	NA	NA
+protein min 10	all	Bladder/Urinary Tract	fitted ranks	11	55	0	0	0.563636364	0.175324549	0.212297816
+protein min 10	split protein	Bladder/Urinary Tract	fitted ranks	11	19	0	0	0.526315789	0.175324549	0.212297816
+protein min 10	all	Bowel	lower C	29	406	0	0	0.598522167	NA	NA
+protein min 10	split protein	Bowel	lower C	29	137	0	0	0.554744526	NA	NA
+protein min 10	all	Bowel	lower M	29	406	0	0	0.561576355	NA	NA
+protein min 10	split protein	Bowel	lower M	29	137	0	0	0.445255474	NA	NA
+protein min 10	all	Bowel	equal ranks	29	406	7	0	0.589901478	NA	NA
+protein min 10	split protein	Bowel	equal ranks	29	137	7	0	0.52919708	NA	NA
+protein min 10	all	Bowel	fitted ranks	29	406	0	0	0.593596059	0.187654761	0.190524468
+protein min 10	split protein	Bowel	fitted ranks	29	137	0	0	0.540145985	0.187654761	0.190524468
+protein min 10	all	Breast	lower C	29	406	0	0	0.625615764	NA	NA
+protein min 10	split protein	Breast	lower C	29	124	0	0	0.677419355	NA	NA
+protein min 10	all	Breast	lower M	29	406	0	0	0.517241379	NA	NA
+protein min 10	split protein	Breast	lower M	29	124	0	0	0.322580645	NA	NA
+protein min 10	all	Breast	equal ranks	29	406	7	0	0.577586207	NA	NA
+protein min 10	split protein	Breast	equal ranks	29	124	7	0	0.52016129	NA	NA
+protein min 10	all	Breast	fitted ranks	29	406	0	0	0.583743842	0.17782971	0.205695268
+protein min 10	split protein	Breast	fitted ranks	29	124	0	0	0.540322581	0.17782971	0.205695268
+protein min 10	all	CNS/Brain	lower C	13	78	0	0	0.602564103	NA	NA
+protein min 10	split protein	CNS/Brain	lower C	13	22	0	0	0.318181818	NA	NA
+protein min 10	all	CNS/Brain	lower M	13	78	0	0	0.705128205	NA	NA
+protein min 10	split protein	CNS/Brain	lower M	13	22	0	0	0.681818182	NA	NA
+protein min 10	all	CNS/Brain	equal ranks	13	78	1	0	0.698717949	NA	NA
+protein min 10	split protein	CNS/Brain	equal ranks	13	22	1	0	0.659090909	NA	NA
+protein min 10	all	CNS/Brain	fitted ranks	13	78	0	0	0.679487179	0.203831927	0.159493852
+protein min 10	split protein	CNS/Brain	fitted ranks	13	22	0	0	0.590909091	0.203831927	0.159493852
+protein min 10	all	Esophagus/Stomach	lower C	28	378	0	0	0.671957672	NA	NA
+protein min 10	split protein	Esophagus/Stomach	lower C	28	142	0	0	0.471830986	NA	NA
+protein min 10	all	Esophagus/Stomach	lower M	28	378	0	0	0.693121693	NA	NA
+protein min 10	split protein	Esophagus/Stomach	lower M	28	142	0	0	0.528169014	NA	NA
+protein min 10	all	Esophagus/Stomach	equal ranks	28	378	6	0	0.732804233	NA	NA
+protein min 10	split protein	Esophagus/Stomach	equal ranks	28	142	6	0	0.633802817	NA	NA
+protein min 10	all	Esophagus/Stomach	fitted ranks	28	378	0	0	0.738095238	0.185068404	0.161824973
+protein min 10	split protein	Esophagus/Stomach	fitted ranks	28	142	0	0	0.647887324	0.185068404	0.161824973
+protein min 10	all	Kidney	lower C	14	91	0	0	0.758241758	NA	NA
+protein min 10	split protein	Kidney	lower C	14	29	0	0	0.551724138	NA	NA
+protein min 10	all	Kidney	lower M	14	91	0	0	0.725274725	NA	NA
+protein min 10	split protein	Kidney	lower M	14	29	0	0	0.448275862	NA	NA
+protein min 10	all	Kidney	equal ranks	14	91	2	0	0.791208791	NA	NA
+protein min 10	split protein	Kidney	equal ranks	14	29	2	0	0.655172414	NA	NA
+protein min 10	all	Kidney	fitted ranks	14	91	0	0	0.802197802	0.167345456	0.164923585
+protein min 10	split protein	Kidney	fitted ranks	14	29	0	0	0.689655172	0.167345456	0.164923585
+protein min 10	all	Liver	lower C	14	91	0	0	0.527472527	NA	NA
+protein min 10	split protein	Liver	lower C	14	29	0	0	0.344827586	NA	NA
+protein min 10	all	Liver	lower M	14	91	0	0	0.626373626	NA	NA
+protein min 10	split protein	Liver	lower M	14	29	0	0	0.655172414	NA	NA
+protein min 10	all	Liver	equal ranks	14	91	2	0	0.582417582	NA	NA
+protein min 10	split protein	Liver	equal ranks	14	29	2	0	0.517241379	NA	NA
+protein min 10	all	Liver	fitted ranks	14	91	0	0	0.593406593	0.220010544	0.163661732
+protein min 10	split protein	Liver	fitted ranks	14	29	0	0	0.551724138	0.220010544	0.163661732
+protein min 10	all	Lung	lower C	76	2850	0	0	0.66877193	NA	NA
+protein min 10	split protein	Lung	lower C	76	978	0	0	0.523517382	NA	NA
+protein min 10	all	Lung	lower M	76	2850	0	0	0.652631579	NA	NA
+protein min 10	split protein	Lung	lower M	76	978	0	0	0.476482618	NA	NA
+protein min 10	all	Lung	equal ranks	76	2850	21	0	0.688245614	NA	NA
+protein min 10	split protein	Lung	equal ranks	76	978	21	0	0.580265849	NA	NA
+protein min 10	all	Lung	fitted ranks	76	2850	0	0	0.687719298	0.179317941	0.175027317
+protein min 10	split protein	Lung	fitted ranks	76	978	0	0	0.578732106	0.179317941	0.175027317
+protein min 10	all	Lymphoid	lower C	24	276	0	0	0.554347826	NA	NA
+protein min 10	split protein	Lymphoid	lower C	24	79	0	0	0.544303797	NA	NA
+protein min 10	all	Lymphoid	lower M	24	276	0	0	0.528985507	NA	NA
+protein min 10	split protein	Lymphoid	lower M	24	79	0	0	0.455696203	NA	NA
+protein min 10	all	Lymphoid	equal ranks	24	276	5	0	0.541666667	NA	NA
+protein min 10	split protein	Lymphoid	equal ranks	24	79	5	0	0.5	NA	NA
+protein min 10	all	Lymphoid	fitted ranks	24	276	0	0	0.539855072	0.199671587	0.192701355
+protein min 10	split protein	Lymphoid	fitted ranks	24	79	0	0	0.493670886	0.199671587	0.192701355
+protein min 10	all	Myeloid	lower C	16	120	0	0	0.483333333	NA	NA
+protein min 10	split protein	Myeloid	lower C	16	65	0	0	0.461538462	NA	NA
+protein min 10	all	Myeloid	lower M	16	120	0	0	0.525	NA	NA
+protein min 10	split protein	Myeloid	lower M	16	65	0	0	0.538461538	NA	NA
+protein min 10	all	Myeloid	equal ranks	16	120	8	0	0.466666667	NA	NA
+protein min 10	split protein	Myeloid	equal ranks	16	65	8	0	0.430769231	NA	NA
+protein min 10	all	Myeloid	fitted ranks	16	120	0	0	0.475	0.21435613	0.178767667
+protein min 10	split protein	Myeloid	fitted ranks	16	65	0	0	0.446153846	0.21435613	0.178767667
+protein min 10	all	Ovary/Fallopian Tube	lower C	17	136	0	0	0.639705882	NA	NA
+protein min 10	split protein	Ovary/Fallopian Tube	lower C	17	30	0	0	0.4	NA	NA
+protein min 10	all	Ovary/Fallopian Tube	lower M	17	136	0	0	0.683823529	NA	NA
+protein min 10	split protein	Ovary/Fallopian Tube	lower M	17	30	0	0	0.6	NA	NA
+protein min 10	all	Ovary/Fallopian Tube	equal ranks	17	136	1	0	0.680147059	NA	NA
+protein min 10	split protein	Ovary/Fallopian Tube	equal ranks	17	30	1	0	0.583333333	NA	NA
+protein min 10	all	Ovary/Fallopian Tube	fitted ranks	17	136	0	0	0.691176471	0.195658983	0.164153325
+protein min 10	split protein	Ovary/Fallopian Tube	fitted ranks	17	30	0	0	0.633333333	0.195658983	0.164153325
+protein min 10	all	Pancreas	lower C	19	171	0	0	0.502923977	NA	NA
+protein min 10	split protein	Pancreas	lower C	19	77	0	0	0.337662338	NA	NA
+protein min 10	all	Pancreas	lower M	19	171	0	0	0.649122807	NA	NA
+protein min 10	split protein	Pancreas	lower M	19	77	0	0	0.662337662	NA	NA
+protein min 10	all	Pancreas	equal ranks	19	171	7	0	0.576023392	NA	NA
+protein min 10	split protein	Pancreas	equal ranks	19	77	7	0	0.5	NA	NA
+protein min 10	all	Pancreas	fitted ranks	19	171	0	0	0.561403509	0.224484226	0.151494348
+protein min 10	split protein	Pancreas	fitted ranks	19	77	0	0	0.467532468	0.224484226	0.151494348
+protein min 10	all	Skin	lower C	33	528	0	0	0.424242424	NA	NA
+protein min 10	split protein	Skin	lower C	33	197	0	0	0.314720812	NA	NA
+protein min 10	all	Skin	lower M	33	528	0	0	0.5625	NA	NA
+protein min 10	split protein	Skin	lower M	33	197	0	0	0.685279188	NA	NA
+protein min 10	all	Skin	equal ranks	33	528	11	0	0.502840909	NA	NA
+protein min 10	split protein	Skin	equal ranks	33	197	11	0	0.525380711	NA	NA
+protein min 10	all	Skin	fitted ranks	33	528	0	0	0.490530303	0.234785665	0.167085499
+protein min 10	split protein	Skin	fitted ranks	33	197	0	0	0.492385787	0.234785665	0.167085499
+protein min 10	all	Uterus	lower C	14	91	0	0	0.648351648	NA	NA
+protein min 10	split protein	Uterus	lower C	14	26	0	0	0.846153846	NA	NA
+protein min 10	all	Uterus	lower M	14	91	0	0	0.450549451	NA	NA
+protein min 10	split protein	Uterus	lower M	14	26	0	0	0.153846154	NA	NA
+protein min 10	all	Uterus	equal ranks	14	91	2	0	0.538461538	NA	NA
+protein min 10	split protein	Uterus	equal ranks	14	26	2	0	0.461538462	NA	NA
+protein min 10	all	Uterus	fitted ranks	14	91	0	0	0.549450549	0.1591003	0.228510176
+protein min 10	split protein	Uterus	fitted ranks	14	26	0	0	0.5	0.1591003	0.228510176
+protein common	all	Bladder/Urinary Tract	lower C	11	55	0	0	0.618181818	NA	NA
+protein common	split protein	Bladder/Urinary Tract	lower C	11	19	0	0	0.684210526	NA	NA
+protein common	all	Bladder/Urinary Tract	lower M	11	55	0	0	0.490909091	NA	NA
+protein common	split protein	Bladder/Urinary Tract	lower M	11	19	0	0	0.315789474	NA	NA
+protein common	all	Bladder/Urinary Tract	equal ranks	11	55	4	0	0.563636364	NA	NA
+protein common	split protein	Bladder/Urinary Tract	equal ranks	11	19	4	0	0.526315789	NA	NA
+protein common	all	Bladder/Urinary Tract	fitted ranks	11	55	0	0	0.563636364	0.145216806	0.176790941
+protein common	split protein	Bladder/Urinary Tract	fitted ranks	11	19	0	0	0.526315789	0.145216806	0.176790941
+protein common	all	Bone	lower C	7	21	0	0	0.714285714	NA	NA
+protein common	split protein	Bone	lower C	7	8	0	0	1	NA	NA
+protein common	all	Bone	lower M	7	21	0	0	0.333333333	NA	NA
+protein common	split protein	Bone	lower M	7	8	0	0	0	NA	NA
+protein common	all	Bone	equal ranks	7	21	4	0	0.476190476	NA	NA
+protein common	split protein	Bone	equal ranks	7	8	4	0	0.375	NA	NA
+protein common	all	Bone	fitted ranks	7	21	0	0	0.380952381	0.12260512	0.205605398
+protein common	split protein	Bone	fitted ranks	7	8	0	0	0.125	0.12260512	0.205605398
+protein common	all	Bowel	lower C	23	253	0	0	0.62055336	NA	NA
+protein common	split protein	Bowel	lower C	23	77	0	0	0.61038961	NA	NA
+protein common	all	Bowel	lower M	23	253	0	0	0.553359684	NA	NA
+protein common	split protein	Bowel	lower M	23	77	0	0	0.38961039	NA	NA
+protein common	all	Bowel	equal ranks	23	253	5	0	0.606719368	NA	NA
+protein common	split protein	Bowel	equal ranks	23	77	5	0	0.564935065	NA	NA
+protein common	all	Bowel	fitted ranks	23	253	0	0	0.612648221	0.150814789	0.165065962
+protein common	split protein	Bowel	fitted ranks	23	77	0	0	0.584415584	0.150814789	0.165065962
+protein common	all	Breast	lower C	23	253	0	0	0.66798419	NA	NA
+protein common	split protein	Breast	lower C	23	78	0	0	0.782051282	NA	NA
+protein common	all	Breast	lower M	23	253	0	0	0.494071146	NA	NA
+protein common	split protein	Breast	lower M	23	78	0	0	0.217948718	NA	NA
+protein common	all	Breast	equal ranks	23	253	5	0	0.575098814	NA	NA
+protein common	split protein	Breast	equal ranks	23	78	5	0	0.480769231	NA	NA
+protein common	all	Breast	fitted ranks	23	253	0	0	0.557312253	0.137667559	0.179874802
+protein common	split protein	Breast	fitted ranks	23	78	0	0	0.423076923	0.137667559	0.179874802
+protein common	all	CNS/Brain	lower C	12	66	0	0	0.651515152	NA	NA
+protein common	split protein	CNS/Brain	lower C	12	15	0	0	0.4	NA	NA
+protein common	all	CNS/Brain	lower M	12	66	0	0	0.696969697	NA	NA
+protein common	split protein	CNS/Brain	lower M	12	15	0	0	0.6	NA	NA
+protein common	all	CNS/Brain	equal ranks	12	66	0	0	0.696969697	NA	NA
+protein common	split protein	CNS/Brain	equal ranks	12	15	0	0	0.6	NA	NA
+protein common	all	CNS/Brain	fitted ranks	12	66	0	0	0.696969697	0.160023117	0.142827741
+protein common	split protein	CNS/Brain	fitted ranks	12	15	0	0	0.6	0.160023117	0.142827741
+protein common	all	Esophagus/Stomach	lower C	25	300	0	0	0.666666667	NA	NA
+protein common	split protein	Esophagus/Stomach	lower C	25	123	0	0	0.495934959	NA	NA
+protein common	all	Esophagus/Stomach	lower M	25	300	0	0	0.67	NA	NA
+protein common	split protein	Esophagus/Stomach	lower M	25	123	0	0	0.504065041	NA	NA
+protein common	all	Esophagus/Stomach	equal ranks	25	300	6	0	0.72	NA	NA
+protein common	split protein	Esophagus/Stomach	equal ranks	25	123	6	0	0.62601626	NA	NA
+protein common	all	Esophagus/Stomach	fitted ranks	25	300	0	0	0.72	0.151177643	0.144311314
+protein common	split protein	Esophagus/Stomach	fitted ranks	25	123	0	0	0.62601626	0.151177643	0.144311314
+protein common	all	Head and Neck	lower C	9	36	0	0	0.722222222	NA	NA
+protein common	split protein	Head and Neck	lower C	9	21	0	0	0.571428571	NA	NA
+protein common	all	Head and Neck	lower M	9	36	0	0	0.638888889	NA	NA
+protein common	split protein	Head and Neck	lower M	9	21	0	0	0.428571429	NA	NA
+protein common	all	Head and Neck	equal ranks	9	36	3	0	0.763888889	NA	NA
+protein common	split protein	Head and Neck	equal ranks	9	21	3	0	0.642857143	NA	NA
+protein common	all	Head and Neck	fitted ranks	9	36	0	0	0.722222222	0.132541204	0.152183795
+protein common	split protein	Head and Neck	fitted ranks	9	21	0	0	0.571428571	0.132541204	0.152183795
+protein common	all	Kidney	lower C	11	55	0	0	0.818181818	NA	NA
+protein common	split protein	Kidney	lower C	11	14	0	0	0.642857143	NA	NA
+protein common	all	Kidney	lower M	11	55	0	0	0.745454545	NA	NA
+protein common	split protein	Kidney	lower M	11	14	0	0	0.357142857	NA	NA
+protein common	all	Kidney	equal ranks	11	55	1	0	0.827272727	NA	NA
+protein common	split protein	Kidney	equal ranks	11	14	1	0	0.678571429	NA	NA
+protein common	all	Kidney	fitted ranks	11	55	0	0	0.818181818	0.132888112	0.143492871
+protein common	split protein	Kidney	fitted ranks	11	14	0	0	0.642857143	0.132888112	0.143492871
+protein common	all	Liver	lower C	13	78	0	0	0.525641026	NA	NA
+protein common	split protein	Liver	lower C	13	21	0	0	0.285714286	NA	NA
+protein common	all	Liver	lower M	13	78	0	0	0.641025641	NA	NA
+protein common	split protein	Liver	lower M	13	21	0	0	0.714285714	NA	NA
+protein common	all	Liver	equal ranks	13	78	2	0	0.602564103	NA	NA
+protein common	split protein	Liver	equal ranks	13	21	2	0	0.571428571	NA	NA
+protein common	all	Liver	fitted ranks	13	78	0	0	0.615384615	0.178170151	0.140916073
+protein common	split protein	Liver	fitted ranks	13	21	0	0	0.619047619	0.178170151	0.140916073
+protein common	all	Lung	lower C	62	1891	0	0	0.686409307	NA	NA
+protein common	split protein	Lung	lower C	62	628	0	0	0.552547771	NA	NA
+protein common	all	Lung	lower M	62	1891	0	0	0.651507139	NA	NA
+protein common	split protein	Lung	lower M	62	628	0	0	0.447452229	NA	NA
+protein common	all	Lung	equal ranks	62	1891	14	0	0.692226335	NA	NA
+protein common	split protein	Lung	equal ranks	62	628	14	0	0.570063694	NA	NA
+protein common	all	Lung	fitted ranks	62	1891	0	0	0.692226335	0.146012551	0.152678183
+protein common	split protein	Lung	fitted ranks	62	628	0	0	0.570063694	0.146012551	0.152678183
+protein common	all	Lymphoid	lower C	16	120	0	0	0.466666667	NA	NA
+protein common	split protein	Lymphoid	lower C	16	25	0	0	0.28	NA	NA
+protein common	all	Lymphoid	lower M	16	120	0	0	0.558333333	NA	NA
+protein common	split protein	Lymphoid	lower M	16	25	0	0	0.72	NA	NA
+protein common	all	Lymphoid	equal ranks	16	120	4	0	0.5	NA	NA
+protein common	split protein	Lymphoid	equal ranks	16	25	4	0	0.44	NA	NA
+protein common	all	Lymphoid	fitted ranks	16	120	0	0	0.491666667	0.184049451	0.151241371
+protein common	split protein	Lymphoid	fitted ranks	16	25	0	0	0.4	0.184049451	0.151241371
+protein common	all	Myeloid	lower C	12	66	0	0	0.5	NA	NA
+protein common	split protein	Myeloid	lower C	12	34	0	0	0.470588235	NA	NA
+protein common	all	Myeloid	lower M	12	66	0	0	0.53030303	NA	NA
+protein common	split protein	Myeloid	lower M	12	34	0	0	0.529411765	NA	NA
+protein common	all	Myeloid	equal ranks	12	66	1	0	0.492424242	NA	NA
+protein common	split protein	Myeloid	equal ranks	12	34	1	0	0.455882353	NA	NA
+protein common	all	Myeloid	fitted ranks	12	66	0	0	0.5	0.171048808	0.157072176
+protein common	split protein	Myeloid	fitted ranks	12	34	0	0	0.470588235	0.171048808	0.157072176
+protein common	all	Ovary/Fallopian Tube	lower C	12	66	0	0	0.666666667	NA	NA
+protein common	split protein	Ovary/Fallopian Tube	lower C	12	20	0	0	0.45	NA	NA
+protein common	all	Ovary/Fallopian Tube	lower M	12	66	0	0	0.696969697	NA	NA
+protein common	split protein	Ovary/Fallopian Tube	lower M	12	20	0	0	0.55	NA	NA
+protein common	all	Ovary/Fallopian Tube	equal ranks	12	66	2	0	0.772727273	NA	NA
+protein common	split protein	Ovary/Fallopian Tube	equal ranks	12	20	2	0	0.8	NA	NA
+protein common	all	Ovary/Fallopian Tube	fitted ranks	12	66	0	0	0.772727273	0.154172107	0.141050881
+protein common	split protein	Ovary/Fallopian Tube	fitted ranks	12	20	0	0	0.8	0.154172107	0.141050881
+protein common	all	Pancreas	lower C	18	153	0	0	0.477124183	NA	NA
+protein common	split protein	Pancreas	lower C	18	73	0	0	0.342465753	NA	NA
+protein common	all	Pancreas	lower M	18	153	0	0	0.62745098	NA	NA
+protein common	split protein	Pancreas	lower M	18	73	0	0	0.657534247	NA	NA
+protein common	all	Pancreas	equal ranks	18	153	5	0	0.552287582	NA	NA
+protein common	split protein	Pancreas	equal ranks	18	73	5	0	0.5	NA	NA
+protein common	all	Pancreas	fitted ranks	18	153	0	0	0.549019608	0.183482536	0.135865442
+protein common	split protein	Pancreas	fitted ranks	18	73	0	0	0.493150685	0.183482536	0.135865442
+protein common	all	Prostate	lower C	5	10	0	0	0.3	NA	NA
+protein common	split protein	Prostate	lower C	5	6	0	0	0.333333333	NA	NA
+protein common	all	Prostate	lower M	5	10	0	0	0.5	NA	NA
+protein common	split protein	Prostate	lower M	5	6	0	0	0.666666667	NA	NA
+protein common	all	Prostate	equal ranks	5	10	6	0	0.4	NA	NA
+protein common	split protein	Prostate	equal ranks	5	6	6	0	0.5	NA	NA
+protein common	all	Prostate	fitted ranks	5	10	0	0	0.3	0.21710827	0.140678097
+protein common	split protein	Prostate	fitted ranks	5	6	0	0	0.333333333	0.21710827	0.140678097
+protein common	all	Skin	lower C	24	276	0	0	0.442028986	NA	NA
+protein common	split protein	Skin	lower C	24	107	0	0	0.364485981	NA	NA
+protein common	all	Skin	lower M	24	276	0	0	0.547101449	NA	NA
+protein common	split protein	Skin	lower M	24	107	0	0	0.635514019	NA	NA
+protein common	all	Skin	equal ranks	24	276	5	0	0.512681159	NA	NA
+protein common	split protein	Skin	equal ranks	24	107	5	0	0.546728972	NA	NA
+protein common	all	Skin	fitted ranks	24	276	0	0	0.510869565	0.182853829	0.148693996
+protein common	split protein	Skin	fitted ranks	24	107	0	0	0.542056075	0.182853829	0.148693996
+protein common	all	Soft Tissue	lower C	5	10	0	0	0.4	NA	NA
+protein common	split protein	Soft Tissue	lower C	5	1	0	0	0	NA	NA
+protein common	all	Soft Tissue	lower M	5	10	0	0	0.5	NA	NA
+protein common	split protein	Soft Tissue	lower M	5	1	0	0	1	NA	NA
+protein common	all	Soft Tissue	equal ranks	5	10	1	0	0.45	NA	NA
+protein common	split protein	Soft Tissue	equal ranks	5	1	1	0	0.5	NA	NA
+protein common	all	Soft Tissue	fitted ranks	5	10	0	0	0.4	0.198180926	0.155441494
+protein common	split protein	Soft Tissue	fitted ranks	5	1	0	0	0	0.198180926	0.155441494
+protein common	all	Uterus	lower C	11	55	0	0	0.672727273	NA	NA
+protein common	split protein	Uterus	lower C	11	10	0	0	0.7	NA	NA
+protein common	all	Uterus	lower M	11	55	0	0	0.6	NA	NA
+protein common	split protein	Uterus	lower M	11	10	0	0	0.3	NA	NA
+protein common	all	Uterus	equal ranks	11	55	3	0	0.609090909	NA	NA
+protein common	split protein	Uterus	equal ranks	11	10	3	0	0.35	NA	NA
+protein common	all	Uterus	fitted ranks	11	55	0	0	0.6	0.145875735	0.16551792
+protein common	split protein	Uterus	fitted ranks	11	10	0	0	0.3	0.145875735	0.16551792
+RNA common	all	Bladder/Urinary Tract	lower C	11	55	0	0	0.690909091	NA	NA
+RNA common	split protein	Bladder/Urinary Tract	lower C	11	19	0	0	0.684210526	NA	NA
+RNA common	all	Bladder/Urinary Tract	lower M	11	55	0	0	0.490909091	NA	NA
+RNA common	split protein	Bladder/Urinary Tract	lower M	11	19	0	0	0.315789474	NA	NA
+RNA common	all	Bladder/Urinary Tract	equal ranks	11	55	4	0	0.6	NA	NA
+RNA common	split protein	Bladder/Urinary Tract	equal ranks	11	19	1	0	0.552631579	NA	NA
+RNA common	all	Bladder/Urinary Tract	fitted ranks	11	55	0	0	0.563636364	0.16683355	0.265007283
+RNA common	split protein	Bladder/Urinary Tract	fitted ranks	11	19	0	0	0.473684211	0.16683355	0.265007283
+RNA common	all	Bone	lower C	7	21	0	0	0.571428571	NA	NA
+RNA common	split protein	Bone	lower C	7	8	0	0	0.625	NA	NA
+RNA common	all	Bone	lower M	7	21	0	0	0.666666667	NA	NA
+RNA common	split protein	Bone	lower M	7	8	0	0	0.625	NA	NA
+RNA common	all	Bone	equal ranks	7	21	0	0	0.619047619	NA	NA
+RNA common	split protein	Bone	equal ranks	7	8	0	0	0.625	NA	NA
+RNA common	all	Bone	fitted ranks	7	21	0	0	0.619047619	0.205708659	0.231811635
+RNA common	split protein	Bone	fitted ranks	7	8	0	0	0.625	0.205708659	0.231811635
+RNA common	all	Bowel	lower C	23	253	0	0	0.513833992	NA	NA
+RNA common	split protein	Bowel	lower C	23	77	0	0	0.454545455	NA	NA
+RNA common	all	Bowel	lower M	23	253	0	0	0.446640316	NA	NA
+RNA common	split protein	Bowel	lower M	23	77	0	0	0.350649351	NA	NA
+RNA common	all	Bowel	equal ranks	23	253	10	0	0.470355731	NA	NA
+RNA common	split protein	Bowel	equal ranks	23	77	4	0	0.363636364	NA	NA
+RNA common	all	Bowel	fitted ranks	23	253	0	0	0.458498024	0.197573165	0.261560572
+RNA common	split protein	Bowel	fitted ranks	23	77	0	0	0.363636364	0.197573165	0.261560572
+RNA common	all	Breast	lower C	23	253	0	0	0.592885375	NA	NA
+RNA common	split protein	Breast	lower C	23	78	0	0	0.58974359	NA	NA
+RNA common	all	Breast	lower M	23	253	0	0	0.407114625	NA	NA
+RNA common	split protein	Breast	lower M	23	78	0	0	0.320512821	NA	NA
+RNA common	all	Breast	equal ranks	23	253	8	0	0.529644269	NA	NA
+RNA common	split protein	Breast	equal ranks	23	78	2	0	0.551282051	NA	NA
+RNA common	all	Breast	fitted ranks	23	253	0	0	0.498023715	0.178139059	0.27562367
+RNA common	split protein	Breast	fitted ranks	23	78	0	0	0.461538462	0.178139059	0.27562367
+RNA common	all	CNS/Brain	lower C	12	66	0	0	0.590909091	NA	NA
+RNA common	split protein	CNS/Brain	lower C	12	15	0	0	0.466666667	NA	NA
+RNA common	all	CNS/Brain	lower M	12	66	0	0	0.545454545	NA	NA
+RNA common	split protein	CNS/Brain	lower M	12	15	0	0	0.533333333	NA	NA
+RNA common	all	CNS/Brain	equal ranks	12	66	1	0	0.583333333	NA	NA
+RNA common	split protein	CNS/Brain	equal ranks	12	15	0	0	0.466666667	NA	NA
+RNA common	all	CNS/Brain	fitted ranks	12	66	0	0	0.575757576	0.192337043	0.253579215
+RNA common	split protein	CNS/Brain	fitted ranks	12	15	0	0	0.466666667	0.192337043	0.253579215
+RNA common	all	Esophagus/Stomach	lower C	25	300	0	0	0.606666667	NA	NA
+RNA common	split protein	Esophagus/Stomach	lower C	25	123	0	0	0.56097561	NA	NA
+RNA common	all	Esophagus/Stomach	lower M	25	300	0	0	0.63	NA	NA
+RNA common	split protein	Esophagus/Stomach	lower M	25	123	0	0	0.585365854	NA	NA
+RNA common	all	Esophagus/Stomach	equal ranks	25	300	7	0	0.615	NA	NA
+RNA common	split protein	Esophagus/Stomach	equal ranks	25	123	2	0	0.585365854	NA	NA
+RNA common	all	Esophagus/Stomach	fitted ranks	25	300	0	0	0.62	0.195141948	0.235028394
+RNA common	split protein	Esophagus/Stomach	fitted ranks	25	123	0	0	0.569105691	0.195141948	0.235028394
+RNA common	all	Head and Neck	lower C	9	36	0	0	0.694444444	NA	NA
+RNA common	split protein	Head and Neck	lower C	9	21	0	0	0.666666667	NA	NA
+RNA common	all	Head and Neck	lower M	9	36	0	0	0.75	NA	NA
+RNA common	split protein	Head and Neck	lower M	9	21	0	0	0.619047619	NA	NA
+RNA common	all	Head and Neck	equal ranks	9	36	1	0	0.791666667	NA	NA
+RNA common	split protein	Head and Neck	equal ranks	9	21	1	0	0.738095238	NA	NA
+RNA common	all	Head and Neck	fitted ranks	9	36	0	0	0.777777778	0.177120637	0.227999894
+RNA common	split protein	Head and Neck	fitted ranks	9	21	0	0	0.714285714	0.177120637	0.227999894
+RNA common	all	Kidney	lower C	11	55	0	0	0.836363636	NA	NA
+RNA common	split protein	Kidney	lower C	11	14	0	0	0.928571429	NA	NA
+RNA common	all	Kidney	lower M	11	55	0	0	0.727272727	NA	NA
+RNA common	split protein	Kidney	lower M	11	14	0	0	0.428571429	NA	NA
+RNA common	all	Kidney	equal ranks	11	55	2	0	0.836363636	NA	NA
+RNA common	split protein	Kidney	equal ranks	11	14	2	0	0.785714286	NA	NA
+RNA common	all	Kidney	fitted ranks	11	55	0	0	0.781818182	0.165189478	0.234102912
+RNA common	split protein	Kidney	fitted ranks	11	14	0	0	0.642857143	0.165189478	0.234102912
+RNA common	all	Liver	lower C	13	78	0	0	0.525641026	NA	NA
+RNA common	split protein	Liver	lower C	13	21	0	0	0.285714286	NA	NA
+RNA common	all	Liver	lower M	13	78	0	0	0.576923077	NA	NA
+RNA common	split protein	Liver	lower M	13	21	0	0	0.333333333	NA	NA
+RNA common	all	Liver	equal ranks	13	78	4	0	0.564102564	NA	NA
+RNA common	split protein	Liver	equal ranks	13	21	2	0	0.333333333	NA	NA
+RNA common	all	Liver	fitted ranks	13	78	0	0	0.564102564	0.204337752	0.241686245
+RNA common	split protein	Liver	fitted ranks	13	21	0	0	0.285714286	0.204337752	0.241686245
+RNA common	all	Lung	lower C	62	1891	0	0	0.705446854	NA	NA
+RNA common	split protein	Lung	lower C	62	628	0	0	0.616242038	NA	NA
+RNA common	all	Lung	lower M	62	1891	0	0	0.6811211	NA	NA
+RNA common	split protein	Lung	lower M	62	628	0	0	0.585987261	NA	NA
+RNA common	all	Lung	equal ranks	62	1891	18	0	0.716552089	NA	NA
+RNA common	split protein	Lung	equal ranks	62	628	8	0	0.633757962	NA	NA
+RNA common	all	Lung	fitted ranks	62	1891	0	0	0.715494447	0.181435445	0.234194683
+RNA common	split protein	Lung	fitted ranks	62	628	0	0	0.635350318	0.181435445	0.234194683
+RNA common	all	Lymphoid	lower C	16	120	0	0	0.316666667	NA	NA
+RNA common	split protein	Lymphoid	lower C	16	25	0	0	0.36	NA	NA
+RNA common	all	Lymphoid	lower M	16	120	0	0	0.566666667	NA	NA
+RNA common	split protein	Lymphoid	lower M	16	25	0	0	0.72	NA	NA
+RNA common	all	Lymphoid	equal ranks	16	120	7	0	0.470833333	NA	NA
+RNA common	split protein	Lymphoid	equal ranks	16	25	1	0	0.66	NA	NA
+RNA common	all	Lymphoid	fitted ranks	16	120	0	0	0.45	0.230161137	0.226612681
+RNA common	split protein	Lymphoid	fitted ranks	16	25	0	0	0.68	0.230161137	0.226612681
+RNA common	all	Myeloid	lower C	12	66	0	0	0.53030303	NA	NA
+RNA common	split protein	Myeloid	lower C	12	34	0	0	0.676470588	NA	NA
+RNA common	all	Myeloid	lower M	12	66	0	0	0.681818182	NA	NA
+RNA common	split protein	Myeloid	lower M	12	34	0	0	0.705882353	NA	NA
+RNA common	all	Myeloid	equal ranks	12	66	2	0	0.590909091	NA	NA
+RNA common	split protein	Myeloid	equal ranks	12	34	1	0	0.632352941	NA	NA
+RNA common	all	Myeloid	fitted ranks	12	66	0	0	0.590909091	0.216487036	0.222711387
+RNA common	split protein	Myeloid	fitted ranks	12	34	0	0	0.617647059	0.216487036	0.222711387
+RNA common	all	Ovary/Fallopian Tube	lower C	12	66	0	0	0.681818182	NA	NA
+RNA common	split protein	Ovary/Fallopian Tube	lower C	12	20	0	0	0.6	NA	NA
+RNA common	all	Ovary/Fallopian Tube	lower M	12	66	0	0	0.787878788	NA	NA
+RNA common	split protein	Ovary/Fallopian Tube	lower M	12	20	0	0	0.7	NA	NA
+RNA common	all	Ovary/Fallopian Tube	equal ranks	12	66	3	0	0.825757576	NA	NA
+RNA common	split protein	Ovary/Fallopian Tube	equal ranks	12	20	0	0	0.8	NA	NA
+RNA common	all	Ovary/Fallopian Tube	fitted ranks	12	66	0	0	0.833333333	0.191032774	0.209981892
+RNA common	split protein	Ovary/Fallopian Tube	fitted ranks	12	20	0	0	0.8	0.191032774	0.209981892
+RNA common	all	Pancreas	lower C	18	153	0	0	0.594771242	NA	NA
+RNA common	split protein	Pancreas	lower C	18	73	0	0	0.520547945	NA	NA
+RNA common	all	Pancreas	lower M	18	153	0	0	0.692810458	NA	NA
+RNA common	split protein	Pancreas	lower M	18	73	0	0	0.726027397	NA	NA
+RNA common	all	Pancreas	equal ranks	18	153	4	0	0.699346405	NA	NA
+RNA common	split protein	Pancreas	equal ranks	18	73	2	0	0.616438356	NA	NA
+RNA common	all	Pancreas	fitted ranks	18	153	0	0	0.699346405	0.198664417	0.215904453
+RNA common	split protein	Pancreas	fitted ranks	18	73	0	0	0.602739726	0.198664417	0.215904453
+RNA common	all	Prostate	lower C	5	10	0	0	0.4	NA	NA
+RNA common	split protein	Prostate	lower C	5	6	0	0	0.333333333	NA	NA
+RNA common	all	Prostate	lower M	5	10	0	0	0.6	NA	NA
+RNA common	split protein	Prostate	lower M	5	6	0	0	0.666666667	NA	NA
+RNA common	all	Prostate	equal ranks	5	10	0	0	0.5	NA	NA
+RNA common	split protein	Prostate	equal ranks	5	6	0	0	0.5	NA	NA
+RNA common	all	Prostate	fitted ranks	5	10	0	0	0.5	0.249965874	0.2220112
+RNA common	split protein	Prostate	fitted ranks	5	6	0	0	0.5	0.249965874	0.2220112
+RNA common	all	Skin	lower C	24	276	0	0	0.583333333	NA	NA
+RNA common	split protein	Skin	lower C	24	107	0	0	0.53271028	NA	NA
+RNA common	all	Skin	lower M	24	276	0	0	0.547101449	NA	NA
+RNA common	split protein	Skin	lower M	24	107	0	0	0.588785047	NA	NA
+RNA common	all	Skin	equal ranks	24	276	4	0	0.576086957	NA	NA
+RNA common	split protein	Skin	equal ranks	24	107	2	0	0.570093458	NA	NA
+RNA common	all	Skin	fitted ranks	24	276	0	0	0.572463768	0.191274598	0.247363311
+RNA common	split protein	Skin	fitted ranks	24	107	0	0	0.570093458	0.191274598	0.247363311
+RNA common	all	Soft Tissue	lower C	5	10	0	0	0.6	NA	NA
+RNA common	split protein	Soft Tissue	lower C	5	1	0	0	1	NA	NA
+RNA common	all	Soft Tissue	lower M	5	10	0	0	0.7	NA	NA
+RNA common	split protein	Soft Tissue	lower M	5	1	0	0	1	NA	NA
+RNA common	all	Soft Tissue	equal ranks	5	10	0	0	0.7	NA	NA
+RNA common	split protein	Soft Tissue	equal ranks	5	1	0	0	1	NA	NA
+RNA common	all	Soft Tissue	fitted ranks	5	10	0	0	0.7	0.183666613	0.229710626
+RNA common	split protein	Soft Tissue	fitted ranks	5	1	0	0	1	0.183666613	0.229710626
+RNA common	all	Uterus	lower C	11	55	0	0	0.763636364	NA	NA
+RNA common	split protein	Uterus	lower C	11	10	0	0	0.8	NA	NA
+RNA common	all	Uterus	lower M	11	55	0	0	0.618181818	NA	NA
+RNA common	split protein	Uterus	lower M	11	10	0	0	0.4	NA	NA
+RNA common	all	Uterus	equal ranks	11	55	3	0	0.718181818	NA	NA
+RNA common	split protein	Uterus	equal ranks	11	10	0	0	0.6	NA	NA
+RNA common	all	Uterus	fitted ranks	11	55	0	0	0.690909091	0.175487926	0.244972989
+RNA common	split protein	Uterus	fitted ranks	11	10	0	0	0.6	0.175487926	0.244972989

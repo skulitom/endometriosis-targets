@@ -1,0 +1,31 @@
+{
+  "added": {
+    "CCLE_S1.xlsx": {
+      "bytes": 28246,
+      "group": "pool",
+      "role": "Nusinow et al. cell-line sample and plex map, Table S1",
+      "sha256": "53946743f232f9f123b0d6092d14789ead7ab9d36bc2aeac76f75426be8398cb",
+      "url": "https://raw.githubusercontent.com/Yahya-Almodallal/rms_proteome/cb7bd72f4df945275e87a81fa044153536d84db6/metadata/tmt_ccle_depmap/msv000085836/Table_S1_Sample_Information.xlsx"
+    },
+    "CCLE_S2.xlsx": {
+      "bytes": 60459647,
+      "group": "pool",
+      "role": "Nusinow et al. normalized protein levels and peptide coverage, Table S2",
+      "sha256": "a0ec29ad609d309d884852c268e3382ea6b38bca171af2cf59e4f38a518d21ff",
+      "url": "https://raw.githubusercontent.com/VimaSooqa/RAP2B-Signal-Prediction/9951b4938294172767753b2da6215334ea77d9e6/data/raw/Table_S2_Protein_Quant_Normalized.xlsx"
+    },
+    "Model24Q4.csv": {
+      "bytes": 645696,
+      "group": "pool",
+      "role": "Public model metadata for DepMap 24Q4. Cell line mapping, grouping and sampling checks only.",
+      "sha256": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa",
+      "url": "https://raw.githubusercontent.com/Yahya-Almodallal/rms_proteome/cb7bd72f4df945275e87a81fa044153536d84db6/metadata/tmt_ccle_depmap/pxd030304_depmap/Model_24Q4.csv"
+    }
+  },
+  "reuse": {
+    "ccle2019.csv": "7c1d24aa575f4c58a29019026b5df8e6d1142a56925aba32ff3f1d1d5a7fd0ac",
+    "defense_liability_model_coordinates.csv": "ea086d9a43374819b4e65637b7b5a7abc3dc7b9226a170c9ee9b40aac9f3c1e5",
+    "gygi.csv": "f0ba47060bf090b370a2af193d42c30425018e2927759a7502de5c868770dda6",
+    "unified_architecture_validation.py": "29db86518ece0b749257ad7174e6f8be10f5e22b491e5d24b609147a81a86735"
+  }
+}

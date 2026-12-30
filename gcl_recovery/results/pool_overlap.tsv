@@ -1,0 +1,3 @@
+match	lineages	strata	opposed_pairs	both_lower_pairs	opposed_fraction	both_lower_fraction	difference	drop_one_min	drop_one_max
+distance	18	283	1987	3592	0.494770553	0.589377985	-0.0946074316	-0.135406973	-0.077131092
+bin_pair	16	135	1961	3573	0.561745271	0.644172003	-0.0824267321	-0.118224878	-0.0605451621

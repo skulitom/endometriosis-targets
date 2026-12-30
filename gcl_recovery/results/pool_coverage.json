@@ -1,0 +1,45 @@
+{
+  "RNA_available_among_matches": 306,
+  "S1_non_bridge_samples_matched_to_S2": 378,
+  "disagreement_counts_with_S2_by_duplicate_processing": {
+    "first": {
+      "GCLC": 3,
+      "GCLM": 3
+    },
+    "last": {
+      "GCLC": 0,
+      "GCLM": 0
+    },
+    "mean": {
+      "GCLC": 3,
+      "GCLM": 3
+    }
+  },
+  "kinetic_data": false,
+  "lesion_recovery": null,
+  "lesion_synthesis": null,
+  "lineages": 22,
+  "lines_proteomics": 375,
+  "matched_lines": 370,
+  "matched_names": 370,
+  "matched_with_repeat_measurements": 3,
+  "metabolite_profiles": 928,
+  "metabolite_profiles_with_ID": 927,
+  "models_from_repeated_origins": 14,
+  "models_with_formulation": 363,
+  "models_with_repeat_measurements": 3,
+  "origins": 363,
+  "ovarian_safety": null,
+  "peptide_maximum_per_plex": {
+    "GCLC": 34,
+    "GCLM": 23
+  },
+  "peptide_minimum_per_plex": {
+    "GCLC": 6,
+    "GCLM": 4
+  },
+  "plexes": 42,
+  "setting": "Human cancer cell lines. Separate source releases and potentially different cultures. Relative signal ranks only.",
+  "shared_lineage_labels_differ_across_releases": 1,
+  "tissue_predictions": false
+}

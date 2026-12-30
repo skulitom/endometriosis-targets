@@ -1,0 +1,19 @@
+lineage	eligible_lines	participating_lines	qualifying_pairs	lower	equal	higher	fraction_lower_with_half_ties
+Bladder/Urinary Tract	11	11	19	13	0	6	0.684210526
+Bone	7	7	8	8	0	0	1
+Bowel	29	29	137	76	0	61	0.554744526
+Breast	29	29	124	84	0	40	0.677419355
+CNS/Brain	13	13	22	7	0	15	0.318181818
+Esophagus/Stomach	28	28	142	67	0	75	0.471830986
+Head and Neck	9	9	21	12	0	9	0.571428571
+Kidney	14	11	29	16	0	13	0.551724138
+Liver	14	13	29	10	0	19	0.344827586
+Lung	76	76	978	512	0	466	0.523517382
+Lymphoid	24	24	79	43	0	36	0.544303797
+Myeloid	16	16	65	30	0	35	0.461538462
+Ovary/Fallopian Tube	17	17	30	12	0	18	0.4
+Pancreas	19	19	77	26	0	51	0.337662338
+Prostate	5	4	6	2	0	4	0.333333333
+Skin	33	33	197	62	0	135	0.314720812
+Soft Tissue	5	2	1	0	0	1	0
+Uterus	14	11	26	22	0	4	0.846153846

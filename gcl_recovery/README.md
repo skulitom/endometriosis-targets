@@ -50,6 +50,12 @@ Each row is relative to its own reference. A value of 1 means no estimated chang
 
 **Ovarian safety is unresolved.** Both genes had positive average expression in all six granulosa and nine stromal donor codes in the selected normal ovary atlas. The protein atlas had no GCLC result for follicle cells in the selected categories. A missing value, a stain below detection and absent enzyme activity have different meanings. None shows that oocytes, ovarian reserve or fertility would be spared. [Ovarian coverage](results/ovarian_coverage.tsv) · [Staining](results/staining.tsv)
 
+## Does this pattern even predict baseline glutathione?
+
+I matched protein and metabolite data for **370 human cancer cell lines** to test a modeling assumption. Among pairs from the same cancer lineage, lower GCLC together with higher GCLM went with lower reduced glutathione **49.6%** of the time when each lineage counted equally. The 95% bootstrap range was 39.6% to 59.7%. With both proteins lower, the descriptive fraction was 62.0%.
+
+Larger GCLC rank differences gave higher fractions in a follow-up analysis, but the extreme group was sparse. A model using both protein ranks and trained on other lineages ordered only 48.3% of the opposing-protein pairs correctly under equal-lineage weighting. These cancer models cannot stand in for lesions or healthy tissues. The results caution against turning the reported protein directions into a recovery time. [Results, alternate processing and withheld-lineage models](POOL.md)
+
 ## Why production and replenishment need different measurements
 
 A cell can make new glutathione, turn oxidized glutathione back into reduced glutathione (GSH), import material or lose it. The same GSH curve can result from very different production rates. Even halving production can leave the time to recover half the initial deficit unchanged if turnover stays constant and the starting pool scales with supply. [Mathematical checks](METHODS.md#what-the-model-can-identify)
@@ -69,9 +75,10 @@ From the repository root with Python 3.12 and curl, run
 ```bash
 python -m pip install -r gcl_recovery/requirements.txt
 python -m gcl_recovery --fetch --texts
+python -m gcl_recovery.pool_check --fetch
 python -m unittest discover -s gcl_recovery -t .
 ```
 
-Omit `--texts` to skip the optional manuscript and metabolomics catalog searches. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
+The separate `pool_check` command reproduces the optional baseline check in cancer lines. Omit `--texts` to skip the optional manuscript and metabolomics catalog searches. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
 
 [Study note](PLAN.md) · [Follow-up decisions](FOLLOWUP.md) · [Mixing checks](MIXING.md) · [Reproductive evidence](TIMED.md) · [Reference checks](CONTEXT.md) · [Code licence](../LICENSE) · [Original reports and results](../LICENSE-docs.md)

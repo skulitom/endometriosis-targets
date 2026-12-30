@@ -1,0 +1,8 @@
+comparison	subset	lineages	pairs	equal_lineage_fraction	pair_weighted_fraction	lineages_with_10_pairs	mean_among_lineages_with_10_pairs
+rank gap in C	up to 25%	18	1029	0.46038186	0.440233236	13	0.449417618
+rank gap in C	over 25% through 50%	17	630	0.525947697	0.515873016	9	0.531375633
+rank gap in C	over 50% through 75%	16	269	0.625772737	0.665427509	8	0.616128808
+rank gap in C	over 75%	12	62	0.752380952	0.725806452	1	0.833333333
+relative gaps	larger C gap	16	974	0.582131246	0.565708419	14	0.546245234
+relative gaps	equal gaps	18	98	0.509024772	0.459183673	2	0.372294372
+relative gaps	larger M gap	16	918	0.497146223	0.442265795	13	0.44776971

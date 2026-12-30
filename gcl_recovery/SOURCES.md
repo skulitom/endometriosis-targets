@@ -54,3 +54,7 @@ Primary workbooks, matched donor-level metabolic data, different search terms or
 ## Terms
 
 Original code uses the repository [MIT license](../LICENSE). Original written analysis and aggregate reporting use [CC BY 4.0](../LICENSE-docs.md). Cite *Does glutathione recover more slowly in endometriosis lesions?*, endometriosis-targets contributors, 30 December 2026, AI-assisted by Codex (OpenAI). Include the revision used and describe any changes. Cite the primary investigators and processing projects separately. Third-party rights and access terms remain in force. No right to redistribute downloaded data, articles, figures or annotation files is implied. This release contains code, provenance, original explanations and aggregate analyses only.
+
+## Additional baseline checks in human cancer lines
+
+See the [source and design notes](POOL.md#methods-and-provenance), [new input pins](pool_sources.json) and [shared pins](../glutathione/sources.json). Four GitHub snapshots were already used by the earlier project. The three additional files contain the source protein and sample tables and 24Q4 model metadata. Protein and metabolite signals involve different analyses of the same model names and are not a joint measurement of one culture over time.

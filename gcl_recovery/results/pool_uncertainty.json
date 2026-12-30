@@ -1,0 +1,16 @@
+{
+  "bootstrap_025": 0.39623376473780886,
+  "bootstrap_975": 0.5972763310900878,
+  "bootstrap_draws": 10000,
+  "estimate": 0.49642208206210664,
+  "limit": "Exploratory. Permutations require exchangeability of line-level GSH within a cancer lineage. Pairs are dependent. Bootstrap varies lineages, not patients or assay processing.",
+  "null_mean_simulated": 0.5003394616274702,
+  "null_sd_exact_if_distinct": 0.044672945762835176,
+  "null_sd_simulated": 0.04467917647267599,
+  "permutation_extreme": 18779,
+  "permutations": 19999,
+  "primary_rule": "At least five matched lines per lineage. Orient by lower GCLC and strictly higher GCLM. Lower GSH counts one, ties count half.",
+  "seed": 30122026,
+  "shuffle_p_two_sided": 0.939,
+  "units": "fraction of lower-GSH comparisons averaged over contributing lineages"
+}
