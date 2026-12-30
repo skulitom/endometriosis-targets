@@ -1,0 +1,32 @@
+{
+  "PMID_12860343": {
+    "denominator": "other ovarian cysts",
+    "derived_difference_micromol_per_ml": -0.020623973727422,
+    "derived_ratio": 0.9125591757170705,
+    "limitation": "The sensitivity to rounding excludes sampling uncertainty. No cellular rate or healthy reference.",
+    "rounding_only_ratio_high": 0.953981293787119,
+    "rounding_only_ratio_low": 0.8728568019906602,
+    "sample": "peritoneal fluid"
+  },
+  "additional_cells_rows": 212,
+  "at_limit": 5,
+  "first_stage_primary_reasons": {
+    "animal": 31,
+    "blood cells": 4,
+    "different endpoint": 67,
+    "exposure endpoint": 2,
+    "extracellular": 8,
+    "other context": 21,
+    "title only": 12,
+    "unclear specimen": 1
+  },
+  "first_stage_rows": 146,
+  "new_compatible_kinetic_comparisons_verified": 0,
+  "overall_scope": "Records can overlap and are not an exhaustive sample of studies.",
+  "pins_checked": 383,
+  "queries": 163,
+  "review_basis": "AI triage of available text, excerpts and titles. Older records can contain stray text. Anchors check alignment only. These decisions cannot exclude measurements elsewhere.",
+  "rows_in_initial_flags": 11,
+  "rows_in_main_ledger": 21,
+  "unique_ids_in_selection": 356
+}

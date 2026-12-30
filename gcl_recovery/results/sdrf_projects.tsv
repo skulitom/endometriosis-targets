@@ -1,0 +1,10 @@
+dataset	alias	context	mentions_glutathione	mentions_label	mentions_treatment_field	mentions_time_field	mentions_post_term	mentions_stop_term
+PXD002444	NA	Mammary fibroblasts	True	False	False	False	False	False
+PXD003252	NA	Ovarian cancer line	False	False	False	False	False	True
+PXD006553	NA	Oxidative damage in peritoneal lesions	False	False	False	False	False	False
+PXD009090	NA	Uterine lining	False	False	False	False	False	False
+PXD011091	NA	Serum	False	False	False	False	False	False
+PXD022354	NA	12-Z epithelial line with inflammatory stimulation	False	False	False	False	False	False
+PXD027648	IPX0003337000	Before and after treatment in uterine lining	False	False	False	False	False	False
+PXD028199	IPX0003461000	Follicular fluid	False	False	False	False	False	False
+PXD002845	NA	Primary stromal cells and a reference standard	False	True	False	False	False	False

@@ -1,0 +1,4 @@
+group	source_phenotype	sampling_site	unpooled_labels	RNA_columns_matching_label	extra_protein_labels	extra_P	extra_S
+EC	ectopic endometrium	ovary	11	7	4	2	2
+EU	eutopic endometrium	uterus	7	7	0	0	0
+NC	normal endometrium	uterus	6	6	0	0	0

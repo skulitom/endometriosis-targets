@@ -1,0 +1,47 @@
+{
+  "IPX0003337000_control_codes": 5,
+  "IPX0003337000_matched_changes_computed": false,
+  "IPX0003337000_post_codes": 2,
+  "IPX0003337000_pre_codes": 3,
+  "IPX0003337000_rows_per_code_condition": 2,
+  "IPX0003337000_shared_control_post": 2,
+  "IPX0003337000_shared_control_pre": 3,
+  "IPX0003337000_shared_pre_post": 0,
+  "IPX0004595000_labels_per_status_per_mode": 25,
+  "IPX0004595000_same_label_and_group_in_both_modes": 50,
+  "IPX0004595000_study_rows": {
+    "neg": 100,
+    "pos": 98
+  },
+  "PXD022354_conditions": 3,
+  "PXD022354_files": 17,
+  "PXD022354_source_labels": 9,
+  "PXD036497_linked_by_label_only": 20,
+  "PXD036497_pooled_files": 34,
+  "PXD036497_pooled_labels": 2,
+  "PXD036497_pooled_structure_files_repeats_fractions": [
+    [
+      4,
+      4,
+      1
+    ],
+    [
+      30,
+      1,
+      30
+    ]
+  ],
+  "PXD066685_samples": {
+    "deep infiltrating endometriosis": 5,
+    "endometrioma": 4,
+    "eutopic endometrium": 5,
+    "superficial peritoneal endometriosis": 5
+  },
+  "accessions": 24,
+  "imputed_samples": 0,
+  "matched_people_confirmed": false,
+  "sample_identity_confirmed": false,
+  "sample_sheet_kinetic_estimates": 0,
+  "sheets": 25,
+  "table_S4_individual_protein_data": false
+}

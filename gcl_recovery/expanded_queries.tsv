@@ -1,0 +1,164 @@
+batch	row	method	repository	query	limit	returned
+AA	0	code	all	"""glutathione"" ""endometriotic"" ""pulse-chase"""	38	30
+AA	1	code	all	"""GSH"" ""endometriotic cells"" ""turnover"""	38	5
+AA	2	code	all	"""glutathione"" ""endometrial cells"" ""biosynthetic flux"""	38	1
+AA	3	code	all	"""glutathione"" ""endometrial"" ""stable isotope tracing"""	38	7
+AA	4	code	all	"""glutathione"" ""endometriotic"" ""incorporation"" ""glycine"""	38	38
+AA	5	code	all	"""glutathione"" ""endometriotic cells"" ""glutathione synthetase"""	38	0
+AA	6	code	all	"""GSH"" ""endometrial stromal"" ""roGFP"""	38	1
+AA	7	code	all	"""glutathione"" ""endometriosis"" ""isotopologue"" ""cells"""	38	1
+AA	8	code	all	"""glutathione"" ""endometriotic"" ""reperfusion"" ""cells"""	38	38
+AA	9	code	all	"""GSH"" ""endometriotic stromal"" ""reoxygenation"""	38	4
+AA	10	code	all	"""glutathione"" ""endometriosis"" ""biosynthesis rate"""	38	0
+AA	11	code	all	"""glutathione"" ""endometriosis"" ""synthesis rates"" ""turnover"""	38	3
+AA	12	code	all	"""glutathione"" ""endometriosis"" ""post wash"" ""cells"""	38	0
+AA	13	code	all	"""glutathione"" ""endometriotic cells"" ""restoration"""	38	2
+AA	14	code	all	"""GSH"" ""endometrial epithelium"" ""reoxidation"""	38	0
+AA	15	code	all	"""endometriotic"" ""thiol"" ""repletion"" ""cells"""	38	7
+AA	16	code	all	"""endometriosis"" ""glutathione synthesis"" ""flux"" ""cells"""	38	37
+AA	17	code	all	"""glutathione"" ""endometriotic"" ""fractional synthesis"""	38	1
+AA	18	code	all	"""glutamate-cysteine ligase"" ""endometriosis"" ""kinetics"" ""enzyme activity"""	38	1
+AA	19	code	all	"""glutathione"" ""endometriotic"" ""reduced and oxidized"" ""treatment"""	38	0
+AA	20	code	all	"""endometrial organoids"" ""GSSG"" ""human"""	38	0
+AA	21	code	all	"""endometrial cells"" ""reduced glutathione"" ""wash"""	38	3
+AA	22	code	all	"""endometriotic"" ""GSH/GSSG"" ""time-dependent"""	38	1
+AA	23	code	all	"""endometriotic"" ""GSH"" ""metabolic flux"""	38	3
+AB	0	code	all	"""GSH"" ""human ovarian tissue"" ""reperfusion"" ""intracellular"""	40	1
+AB	1	code	all	"""GSH"" ""ovarian cortex"" ""human"" ""reoxygenation"""	40	1
+AB	2	code	all	"""glutathione"" ""human ovarian tissue"" ""vitrification"" ""after thawing"""	40	2
+AB	3	code	all	"""glutathione"" ""oocytes"" ""human"" ""time after warming"""	40	0
+AB	4	code	all	"""GSH"" ""human oocytes"" ""after warming"" ""oxidative"""	40	0
+AB	5	code	all	"""GSH"" ""granulosa cells"" ""washout"" ""GSSG"""	40	1
+AB	6	code	all	"""glutathione"" ""cumulus cells"" ""turnover"" washout human"	40	3
+AB	7	code	all	"""GSH"" ""human granulosa cells"" ""replenishment"""	40	1
+AB	8	code	all	"""glutathione"" ""human uterine"" ""reperfusion"" ""GSSG"""	40	0
+AB	9	code	all	"""glutathione"" ""endometrial"" ""reoxygenation"" ""GSH/GSSG"" ""human"""	40	2
+AB	10	code	all	"""glutathione turnover"" ""human oocytes"""	40	0
+AB	11	code	all	"""GSH synthesis"" ""human oocytes"" ""hours"""	40	2
+AB	12	code	all	"""glutathione"" ""human oocytes"" ""stable isotope"" ""kinetics"""	40	0
+AB	13	code	all	"""intracellular glutathione"" ""human granulosa cells"" ""hours"""	40	0
+AB	14	code	all	"""glutathione"" ""human endometrial"" ""recovery period"""	40	3
+AB	15	code	all	"""glutathione"" ""fractional synthesis rate"" ""granulosa cells"""	40	2
+AB	16	code	all	"""GSH"" ""endometrial"" ""replenishment"" ""iron overload"""	40	1
+AB	17	code	all	"""endometrial epithelial cells"" ""glutathione"" ""repletion"""	40	0
+AB	18	code	all	"""gamma-glutamylcysteine synthetase"" ""endometriotic"" ""cells"""	40	0
+AB	19	code	all	"""glutathione"" ""endometriosis"" ""sulphydryl"""	40	7
+AB	20	code	all	"""glutathione"" ""endometriosis"" ""thiol recovery"""	40	0
+AB	21	code	all	"""GSH"" ""endometrioma"" ""post-treatment"" ""stromal cells"""	40	5
+AB	22	code	all	"""glutathione"" ""endometrioma"" ""re-accumulation"" ""cells"""	40	0
+AC	0	code	all	"""PMC6661517"" ""GSH"" ""ectopic"""	40	0
+AC	1	code	all	"""PMC6661517"" ""caffeic"" ""Table"""	40	0
+AC	2	code	all	"""combination effect of caffeine"" ""glutathione"" ""endometrial"""	40	0
+AC	3	code	all	"""combination effect of caffeine"" ""Jamali"""	40	0
+AC	4	code	all	"""Jamali"" ""glutathione"" ""caffeic acid"" ""endometrial cells"" ""GSH"""	40	0
+AC	5	code	all	"""glutathione"" ""eutopic"" ""MDA"" ""caffeine"" GSH ""Table"""	40	9
+AC	6	code	all	"""10.30476/ijms.2019.44970"""	40	0
+AC	7	code	all	"""increased expression of glutathione"" ""endometrial"" ""stromal cells"""	40	0
+AC	8	code	all	"""10.1111/j.1600-0897.2009.00760.x"""	40	0
+AC	9	code	all	"""10.1016/j.freeradbiomed.2017.04.362"" ""GCL"""	40	0
+AC	10	code	all	"""fibrogenesis"" ""endometriosis"" ""GCL activity"" ""peritoneal"""	40	0
+AC	11	code	all	"""marcellin"" ""ectopic epithelial cells"" ""GCL"""	40	0
+AC	12	code	all	"""antioxidant"" ""glutamate cysteine ligase"" ""endometriotic cells"" ""GSH"""	40	0
+AC	13	code	all	"""GSE247695"" ""GCLC"""	40	0
+AC	14	code	all	"""GSE247695"" ""GCLM"""	40	0
+AC	15	code	all	"""GSE247695"" ""perivascular"" ""expression"" ""counts"""	40	2
+AC	16	code	all	"""Peritoneal endometriotic"" ""reduced glutathione"" ""time"" ""decrease"""	40	0
+AC	17	code	all	"""endometriotic epithelial"" ""glutathione content"""	40	0
+AC	18	code	all	"""endometriotic stromal cells"" ""GSH levels"" ""days"""	40	0
+AC	19	code	all	"""endometriotic stromal cells"" ""GSH levels"" ""GCLC"""	40	0
+AC	20	code	all	"""ectopic endometrial cells"" ""GSH level"""	40	0
+AC	21	code	all	"""ectopic endometrial stromal cells"" ""GSH synthesis"""	40	1
+AC	22	code	all	"""endometriotic"" ""glutathione levels"" ""GCLM"""	40	0
+AC	23	code	all	"""endometriotic"" ""GSH/GSSG"" ""GCLC"""	40	1
+AC	24	code	all	"""endometriotic"" ""glutathione"" ""γ-glutamylcysteine"""	40	0
+AD	0	code	all	"""5b00965"" ""Kasvandik"""	45	1
+AD	1	code	all	"""5b00965"" ""GCLC"""	45	0
+AD	2	code	all	"""pr5b00965"""	45	0
+AD	3	code	all	"""jp5b00965"""	45	0
+AD	4	code	all	"""5b00965_si"""	45	0
+AD	5	code	all	"""PXD"" ""Kasvandik"" ""endometriotic"""	45	1
+AD	6	code	all	"""deep quantitative proteomics"" ""ectopic"" ""stromal"""	45	4
+AD	7	code	all	"""endometriotic"" ""SILAC"" ""GCLM"""	45	0
+AD	8	code	all	"""Kasvandik"" ""endometriosis"" ""proteinGroups"""	45	0
+AD	9	code	all	"""Kasvandik"" ""eutopic"" ""ectopic"" ""PXD"""	45	1
+AD	10	code	all	"""Kasvandik"" ""eutopic"" ""ectopic"" ""proteins"""	45	3
+AD	11	code	all	"""Kasvandik"" ""GCLC"" ""endometriosis"""	45	0
+AD	12	code	all	"""endometriosis"" ""H7C"" ""SILAC"""	45	0
+AD	13	code	all	"""PXD036497"" ""GCLM"""	45	0
+AD	14	code	all	"""PXD036497"" ""proteinGroups"""	45	0
+AD	15	code	all	"""endometriosis"" ""GCLC"" ""GCLM"" ""PXD"""	45	44
+AD	16	code	all	"""endometriotic"" ""GCLC"" ""Q08257"" ""GSS"""	45	0
+AD	17	code	all	"""ectopic"" ""GCLC"" ""endometrial"" ""log2FC"""	45	0
+AD	18	code	all	"""ovarian endometriosis"" ""GCLC"" ""GSS"" ""mass spectrometry"""	45	0
+AD	19	code	all	"""eutopic"" ""GCLM"" ""Stromal"" ""proteins"""	45	5
+AE	0	code	all	"""PXD002845"""	50	16
+AE	1	code	all	"""PXD002845"" ""GCLC"""	50	0
+AE	2	code	all	"""PXD002845"" ""endometriosis"""	50	1
+AE	3	code	all	"""PXD002845"" ""proteinGroups"""	50	0
+AE	4	code	all	"""PXD002845"" ""Kasvandik"""	50	2
+AE	5	code	all	"""PXD002845"" ""MaxQuant"""	50	0
+AE	6	code	all	"""PXD002845"" ""protein"" ""human"""	50	4
+AE	7	code	all	"""PXD002845"" "".txt"""	50	1
+AE	8	code	all	"""PXD002845"" ""R"""	50	10
+AE	9	code	all	"""PXD002845"" ""SILAC"""	50	3
+AE	10	code	all	"""PXD002845"" ""mzML"""	50	0
+AE	11	code	all	"""PXD002845"" ""proteomics"" ""results"""	50	2
+AE	12	code	all	"""endometrial stromal"" ""GCLC"" ""SILAC"""	50	0
+AE	13	code	all	"""endometriotic stromal"" ""quantitative mass-spectrometry"" ""GCLC"""	50	0
+AE	14	code	all	"""endometriotic stromal"" ""SILAC"" ""proteome"""	50	1
+AF	0	repo	all	"""PXD002845"" in:readme"	40	0
+AF	1	repo	all	"""Kasvandik"" ""endometriotic"" in:readme"	40	0
+AF	2	repo	all	"""endometriotic"" ""proteome"" in:readme"	40	0
+AF	3	repo	all	"""endometriosis"" ""proteomics"" ""PXD"" in:readme"	40	0
+AF	4	repo	all	"""endometriosis"" ""SILAC"" in:readme"	40	0
+AF	5	repo	all	"""endometriotic"" ""proteinGroups"" in:readme"	40	0
+AF	6	repo	all	"""endometrial"" ""PXD036497"" in:readme"	40	1
+AG	0	code	bigbio/sdrf-annotated-datasets	"""endometriosis"""	70	29
+AG	1	code	bigbio/sdrf-annotated-datasets	"""endometriotic"""	70	2
+AG	2	code	bigbio/sdrf-annotated-datasets	"""endometrioma"""	70	1
+AG	3	code	bigbio/sdrf-annotated-datasets	"""ectopic endometrium"""	70	2
+AG	4	code	bigbio/sdrf-annotated-datasets	"""stromal cell of endometrium"""	70	11
+AG	5	code	bigbio/sdrf-annotated-datasets	"""endometrial stromal"""	70	6
+AG	6	code	bigbio/sdrf-annotated-datasets	"""endometrium"" ""treatment"""	70	58
+AG	7	code	bigbio/sdrf-annotated-datasets	"""endometrium"" ""withdrawal"""	70	0
+AG	8	code	bigbio/sdrf-annotated-datasets	"""ovary"" ""withdrawal"""	70	0
+AG	9	code	bigbio/sdrf-annotated-datasets	"""ovary"" ""washout"""	70	0
+AG	10	code	bigbio/sdrf-annotated-datasets	"""granulosa cell"" ""Homo sapiens"""	70	31
+AG	11	code	bigbio/sdrf-annotated-datasets	"""ovarian cortex"" ""Homo sapiens"""	70	4
+AG	12	code	bigbio/sdrf-annotated-datasets	"""endometrial epithelial"""	70	10
+AG	13	code	bigbio/sdrf-annotated-datasets	"""human oocyte"""	70	3
+AG	14	code	bigbio/sdrf-annotated-datasets	"""follicular fluid"" ""endometriosis"""	70	3
+AG	15	code	bigbio/sdrf-annotated-datasets	"""ovarian"" ""ferroptosis"""	70	0
+AG	16	code	bigbio/sdrf-annotated-datasets	"""glutathione"" ""endometrium"""	70	0
+AG	17	code	bigbio/sdrf-annotated-datasets	"""isotope"" ""endometrium"""	70	3
+AG	18	code	bigbio/sdrf-annotated-datasets	"""glutathione"" ""ovary"""	70	3
+AH	0	code	all	"""IPX0003337000"""	40	4
+AH	1	code	all	"""endometriosis"" ""metformin"" ""iProX"""	40	40
+AH	2	code	all	"""endometriosis"" ""metformin"" ""proteomics"" ""proteomic analysis"""	40	40
+AH	3	code	all	"""endometriosis"" ""metformin"" ""proteomics"" ""eutopic endometrium"""	40	2
+AH	4	code	all	"""endometrium"" ""metformin"" ""before and after"" ""proteomics"""	40	28
+AH	5	code	all	"""endometriosis"" ""metformin"" ""proteome"" ""GCLC"""	40	13
+AH	6	code	all	"""endometriosis"" ""metformin"" ""label-free"" ""proteins"""	40	40
+AH	7	code	all	"""IPX0004595000"" ""endometriosis"""	40	0
+AH	8	code	all	"""IPX0003461000"""	40	2
+AH	9	code	all	"""PXD066685"""	40	10
+AH	10	code	all	"""PXD033124"""	40	4
+AH	11	code	all	"""PXD022354"""	40	20
+AH	12	code	all	"""PXD006553"" ""endometriosis"""	40	5
+AH	13	code	all	"""PXD048093"" ""endometriosis"""	40	0
+AH	14	code	all	"""PXD036497"" ""endometrium"""	40	0
+AI	0	code	hsiaoyi0504/SI650_final	"""endometriosis"""	70	7
+AI	1	code	hsiaoyi0504/SI650_final	"""endometriotic"""	70	2
+AI	2	code	hsiaoyi0504/SI650_final	"""endometrioma"""	70	0
+AI	3	code	hsiaoyi0504/SI650_final	"""eutopic endometrium"""	70	2
+AI	4	code	hsiaoyi0504/SI650_final	"""ectopic endometrium"""	70	0
+AI	5	code	hsiaoyi0504/SI650_final	"""endometrium"" ""glutathione"""	70	0
+AI	6	code	hsiaoyi0504/SI650_final	"""glutathione"" ""granulosa"""	70	0
+AI	7	code	hsiaoyi0504/SI650_final	"""glutathione"" ""endometrial"""	70	0
+AI	8	code	hsiaoyi0504/SI650_final	"""glutathione"" ""follicular fluid"""	70	0
+AI	9	code	hsiaoyi0504/SI650_final	"""glutathione"" ""human oocyte"""	70	0
+AI	10	code	hsiaoyi0504/SI650_final	"""endometrial"" ""withdrawal"""	70	0
+AI	11	code	hsiaoyi0504/SI650_final	"""endometrial"" ""washout"""	70	0
+AI	12	code	hsiaoyi0504/SI650_final	"""ovarian"" ""washout"""	70	0
+AI	13	code	hsiaoyi0504/SI650_final	"""ovarian"" ""withdrawal"""	70	0
+AI	14	code	hsiaoyi0504/SI650_final	"""glutathione"" ""ovarian"""	70	2

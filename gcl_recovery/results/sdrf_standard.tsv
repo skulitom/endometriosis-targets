@@ -1,0 +1,4 @@
+part	status	light_source_labels	raw_files	paired_heavy_channels	individual_codes_available
+endometrium	endometriosis	5	35	35	False
+endometrium	normal	6	43	43	False
+peritoneum	endometriosis	5	37	37	False

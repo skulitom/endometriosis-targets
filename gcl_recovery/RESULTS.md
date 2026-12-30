@@ -96,3 +96,15 @@ The [follow-up report](REPRODUCTIVE.md) explains the source contrasts and their 
 [Discovery summary](results/discovery.json) · [Search terms](searches.tsv) · [Archive counts](results/archive_counts.tsv) · [Archive flags](results/archive_flags.tsv) · [Additional text counts](results/supplement_counts.tsv) · [Additional text flags](results/supplement_flags.tsv)
 
 A flag means the words appeared in the same record. It does not place those measurements in the same experiment. [Screening notes](SOURCES.md#what-the-search-could-miss) explain close calls and constraints.
+
+## Additional human records and study design
+
+[Archive follow-up](ARCHIVES.md) · [Design and weighting analysis](PROFILES.md)
+
+| Files | Interpretation |
+|---|---|
+| [Screen counts](results/search_counts.tsv) · [Selection audit](results/search_audit.json) · [First review](results/search_reviewed.tsv) · [Other redox records](results/search_omissions.tsv) | Removing the recovery term requirement and adding cell and redox terms yielded 358 rows. Two records reported changes during exposure in reproductive cell cultures. None established the target comparison. |
+| [Peritoneal fluid](results/search_fluid.tsv) | Glutathione concentration in groups with endometriosis or other cysts. The last two rows combine published summaries. The source is PMID 12860343. |
+| [Sample sheets](results/sdrf_coverage.tsv) · [Project descriptions](results/sdrf_projects.tsv) · [Audit](results/sdrf_audit.json) · [SILAC standard](results/sdrf_standard.tsv) | Check what a treatment label, technical replicate or heavy standard means before inferring a time course. |
+| [Tissue labels](results/sdrf_overlap.tsv) · [Median sensitivity](results/label_bounds.tsv) · [Joint directions](results/label_joint.tsv) | All 20 RNA column names matched unpooled labels. Four additional labels belonged to ovarian lesions. GCLC remained lower across arbitrary additions on fixed scales, but the direction became uncertain relative to epithelial markers. |
+| [Mean scores](results/balance_means.tsv) · [Fixed denominators](results/balance_fixed.tsv) · [Changing weights](results/balance_medians.tsv) | The paired stromal and epithelial point estimates for relative GSR expression go in opposite directions for all weights. No enzyme activity, compensation or speed is implied. |

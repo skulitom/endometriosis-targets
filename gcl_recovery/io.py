@@ -27,7 +27,14 @@ POOL_PINS = json.loads((HERE / "pool_sources.json").read_text())
 CONTEXT_PINS = json.loads((HERE / "context_sources.json").read_text())
 EPITHELIAL_PINS = json.loads((HERE / "epithelial_sources.json").read_text())
 DONOR_PINS = json.loads((HERE / "donor_sources.json").read_text())
-for pins in (POOL_PINS, CONTEXT_PINS, EPITHELIAL_PINS, DONOR_PINS):
+SDRF_PINS = json.loads((HERE / "sdrf_sources.json").read_text())
+for pins in (
+    POOL_PINS,
+    CONTEXT_PINS,
+    EPITHELIAL_PINS,
+    DONOR_PINS,
+    {"added": SDRF_PINS},
+):
     if SNAP.keys() & pins["added"].keys():
         raise ValueError("Duplicate input key")
     SNAP.update(pins["added"])

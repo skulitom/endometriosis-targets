@@ -1,0 +1,49 @@
+reference	suffix	scale	marker_denominator	observed	extra	observed_lower_C_higher_M_than_all_references	share_in_expanded_set_low	share_in_expanded_set_high	majority_for_all_additions
+NC	all	log2(count / median ratio + 1)	none	7	4	6	0.545454545	0.909090909	True
+NC	all	log2(count / median ratio + 1)	epithelial four	7	4	3	0.272727273	0.636363636	False
+NC	all	log2(count / median ratio + 1)	epithelial extended	7	4	5	0.454545455	0.818181818	False
+NC	all	log2(count / median ratio + 1)	matrix	7	4	3	0.272727273	0.636363636	False
+NC	all	log2(count / median ratio + 1)	vascular	7	4	1	0.0909090909	0.454545455	False
+NC	all	log2(count / median ratio + 1)	immune	7	4	0	0	0.363636364	False
+NC	P	log2(count / median ratio + 1)	none	6	2	5	0.625	0.875	True
+NC	P	log2(count / median ratio + 1)	epithelial four	6	2	2	0.25	0.5	False
+NC	P	log2(count / median ratio + 1)	epithelial extended	6	2	4	0.5	0.75	False
+NC	P	log2(count / median ratio + 1)	matrix	6	2	3	0.375	0.625	False
+NC	P	log2(count / median ratio + 1)	vascular	6	2	1	0.125	0.375	False
+NC	P	log2(count / median ratio + 1)	immune	6	2	0	0	0.25	False
+EU	all	log2(count / median ratio + 1)	none	7	4	0	0	0.363636364	False
+EU	all	log2(count / median ratio + 1)	epithelial four	7	4	0	0	0.363636364	False
+EU	all	log2(count / median ratio + 1)	epithelial extended	7	4	0	0	0.363636364	False
+EU	all	log2(count / median ratio + 1)	matrix	7	4	0	0	0.363636364	False
+EU	all	log2(count / median ratio + 1)	vascular	7	4	0	0	0.363636364	False
+EU	all	log2(count / median ratio + 1)	immune	7	4	0	0	0.363636364	False
+EU	P	log2(count / median ratio + 1)	none	6	2	0	0	0.25	False
+EU	P	log2(count / median ratio + 1)	epithelial four	6	2	0	0	0.25	False
+EU	P	log2(count / median ratio + 1)	epithelial extended	6	2	0	0	0.25	False
+EU	P	log2(count / median ratio + 1)	matrix	6	2	0	0	0.25	False
+EU	P	log2(count / median ratio + 1)	vascular	6	2	0	0	0.25	False
+EU	P	log2(count / median ratio + 1)	immune	6	2	0	0	0.25	False
+NC	all	log2(CPM + 0.5)	none	7	4	4	0.363636364	0.727272727	False
+NC	all	log2(CPM + 0.5)	epithelial four	7	4	3	0.272727273	0.636363636	False
+NC	all	log2(CPM + 0.5)	epithelial extended	7	4	5	0.454545455	0.818181818	False
+NC	all	log2(CPM + 0.5)	matrix	7	4	3	0.272727273	0.636363636	False
+NC	all	log2(CPM + 0.5)	vascular	7	4	1	0.0909090909	0.454545455	False
+NC	all	log2(CPM + 0.5)	immune	7	4	0	0	0.363636364	False
+NC	P	log2(CPM + 0.5)	none	6	2	3	0.375	0.625	False
+NC	P	log2(CPM + 0.5)	epithelial four	6	2	2	0.25	0.5	False
+NC	P	log2(CPM + 0.5)	epithelial extended	6	2	4	0.5	0.75	False
+NC	P	log2(CPM + 0.5)	matrix	6	2	3	0.375	0.625	False
+NC	P	log2(CPM + 0.5)	vascular	6	2	1	0.125	0.375	False
+NC	P	log2(CPM + 0.5)	immune	6	2	0	0	0.25	False
+EU	all	log2(CPM + 0.5)	none	7	4	0	0	0.363636364	False
+EU	all	log2(CPM + 0.5)	epithelial four	7	4	0	0	0.363636364	False
+EU	all	log2(CPM + 0.5)	epithelial extended	7	4	0	0	0.363636364	False
+EU	all	log2(CPM + 0.5)	matrix	7	4	0	0	0.363636364	False
+EU	all	log2(CPM + 0.5)	vascular	7	4	0	0	0.363636364	False
+EU	all	log2(CPM + 0.5)	immune	7	4	0	0	0.363636364	False
+EU	P	log2(CPM + 0.5)	none	6	2	0	0	0.25	False
+EU	P	log2(CPM + 0.5)	epithelial four	6	2	0	0	0.25	False
+EU	P	log2(CPM + 0.5)	epithelial extended	6	2	0	0	0.25	False
+EU	P	log2(CPM + 0.5)	matrix	6	2	0	0	0.25	False
+EU	P	log2(CPM + 0.5)	vascular	6	2	0	0	0.25	False
+EU	P	log2(CPM + 0.5)	immune	6	2	0	0	0.25	False

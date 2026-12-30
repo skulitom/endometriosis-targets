@@ -1,0 +1,346 @@
+{
+  "IPX0003337000.sdrf.tsv": {
+    "based_on": [
+      0
+    ],
+    "bytes": 11596,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "aa500105d51f5d9f33e89a2be431eafa931f12f701e972e8285e7825500ca47d",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/IPX0003337000/IPX0003337000.sdrf.tsv"
+  },
+  "IPX0003461000.sdrf.tsv": {
+    "based_on": [
+      0,
+      14
+    ],
+    "bytes": 23471,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "6a440e3811d7392f59ac69a8280ce612eef6ffb2504cd426ec7aa2ef26ae0923",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/IPX0003461000/IPX0003461000.sdrf.tsv"
+  },
+  "IPX0004595000-neg.sdrf.tsv": {
+    "based_on": [
+      0,
+      14
+    ],
+    "bytes": 147125,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "ee7964a5b58999d3bb0832043f92bdbd7ba964a57939290f2bbb7d7cf056e467",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/IPX0004595000/IPX0004595000-neg.sdrf.tsv"
+  },
+  "IPX0004595000-pos.sdrf.tsv": {
+    "based_on": [
+      0,
+      14
+    ],
+    "bytes": 143701,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "73180705566d1e455bb0e5a3aedb047a8ed2ea3d51044b1e96c6fca25f43f28a",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/IPX0004595000/IPX0004595000-pos.sdrf.tsv"
+  },
+  "IPX0010457000.sdrf.tsv": {
+    "based_on": [
+      0,
+      6
+    ],
+    "bytes": 7686,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "dfa8af76f043751bb1c24a90cfc97445c590d11e4a52bfb4fcc4a66185cc91a9",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/IPX0010457000/IPX0010457000.sdrf.tsv"
+  },
+  "IPX0013600000.sdrf.tsv": {
+    "based_on": [
+      0,
+      4,
+      6
+    ],
+    "bytes": 2465,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "f081861a7ded1bed5b6c014dd6dc7a1dbe344fb7194039607b16665d331daaa1",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/IPX0013600000/IPX0013600000.sdrf.tsv"
+  },
+  "PXD002444.html": {
+    "bytes": 8003,
+    "group": "SDRF",
+    "role": "Read-only archived ProteomeXchange study description",
+    "sha256": "0101bcf11f94a5880c42f69f1df7ad42d4d4465314f253b777616c7d2643424c",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD002444.html"
+  },
+  "PXD002845.evidence.json": {
+    "bytes": 817,
+    "group": "SDRF",
+    "role": "Check sample annotation provenance and scope",
+    "sha256": "aa72335a21b2594870a7e7e7ab0aa6372b84d397483d2c9e7f9ee19a3e8f4262",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD002845/PXD002845.evidence.json"
+  },
+  "PXD002845.provenance.json": {
+    "bytes": 10298,
+    "group": "SDRF",
+    "role": "Check sample annotation provenance and scope",
+    "sha256": "e47da07852df3211636199b3cd4d103743a7a52899017b7e7b88b42468b73f2f",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD002845/PXD002845.provenance.json"
+  },
+  "PXD002845.sdrf.tsv": {
+    "based_on": [
+      0,
+      4,
+      5
+    ],
+    "bytes": 247983,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "07f6df9cd5662ded39b9f2482defb053783c0e712c2f1d1f678da5591e018af3",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD002845/PXD002845.sdrf.tsv"
+  },
+  "PXD003252.html": {
+    "bytes": 7108,
+    "group": "SDRF",
+    "role": "Read-only archived ProteomeXchange study description",
+    "sha256": "c162f45582ef9bffacae6960dae476c1b0bd855ae9c052473512437f9381d0ba",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD003252.html"
+  },
+  "PXD006553.html": {
+    "bytes": 8148,
+    "group": "SDRF",
+    "role": "Read-only archived ProteomeXchange study description",
+    "sha256": "72cc3d1cd0c94bc2aef74b9fb824dddf8f37fbc771bb04a3755e64526cabf164",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD006553.html"
+  },
+  "PXD006553.sdrf.tsv": {
+    "based_on": [
+      0
+    ],
+    "bytes": 15484,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "8cfda212915473ae4fa4e88dba44edbdb98b923bb0020f17f1e35feb17972ade",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD006553/PXD006553.sdrf.tsv"
+  },
+  "PXD009090.html": {
+    "bytes": 6419,
+    "group": "SDRF",
+    "role": "Read-only archived ProteomeXchange study description",
+    "sha256": "ff463a583fcd44e624147feb8ba1796cd181b118e59504dcf6b7969d127dad6c",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD009090.html"
+  },
+  "PXD011091.html": {
+    "bytes": 6266,
+    "group": "SDRF",
+    "role": "Read-only archived ProteomeXchange study description",
+    "sha256": "57e169e606c03865358fa7f620a2e743a79f0aa20e0ed2219c55d288ab881487",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD011091.html"
+  },
+  "PXD012981.sdrf.tsv": {
+    "based_on": [
+      0
+    ],
+    "bytes": 7540,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "31e6967bcc4a8ed41194f46b2645329d58fe69bf6ead3cbcec84a47ab079dee7",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD012981/PXD012981.sdrf.tsv"
+  },
+  "PXD020543.sdrf.tsv": {
+    "based_on": [
+      4,
+      6
+    ],
+    "bytes": 5278,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "5517dfa4f67e096e6b4271b3420c17151be998aef536a19e3e721a63721796db",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD020543/PXD020543.sdrf.tsv"
+  },
+  "PXD022354.html": {
+    "bytes": 8368,
+    "group": "SDRF",
+    "role": "Read-only archived ProteomeXchange study description",
+    "sha256": "c4b4d6e75459e7fd86299f8b6946d94d4777b96c0499fdcdfc4666c4db004f41",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD022354.html"
+  },
+  "PXD022354.sdrf.tsv": {
+    "based_on": [
+      0,
+      6
+    ],
+    "bytes": 17830,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "0f41a5ab68f13b7020ee24dc4b692b9f17f21d71f9634ed2c2c2543c15170078",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD022354/PXD022354.sdrf.tsv"
+  },
+  "PXD026243.sdrf.tsv": {
+    "based_on": [
+      4
+    ],
+    "bytes": 8142,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "1364f1f11deb9a61f0ed6ced1d55e50fe6fc869dc7518bb8afcd98f5963a9d2e",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD026243/PXD026243.sdrf.tsv"
+  },
+  "PXD026342.sdrf.tsv": {
+    "based_on": [
+      5
+    ],
+    "bytes": 22164,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "74a0c4c0a6f5b6ad71f6a0ffc2f985ed28382fb8fa5c443afcd350dbcc3d9ed1",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD026342/PXD026342.sdrf.tsv"
+  },
+  "PXD027648.html": {
+    "bytes": 7073,
+    "group": "SDRF",
+    "role": "Read-only archived ProteomeXchange study description",
+    "sha256": "6857286f4bc158817cc0b2e6b02bd26afef3b8daa4c2351a85944348d45ee836",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD027648.html"
+  },
+  "PXD028199.html": {
+    "bytes": 8232,
+    "group": "SDRF",
+    "role": "Read-only archived ProteomeXchange study description",
+    "sha256": "f343419cf13bed6413944708833f2799e1b62adcaf7fac9849c00e7afa74013b",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD028199.html"
+  },
+  "PXD033124.sdrf.tsv": {
+    "based_on": [
+      0,
+      5
+    ],
+    "bytes": 5219,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "5d9095a53e93ba6dd42ee34032f563ce88eb511e0511790c153dd6d6a5b15973",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD033124/PXD033124.sdrf.tsv"
+  },
+  "PXD036497.sdrf.tsv": {
+    "based_on": [
+      0,
+      3
+    ],
+    "bytes": 49941,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "02d38228a2c01a139e3c3f35d702af289d69e1fbfe4c5d33222a9c283dc95099",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD036497/PXD036497.sdrf.tsv"
+  },
+  "PXD037033.sdrf.tsv": {
+    "based_on": [
+      0
+    ],
+    "bytes": 27937,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "514a811314e9f3286a0f05871486a3a0691ada1a9004678ceb04596b4e7433d1",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD037033/PXD037033.sdrf.tsv"
+  },
+  "PXD042101.sdrf.tsv": {
+    "based_on": [
+      0
+    ],
+    "bytes": 104919,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "899312f68c314833c2edc7aef51fb021a46ad6720468197e0d07479939386781",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD042101/PXD042101.sdrf.tsv"
+  },
+  "PXD045115.sdrf.tsv": {
+    "based_on": [
+      0
+    ],
+    "bytes": 24025,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "53495bf9df31825e73fc84ad33d7ca97478d1ea2f45df090590fc75002421106",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD045115/PXD045115.sdrf.tsv"
+  },
+  "PXD048093.sdrf.tsv": {
+    "based_on": [
+      0,
+      3
+    ],
+    "bytes": 4866,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "f2bf99b201de187c3547376cf5fa690a095e2a59e36e41352993c734d5e06613",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD048093/PXD048093.sdrf.tsv"
+  },
+  "PXD050237.sdrf.tsv": {
+    "based_on": [
+      4,
+      6
+    ],
+    "bytes": 8165,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "10ba57f2d80f3e15e1edffae95f93718275207705f2e70f6c4fdcefaca561425",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD050237/PXD050237.sdrf.tsv"
+  },
+  "PXD051694.sdrf.tsv": {
+    "based_on": [
+      4
+    ],
+    "bytes": 11810,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "42203fd69fb5c86ec7e1c46263abbe7d64901edb87dd766f9fb62ecead0f27fc",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD051694/PXD051694.sdrf.tsv"
+  },
+  "PXD051697.sdrf.tsv": {
+    "based_on": [
+      4,
+      6
+    ],
+    "bytes": 4475,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "545a68ed1983315f4d69efd072ec014a9f283b16a680cda6aa225bc0a3215f1b",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD051697/PXD051697.sdrf.tsv"
+  },
+  "PXD065951.sdrf.tsv": {
+    "based_on": [
+      0
+    ],
+    "bytes": 87124,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "47deed61e55b8a3f1e1a68f1baabe01d11277b2b847b2c082390d61ba6fbb29c",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD065951/PXD065951.sdrf.tsv"
+  },
+  "PXD066685.sdrf.tsv": {
+    "based_on": [
+      0,
+      2,
+      4
+    ],
+    "bytes": 14014,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "8c52695284d095679101681daceb27c666a560ae2f715d66527eb3e0467f4985",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD066685/PXD066685.sdrf.tsv"
+  },
+  "PXD067723.sdrf.tsv": {
+    "based_on": [
+      0
+    ],
+    "bytes": 3871,
+    "group": "SDRF",
+    "role": "Study design and sample annotation",
+    "sha256": "6ae509668c2746c4c6b29b6677b0880cddf4ec512adc7a5a632a335594255171",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/1d8c3d30c163b63814b29b82f33997733d1fe643/datasets/PXD067723/PXD067723.sdrf.tsv"
+  },
+  "pxd_record.html": {
+    "bytes": 8105,
+    "group": "SDRF",
+    "role": "Archive metadata only, read as text, publication cross-reference",
+    "sha256": "06bc9a72e0cee43f490cc988d313426d889f26e99f53975d72169104506df277",
+    "url": "https://raw.githubusercontent.com/hsiaoyi0504/SI650_final/1caf71009918fad4f266ba288faac95312dc0270/html/PXD002845.html"
+  }
+}

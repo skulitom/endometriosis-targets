@@ -1,0 +1,7 @@
+PMID	group	source	n	mean_micromol_per_ml	sd_micromol_per_ml
+12860343	stage I or II	rounded abstract	11	0.22	0.01
+12860343	stage III or IV	rounded abstract	10	0.21	0.05
+12860343	follicular cyst	rounded abstract	17	0.24	0.03
+12860343	dermoid cyst	rounded abstract	12	0.23	0.05
+12860343	combined endometriosis	derived	21	0.215238095	0.0346581949
+12860343	combined other cysts	derived	29	0.235862069	0.0390070727

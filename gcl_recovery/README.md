@@ -8,7 +8,13 @@
 
 Save the HTML file and open it in a browser to change the reference group, see RNA detections, examine the cell mix or try a mathematical example. The controls and tables work offline.
 
-[Lesion cells and donor comparisons](DONORS.md) · [Timed uterine study and ovarian fluid](REPRODUCTIVE.md) · [Cell states and choice of reference](REFERENCES.md) · [Results and data tables](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Sources and coverage](SOURCES.md) · [Earlier work on synthesis and recycling](../glutathione/README.md)
+[New synthesis and recycling checks](PROFILES.md) · [Wider search and human cultures](ARCHIVES.md) · [Lesion cells and donor comparisons](DONORS.md) · [Timed uterine study and ovarian fluid](REPRODUCTIVE.md) · [Cell states and choice of reference](REFERENCES.md) · [Results and data tables](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Sources and coverage](SOURCES.md) · [Earlier work on synthesis and recycling](../glutathione/README.md)
+
+## The new test of synthesis and recycling
+
+In the paired peritoneal lesion study, expression of GSR, which helps recycle glutathione, relative to two genes involved in making it was **1.26 times as high in stroma and 0.69 times as high in glandular cells** as in each person’s own uterine lining. The point estimates disagree even if we vary the importance of GCLM. Both estimates have wide uncertainty. This comparison gives no shared direction for the two cell types and cannot measure either rate. [See the expression and sample checks](PROFILES.md)
+
+I also found two reports in which human reproductive cell cultures increased glutathione under some treatment conditions. Neither verified how the cells recovered after withdrawal. Other studies found lower glutathione in ovarian follicular fluid with endometriosis. Those results leave the safety of ovarian cells unresolved. [Read the broader archive search](ARCHIVES.md)
 
 ## What the human lesion cells show
 
@@ -88,9 +94,11 @@ python -m gcl_recovery.context_check --fetch
 python -m gcl_recovery.epithelium --fetch
 python -m gcl_recovery.donor_check --fetch
 python -m gcl_recovery.verify_donors
+python -m gcl_recovery.rescreen --fetch
+python -m gcl_recovery.sdrf --fetch
 python -m unittest discover -s gcl_recovery -t .
 ```
 
-The additional analyses check baseline glutathione in cancer cell lines, uterine stroma and ovarian fluid, epithelial references and cell states, and donor contributions. The final check uses independent optimization to verify the donor calculations. Omit `--texts` to skip the optional manuscript and metabolomics catalog searches. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
+The additional analyses check baseline glutathione in cancer cell lines, uterine stroma and ovarian fluid, epithelial references and cell states, and donor contributions. Independent optimization verifies the donor calculations. Two further commands broaden the archive search and check study annotations, tissue composition and the synthesis and recycling comparisons. Omit `--texts` to skip the optional manuscript and metabolomics catalog searches. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
 
 [Study note](PLAN.md) · [Follow-up decisions](FOLLOWUP.md) · [Mixing checks](MIXING.md) · [Reproductive evidence](TIMED.md) · [Reference checks](CONTEXT.md) · [Code licence](../LICENSE) · [Original reports and results](../LICENSE-docs.md)
