@@ -21,6 +21,8 @@ No replication analysis has been run and no target is endorsed.
 
 ## Human cell research
 
+The [GCL follow-up](gcl_recovery/README.md) asks whether both lesion cell types replenish glutathione more slowly after treatment stops. A whole-tissue comparison found less catalytic GCL protein and more of its modifier. Cell-specific RNA results vary by comparison. The human data reviewed leave recovery, tissue selectivity and fertility effects unresolved.
+
 The separate [glutathione and endometriosis analysis](glutathione/README.md) compares new production and recycling in human lesion and reproductive cells. It found a shared enzyme lead but no demonstrated lesion-specific dependence or evidence of a safe treatment. [Earlier research reports](glutathione/EARLIER.md) document the virtual-cell pilot, regrowth simulations and recovery evidence. These exploratory analyses do not use genetic replication outcomes.
 
 ## Files

@@ -1,0 +1,52 @@
+# Results guide
+
+[Study summary](README.md) · [Methods](METHODS.md) · [Data sources](SOURCES.md)
+
+Every number below describes a specific comparison. A study that measured only expression cannot answer which cells survived withdrawal. The symbols C and M in tables stand for GCLC and GCLM. A relative M/C change divides their respective fold changes. It does not count bound enzyme complexes. NA indicates a missing, inapplicable or deliberately withheld value.
+
+## The question directly asked
+
+| Files | Interpretation |
+|---|---|
+| [Decision](results/decision.json) · [Required comparisons](results/estimability.tsv) | Both cell types have missing recovery and production estimates across like-for-like uterine controls and ovarian cell groups. A 0 in the study count is a statement about the screen. A missing rate remains unknown. |
+| [Evidence ledger](results/evidence.tsv) | 35 manually assessed leads and contextual studies with the exposure status, cell type, measurement, limitation and link. |
+| [Human example at removal](results/human_removal.tsv) · [Figure audit](results/human_removal_design.json) | HepG2 cells illustrate why one later observation of total glutathione cannot give an individual recovery time or new production. |
+| [Six-time storage example](results/storage.tsv) · [Direction counts](results/storage_directions.tsv) | In six stored red-cell series, the median within-series change from day 7 to 41 was 1.33× for the GCL product and 0.69× for glutathione. Five series showed opposite directions. Neither signal measures flow through a reaction. |
+
+## Whole tissue versus a cell type
+
+| Files | Interpretation |
+|---|---|
+| [Protein and RNA](results/bulk_protein.tsv) · [Subunit contrast](results/protein_split.json) · [Audit](results/bulk_audit.json) | The reported protein effects on the log2 scale are −1.797 and +0.937. Adjusting the 7,979 reported p values gives 0.00010 and 0.03388. The modifier-to-catalytic fold ratio is 6.65. |
+| [Count reanalysis](results/bulk_RNA.tsv) | The unoffset count ratio differs by a geometric factor of 26.67 for ectopic versus control. Only 1 of 1,716 same-size label assignments gives an absolute mean log-ratio contrast at least this large. This post hoc rank lacks verified independent donor labels and cannot validate a classifier. |
+| [Marker panels](results/marker_sensitivity.tsv) | Comparing the GCLC protein fold with the geometric mean of four or eight epithelial markers gives 1.45× or 0.95× respectively. Marker levels can vary within cells. This sensitivity analysis does not estimate epithelial protein. |
+| [Pooled classes](results/pooled_cells.tsv) · [Subunit split](results/pooled_split.tsv) · [Composition](results/mixing.tsv) | Separating cell capture proportions from average signals changes the result, especially in ovarian lesions. The source contains very few ovarian epithelial cells. |
+| [Cell-specific estimates](results/cell_subunits.tsv) · [Joint uncertainty](results/cell_split.tsv) | The paired GCLC RNA estimates in stroma and epithelium have conservative simultaneous ranges of 0.60–1.60 and 0.63–1.58. A separate, partially paired stromal comparison gave 0.60× (range 0.42–0.86), with GCLM at 0.74×. No comparable epithelial estimate there. |
+| [Primary cultures](results/primary_cultures.tsv) | In GSE87809, four lesion stromal and five uterine cultures give a relative M/C shift of 1.61×, with overlapping profiles. In GSE192636, ovarian endometriosis versus tubal infertility gives 1.05× in granulosa cells. |
+| [Matched tissue](results/paired_tissue.tsv) · [Probe choices](results/paired_probes.tsv) | In GSE37837, 4/18 people showed both directions. The mean M minus C difference becomes negative for one of four probe combinations. For GSE11691 both combinations give a negative difference. |
+| [Additional ovarian studies](results/ovarian_tissue.tsv) | GSE105764 and GSE86534 have the two directions in their aggregate ovarian lesion versus uterine contrasts. Only the GSE105764 GCLM comparison passes a source-adjusted 0.05 cutoff. Group means do not identify how often both changes occur in the same person. Adjacent ovarian tissue is not a disease-free control. |
+
+## Controls and alternative explanations
+
+| Files | Interpretation |
+|---|---|
+| [Staining](results/staining.tsv) · [Background](results/staining_floor.tsv) · [Paired annotations](results/staining_paired.tsv) · [Atlas audit](results/staining_audit.json) | In HPA 25.1, all available stains fall below detection for 59% of genes in uterine stroma and 64% in ovarian stroma. Among 7,581 genes with two positive uterine gland annotations and two stromal annotations, 2,690 have both stromal stains below detection. |
+| [Staining-matched proteins](results/staining_matched.tsv) · [RNA-matched proteins](results/RNA_matched_protein.tsv) | Only 2 of 194 staining- and rating-matched proteins fell further than GCLC. Among the nearest 200 matches using control RNA, 2–6 fell further, depending on the distance measure. Matched proteins are comparisons, not additional study participants. |
+| [Pathology-negative controls](results/cycle_controls.tsv) · [Cycle sensitivity](results/cycle_sensitivity.tsv) | The 5.20× relative M/C difference persisted in direction for all nine probe combinations and after omitting each sample. The early and mid-secretory comparisons gave 3.32× and 7.66×. |
+| [Uterine differentiation](results/uterine_series.tsv) · [Separate schedules](results/uterine_schedules.tsv) · [Stromal phase](results/phase_stroma.tsv) | The four biopsy series show the split at hours 9 and 12. In a separate two-schedule comparison, 3/6 control donors have both changes. Two additional stromal models give lower secretory GCLC RNA (0.44× and 0.53×). |
+| [Ovarian coverage](results/ovarian_coverage.tsv) | An average positive for both genes does not imply both were observed in the same cell. The rounded frequencies require some co-detection in one granulosa donor code. No ovarian recovery or oocyte tolerance can be inferred. |
+
+## Assumptions and identifiability
+
+| Files | Interpretation |
+|---|---|
+| [Conditional capacity limits](results/capacity_limits.json) · [Hypothetical binding examples](results/capacity_examples.tsv) | Group protein contrasts inserted into two explicitly hypothetical models. Neither estimates enzyme activity or treatment response. |
+| [Artificial example definitions](results/artificial_metadata.json) · [Clocks](results/artificial_clocks.tsv) · [Curves](results/artificial_curves.tsv) | Lower production is compatible with a faster, equal or slower fractional return. All times are arbitrary. |
+| [Artificial paths](results/artificial_indistinguishable.tsv) · [Limits](results/artificial_limits.tsv) | Identical reduced and oxidized pools throughout follow-up can hide opposite orderings of gross production. The last two rows of the limits table are separate labeling examples. |
+| [Artificial denominators](results/artificial_denominators.tsv) | Full recovery per surviving cell coincides with closure of only one sixth of the original population’s deficit. This illustrates a possible selection effect. |
+
+## Search record
+
+[Discovery summary](results/discovery.json) · [Search terms](searches.tsv) · [Archive counts](results/archive_counts.tsv) · [Archive flags](results/archive_flags.tsv) · [Additional text counts](results/supplement_counts.tsv) · [Additional text flags](results/supplement_flags.tsv)
+
+A flag means the words appeared in the same record. It does not place those measurements in the same experiment. [Screening notes](SOURCES.md#what-the-search-could-miss) explain close calls and constraints.

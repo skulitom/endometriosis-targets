@@ -1,0 +1,19 @@
+snapshot	reliability	min_entries_per_gene_cell	shared_genes	gland_all_detected	stroma_none_among_these	stroma_none_fraction_given_glands
+archived 2019 file	all	1	13343	7556	2648	0.350449974
+archived 2019 file	all	2	13274	7508	2634	0.350825786
+archived 2019 file	Approved	1	5514	3740	1315	0.351604278
+archived 2019 file	Approved	2	5487	3719	1310	0.352245227
+archived 2019 file	Supported or Enhanced	1	5388	2377	770	0.323937737
+archived 2019 file	Supported or Enhanced	2	5363	2363	765	0.323741007
+legacy snapshot	all	1	13467	7624	2702	0.354407135
+legacy snapshot	all	2	13395	7576	2688	0.354804646
+legacy snapshot	Approved	1	5557	3778	1324	0.350449974
+legacy snapshot	Approved	2	5529	3757	1319	0.351077988
+legacy snapshot	Supported or Enhanced	1	5610	2507	849	0.338651775
+legacy snapshot	Supported or Enhanced	2	5582	2492	844	0.338683788
+HPA 25.1	all	1	13477	7629	2704	0.354437017
+HPA 25.1	all	2	13405	7581	2690	0.354834455
+HPA 25.1	Approved	1	5555	3777	1325	0.350807519
+HPA 25.1	Approved	2	5527	3756	1320	0.3514377
+HPA 25.1	Supported or Enhanced	1	5600	2502	843	0.336930456
+HPA 25.1	Supported or Enhanced	2	5573	2488	838	0.33681672

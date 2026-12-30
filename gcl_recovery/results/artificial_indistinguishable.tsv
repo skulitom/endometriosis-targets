@@ -1,0 +1,31 @@
+story	group	time	H	D	T	synthesis	net_reduction_disulfide	loss_H	entry	net_T_rate
+test makes less	test	0	2	2	6	3	1	1	0	2
+test makes less	test	0.25	3	1.75	6.5	3	1	1	0	2
+test makes less	test	0.5	4	1.5	7	3	1	1	0	2
+test makes less	test	0.75	5	1.25	7.5	3	1	1	0	2
+test makes less	test	1	6	1	8	3	1	1	0	2
+test makes less	reference	0	2	2	6	7	1	5	0	2
+test makes less	reference	0.25	3	1.75	6.5	7	1	5	0	2
+test makes less	reference	0.5	4	1.5	7	7	1	5	0	2
+test makes less	reference	0.75	5	1.25	7.5	7	1	5	0	2
+test makes less	reference	1	6	1	8	7	1	5	0	2
+equal production	test	0	2	2	6	4	1	2	0	2
+equal production	test	0.25	3	1.75	6.5	4	1	2	0	2
+equal production	test	0.5	4	1.5	7	4	1	2	0	2
+equal production	test	0.75	5	1.25	7.5	4	1	2	0	2
+equal production	test	1	6	1	8	4	1	2	0	2
+equal production	reference	0	2	2	6	4	1	2	0	2
+equal production	reference	0.25	3	1.75	6.5	4	1	2	0	2
+equal production	reference	0.5	4	1.5	7	4	1	2	0	2
+equal production	reference	0.75	5	1.25	7.5	4	1	2	0	2
+equal production	reference	1	6	1	8	4	1	2	0	2
+test makes more	test	0	2	2	6	7	1	5	0	2
+test makes more	test	0.25	3	1.75	6.5	7	1	5	0	2
+test makes more	test	0.5	4	1.5	7	7	1	5	0	2
+test makes more	test	0.75	5	1.25	7.5	7	1	5	0	2
+test makes more	test	1	6	1	8	7	1	5	0	2
+test makes more	reference	0	2	2	6	3	1	1	0	2
+test makes more	reference	0.25	3	1.75	6.5	3	1	1	0	2
+test makes more	reference	0.5	4	1.5	7	3	1	1	0	2
+test makes more	reference	0.75	5	1.25	7.5	3	1	1	0	2
+test makes more	reference	1	6	1	8	3	1	1	0	2

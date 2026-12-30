@@ -1,0 +1,17 @@
+{
+  "HPA 25.1": {
+    "gene_cell_pairs": 48158,
+    "genes": 13478,
+    "selected_records": 75004
+  },
+  "archived 2019 file": {
+    "gene_cell_pairs": 47622,
+    "genes": 13344,
+    "selected_records": 74205
+  },
+  "legacy snapshot": {
+    "gene_cell_pairs": 48120,
+    "genes": 13468,
+    "selected_records": 74946
+  }
+}

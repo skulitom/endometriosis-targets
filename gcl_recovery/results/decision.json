@@ -1,0 +1,18 @@
+{
+  "cell_elimination": null,
+  "date_utc": "2026-12-30",
+  "delay_vs_healthy_ovary": null,
+  "delay_vs_unaffected_uterus": null,
+  "fertility_preservation": null,
+  "fibrosis_risk": null,
+  "lesion_epithelial_GSH_recovery_time": null,
+  "lesion_epithelial_synthesis_rate": null,
+  "lesion_stromal_GSH_recovery_time": null,
+  "lesion_stromal_synthesis_rate": null,
+  "outcome": "Shared and selective delay after withdrawal unresolved",
+  "recommendation": "Retain GCL as an exploratory lead. Do not set a lesion-specific recovery parameter.",
+  "regrowth": null,
+  "scope": "Missing evidence in selected sources, no claim of no effect or of exhaustive coverage.",
+  "status": "exploratory, no independent human review",
+  "verified_joint_kinetic_comparisons_in_screen": 0
+}

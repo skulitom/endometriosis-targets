@@ -1,0 +1,32 @@
+{
+  "cells": "HepG2, human cancer line",
+  "concurrent_post_treatment_arm_included": false,
+  "direct_production_measured": false,
+  "doi": "10.1016/j.molmet.2023.101808",
+  "half_return_hours": null,
+  "mean_centers": [
+    376.5,
+    709.0,
+    634.0
+  ],
+  "note": "Group means only. Pixel perturbations are reading sensitivity, not biological intervals.",
+  "own_pre_exposure_baseline": false,
+  "post_removal_hours": [
+    24
+  ],
+  "production_rate": null,
+  "readout": "total glutathione per mg protein, source definition",
+  "recovered_fraction_own_deficit": null,
+  "reduced_GSH_specific": false,
+  "same_cell_trajectory": false,
+  "separate_cultures": true,
+  "simultaneous_48h_control_verified": false,
+  "source": "Yiew et al., Molecular Metabolism 2023, Fig. 4C, PMID 37716594",
+  "tick_centers": [
+    225.0,
+    393.0,
+    562.0,
+    730.5
+  ],
+  "transfer_to_endometriosis": false
+}

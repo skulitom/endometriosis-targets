@@ -1,0 +1,5 @@
+study	unit	phase	combinations	min_M_minus_C	max_M_minus_C	positive
+GSE11691	log2(1 + MAS5) difference	all	2	-0.451579387	-0.296102052	0
+GSE37837	source array difference	all	4	-0.6959	1.06195	3
+GSE37837	source array difference	Proliferative	4	-0.462046154	0.471192308	2
+GSE37837	source array difference	Secretory	4	-1.66524	2.95924	2

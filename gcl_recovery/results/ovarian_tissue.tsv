@@ -1,0 +1,4 @@
+study	reference	pairs	C	M	M_minus_C	C_BH	M_BH	scale
+GSE105764	affected uterine lining	8	-0.811566923	0.776218672	1.5877856	0.0583044487	0.0471721405	log2(CPM + 0.5)
+GSE86534	affected uterine lining	4	-2.32159147	0.597943947	2.91953542	0.271245562	0.300529236	processed array
+GSE86534	adjacent ovary	4	-0.391604272	0.506474445	0.898078717	0.717210728	0.63251944	processed array

@@ -1,0 +1,67 @@
+# Does glutathione recover more slowly in endometriosis lesions?
+
+**We cannot yet tell for either cell type.** Human data support a closer look at glutamate–cysteine ligase (GCL), the enzyme that starts glutathione production. No comparison I could verify measured both new production and recovery of reduced glutathione after the same temporary treatment ended in lesion cells, unaffected uterine cells and healthy ovarian cells.
+
+**30 December 2026 · Exploratory analysis by Codex (OpenAI) · No independent human review**
+
+[Results and data tables](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Sources and coverage](SOURCES.md) · [Earlier work on synthesis and recycling](../glutathione/README.md)
+
+## What changed
+
+An [earlier human study](https://doi.org/10.1016/j.freeradbiomed.2017.04.362) reported lower GCL protein in both purified lesion cell types. The study compared stromal support cells and gland-lining epithelial cells separately with uterine cells from controls. Its accessible abstract leaves open which part of the enzyme changed.
+
+I found a [public transcription of a second study’s protein table](https://github.com/rinaden/endometriosis-ECM/blob/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/results/protein/EC_vs_NC_DEPs.csv). It separates the part that catalyzes the reaction, GCLC, from the part that can increase its activity, GCLM. They went **in opposite directions** in whole tissue.
+
+| Human comparison | GCLC | GCLM | What was measured |
+|---|---:|---:|---|
+| Lesion vs control uterine tissue, supplementary Table S4 | **0.288×** | **1.915×** | Protein, cell types mixed |
+| Lesion vs control uterine tissue, 7 vs 6 profiles from the linked RNA study | 0.071× | 1.875× | RNA, cell types mixed |
+| Peritoneal lesion stroma vs own uterine stroma, 8 pairs | 0.980× | 0.738× | Donor-level RNA estimate |
+| Peritoneal lesion glands vs own uterine epithelium, 7 pairs | 1.000× | 1.068× | Donor-level RNA estimate |
+| Uterine lining without reported pelvic pathology, secretory vs proliferative, 10 vs 17 samples | 0.272× | 1.415× | RNA across menstrual phases |
+
+Each row is relative to its own reference. A value of 1 means no estimated change. Do not divide across rows. The matched uterine samples came from people with endometriosis. The first two rows share a study context. The original spreadsheet and individual protein data were unavailable for independent confirmation.
+
+[Protein and RNA](results/bulk_protein.tsv) · [RNA sensitivity checks](results/bulk_RNA.tsv) · [Paired estimates and uncertainty](results/cell_subunits.tsv) · [Cycle effects](results/cycle_controls.tsv)
+
+## Why the result deserves attention
+
+- All seven lesion profiles showed a higher GCLM-to-GCLC RNA ratio than all six control profiles in [GSE212787](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212787). The result survived different normalizations. These are sample labels, with no inferred donor pairing. This small, already inspected comparison cannot establish a diagnostic marker.
+- GCLC declined more than most proteins with a similar pattern of staining in normal uterus. Only 2 of 194 comparison proteins declined further when matched on both staining and the atlas evidence rating. This is a descriptive rank in a selected set. [Atlas matching](results/staining_matched.tsv)
+- [Human enzyme biochemistry](https://doi.org/10.1021/bi200708w) shows why both parts matter. If the 0.288× catalytic abundance applied within one cell type, activity per remaining catalytic unit would have to rise **3.48-fold** to preserve the same GCL capacity. We have no cellular measurement of that compensation. Capacity can differ from actual flux.
+
+## Why we cannot call it selective
+
+**Cell mix changes the estimate.** In a separate single-cell study, I pooled just the stromal and epithelial classes. The peritoneal lesion GCLC signal was 49% of the unrelated uterine control signal. Giving both groups the control class proportions raised it to 84%. For ovarian lesions the corresponding estimates were 27% and 104%, with just 30 epithelial cells. These weights describe captured cells. They cannot correct the separate protein study. [Decomposition](results/mixing.tsv)
+
+**The reference changes the answer.** Both peritoneal cell classes had lower average GCLC and higher GCLM RNA in a cell-weighted comparison with unrelated uterine controls. The proportion of cells with detectable GCLC actually rose in both. The paired RNA estimates above gave no consistent subunit pattern. Their uncertainty intervals include 1. Different weighting, processing and comparison groups all matter. [Cell-weighted estimates](results/pooled_split.tsv) · [Within-person estimates](results/cell_split.tsv)
+
+**The pattern occurs elsewhere.** Only 4 of 18 and 0 of 9 people in two paired tissue studies showed both lower GCLC and higher GCLM in lesions than in their own uterine lining. In four uterine biopsy series, all four showed both directions at 9 and 12 hours during differentiation. In the pathology-negative uterine comparison, the relative subunit RNA ratio changed about 5.2-fold with cycle phase. Those observations do not involve a ferroptosis treatment ending. [Paired tissue](results/paired_tissue.tsv) · [Uterine series](results/uterine_series.tsv)
+
+**Ovarian safety is unresolved.** Both genes had positive average expression in all six granulosa and nine stromal donor codes in the selected normal ovary atlas. The protein atlas had no GCLC result for follicle cells in the selected categories. A missing value, a stain below detection and absent enzyme activity have different meanings. None shows that oocytes, ovarian reserve or fertility would be spared. [Ovarian coverage](results/ovarian_coverage.tsv) · [Staining](results/staining.tsv)
+
+## Why production and replenishment need different measurements
+
+A cell can make new glutathione, turn oxidized glutathione back into reduced glutathione (GSH), import material or lose it. The same GSH curve can result from very different production rates. Even halving production can leave the time to recover half the initial deficit unchanged if turnover stays constant and the starting pool scales with supply. [Mathematical checks](METHODS.md#what-the-model-can-identify)
+
+A [real human liver cancer cell-line example](https://doi.org/10.1016/j.molmet.2023.101808) illustrates the measurement problem. At 24 hours after removal, total glutathione reached about 27% of a parallel control level. Only about 23% of the gap between the depleted and control groups had closed. It was one subsequent time in separate cultures, with no direct measurement of new synthesis. **No value was transferred to lesions.** [Figure estimates](results/human_removal.tsv)
+
+## Decision
+
+Keep GCL as a hypothesis. Leave the [post-treatment rates](results/decision.json) unset. A shared delay requires directly comparable observations in both types of lesion cell and the appropriate healthy references. The missing information includes a verified end of exposure, time-resolved new synthesis, reduced and oxidized pools, viable cell counts and follow-up for regrowth and tissue function. The [evidence ledger](results/evidence.tsv) explains which available observations fall short.
+
+The study reporting low GCL also found larger, more fibrotic implants in a mouse model lacking NRF2. That involved a different biological change. It warns against assuming that weaker antioxidant defenses will eliminate lesions. This study establishes no cure, safe treatment, fertility protection or prevention of recurrence.
+
+## Reproduce the analysis
+
+From the repository root with Python 3.12 and curl, run
+
+```bash
+python -m pip install -r gcl_recovery/requirements.txt
+python -m gcl_recovery --fetch --texts
+python -m unittest gcl_recovery.test_methods gcl_recovery.test_results
+```
+
+Omit `--texts` to skip the optional manuscript search. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
+
+[Study note](PLAN.md) · [Follow-up decisions](FOLLOWUP.md) · [Mixing checks](MIXING.md) · [Code licence](../LICENSE) · [Original reports and results](../LICENSE-docs.md)

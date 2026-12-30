@@ -1,0 +1,25 @@
+study	test	reference	scale	feature	test_n	reference_n	change	relative_fold	median_difference	omit_one_min	omit_one_max	fraction_larger_ties_half	assignments	absolute_as_extreme	assignment_fraction
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(median ratio normalized + 1)	GCLC	4	5	-0.515719243	0.699444144	-0.247649939	-0.649420252	-0.345128473	0.2	126	17	0.134920635
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(median ratio normalized + 1)	GCLM	4	5	0.168158843	1.12362361	0.155318266	-0.00177018204	0.413456134	0.65	126	77	0.611111111
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(median ratio normalized + 1)	M_minus_C	4	5	0.683878086	1.60645224	0.789709311	0.478679112	0.907405652	0.85	126	12	0.0952380952
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(CPM + 0.5)	GCLC	4	5	-0.581424198	0.668303716	-0.40785042	-0.702596121	-0.430378713	0.1	126	11	0.0873015873
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(CPM + 0.5)	GCLM	4	5	0.0948062204	1.06792196	-0.0334404435	-0.0936577817	0.302869288	0.55	126	97	0.76984127
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(CPM + 0.5)	M_minus_C	4	5	0.676230418	1.59795903	0.780957203	0.472689147	0.897722453	0.85	126	12	0.0952380952
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(CPM)	GCLC	4	5	-0.588622667	0.664977454	-0.413336623	-0.711596833	-0.43615025	0.1	126	11	0.0873015873
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(CPM)	GCLM	4	5	0.0957872572	1.06864839	-0.0337395839	-0.0948099464	0.305932966	0.55	126	97	0.76984127
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(CPM)	M_minus_C	4	5	0.684409924	1.60704455	0.790378959	0.479092184	0.908093782	0.85	126	12	0.0952380952
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(FPKM + 1)	GCLC	4	5	-0.533484882	0.690883862	-0.363990983	-0.651663191	-0.387027581	0.1	126	11	0.0873015873
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(FPKM + 1)	GCLM	4	5	0.086942758	1.06211704	-0.00412354608	-0.094388786	0.272434414	0.55	126	98	0.777777778
+GSE87809	ovarian lesion stroma	separate uterine stroma	log2(FPKM + 1)	M_minus_C	4	5	0.62042764	1.53733081	0.697775117	0.442905711	0.83024431	0.85	126	12	0.0952380952
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(median ratio normalized + 1)	GCLC	5	5	-0.192098072	0.875331824	-0.310453166	-0.433690523	0.0275088807	0.44	252	166	0.658730159
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(median ratio normalized + 1)	GCLM	5	5	-0.115591422	0.923003855	-0.187765047	-0.240176874	0.0422147912	0.36	252	158	0.626984127
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(median ratio normalized + 1)	M_minus_C	5	5	0.0765066503	1.05446167	2.5856581e-05	-0.121655704	0.311830993	0.52	252	224	0.888888889
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(CPM + 0.5)	GCLC	5	5	-0.176115178	0.885083101	-0.208323023	-0.403688822	0.0136868969	0.4	252	168	0.666666667
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(CPM + 0.5)	GCLM	5	5	-0.0998513711	0.933129119	-0.096755159	-0.239625275	0.0411204958	0.36	252	158	0.626984127
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(CPM + 0.5)	M_minus_C	5	5	0.0762638068	1.05428419	0.000781905169	-0.121545099	0.311070229	0.52	252	224	0.888888889
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(CPM)	GCLC	5	5	-0.176655598	0.884751619	-0.208823851	-0.404740351	0.0135308406	0.4	252	168	0.666666667
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(CPM)	GCLM	5	5	-0.100139539	0.932942752	-0.0972134746	-0.240626655	0.0414065926	0.36	252	158	0.626984127
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(CPM)	M_minus_C	5	5	0.0765160589	1.05446854	-8.44538219e-06	-0.121661357	0.311860272	0.48	252	226	0.896825397
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(unique ID factors + 1)	GCLC	5	5	-0.191869195	0.875470702	-0.310591517	-0.433486864	0.0276551828	0.44	252	166	0.658730159
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(unique ID factors + 1)	GCLM	5	5	-0.115362553	0.923150292	-0.187503367	-0.239985603	0.0423416723	0.36	252	158	0.626984127
+GSE192636	granulosa, ovarian endometriosis	granulosa, tubal infertility	log2(unique ID factors + 1)	M_minus_C	5	5	0.0765066424	1.05446166	2.59250325e-05	-0.121655717	0.311830989	0.52	252	224	0.888888889

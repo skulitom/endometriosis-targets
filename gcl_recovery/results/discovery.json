@@ -1,0 +1,9 @@
+{
+  "all_queries": 321,
+  "at_limit": 48,
+  "byte_distinct": 483,
+  "code_queries": 230,
+  "limitations": "Selected, incomplete GitHub snapshots and search results. Not exhaustive. Counts overlap across sources. Term co-occurrence is for triage only.",
+  "repository_queries": 91,
+  "secondary_text_files": 494
+}

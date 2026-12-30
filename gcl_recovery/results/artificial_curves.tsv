@@ -1,0 +1,33 @@
+example	time	amount	fraction
+reference	0	0.4	0
+reference	0.25	0.53271953	0.221199217
+reference	0.5	0.636081604	0.39346934
+reference	1	0.779272335	0.632120559
+reference	1.5	0.866121904	0.77686984
+reference	2	0.91879883	0.864664717
+reference	3	0.970127759	0.950212932
+reference	4	0.989010617	0.981684361
+lower supply, equal turnover	0	0.2	0
+lower supply, equal turnover	0.25	0.266359765	0.221199217
+lower supply, equal turnover	0.5	0.318040802	0.39346934
+lower supply, equal turnover	1	0.389636168	0.632120559
+lower supply, equal turnover	1.5	0.433060952	0.77686984
+lower supply, equal turnover	2	0.459399415	0.864664717
+lower supply, equal turnover	3	0.485063879	0.950212932
+lower supply, equal turnover	4	0.494505308	0.981684361
+lower supply, faster turnover	0	0.1	0
+lower supply, faster turnover	0.25	0.159020401	0.39346934
+lower supply, faster turnover	0.5	0.194818084	0.632120559
+lower supply, faster turnover	1	0.229699708	0.864664717
+lower supply, faster turnover	1.5	0.24253194	0.950212932
+lower supply, faster turnover	2	0.247252654	0.981684361
+lower supply, faster turnover	3	0.249628187	0.997521248
+lower supply, faster turnover	4	0.249949681	0.999664537
+lower supply, slower turnover	0	0.4	0
+lower supply, slower turnover	0.25	0.470501858	0.117503097
+lower supply, slower turnover	0.5	0.53271953	0.221199217
+lower supply, slower turnover	1	0.636081604	0.39346934
+lower supply, slower turnover	1.5	0.716580068	0.527633447
+lower supply, slower turnover	2	0.779272335	0.632120559
+lower supply, slower turnover	3	0.866121904	0.77686984
+lower supply, slower turnover	4	0.91879883	0.864664717

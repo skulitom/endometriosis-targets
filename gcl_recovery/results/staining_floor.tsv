@@ -1,0 +1,37 @@
+snapshot	cell	reliability	genes	all_undetected	fraction_all_undetected	some_undetected
+archived 2019 file	ovarian follicle	all	7620	3600	0.472440945	3600
+archived 2019 file	ovarian follicle	Approved	2897	997	0.34414912	997
+archived 2019 file	ovarian follicle	Supported or Enhanced	3477	2143	0.616335922	2143
+archived 2019 file	ovarian stroma	all	13315	8515	0.639504318	8515
+archived 2019 file	ovarian stroma	Approved	5504	3203	0.581940407	3203
+archived 2019 file	ovarian stroma	Supported or Enhanced	5383	3749	0.696451793	3749
+archived 2019 file	uterine glands	all	13344	4443	0.332958633	5787
+archived 2019 file	uterine glands	Approved	5514	1154	0.209285455	1774
+archived 2019 file	uterine glands	Supported or Enhanced	5388	2653	0.492390497	3011
+archived 2019 file	uterine stroma	all	13343	7807	0.585100802	9790
+archived 2019 file	uterine stroma	Approved	5514	2828	0.512876315	3913
+archived 2019 file	uterine stroma	Supported or Enhanced	5388	3568	0.662212324	4034
+legacy snapshot	ovarian follicle	all	7747	3713	0.479282303	3713
+legacy snapshot	ovarian follicle	Approved	2957	1033	0.349340548	1033
+legacy snapshot	ovarian follicle	Supported or Enhanced	3610	2228	0.617174515	2228
+legacy snapshot	ovarian stroma	all	13438	8657	0.64421789	8657
+legacy snapshot	ovarian stroma	Approved	5547	3243	0.584640346	3243
+legacy snapshot	ovarian stroma	Supported or Enhanced	5604	3921	0.699678801	3921
+legacy snapshot	uterine glands	all	13468	4502	0.334273834	5843
+legacy snapshot	uterine glands	Approved	5557	1167	0.210005399	1779
+legacy snapshot	uterine glands	Supported or Enhanced	5610	2722	0.485204991	3103
+legacy snapshot	uterine stroma	all	13467	7921	0.58817851	9887
+legacy snapshot	uterine stroma	Approved	5557	2842	0.511427029	3926
+legacy snapshot	uterine stroma	Supported or Enhanced	5610	3733	0.665418895	4215
+HPA 25.1	ovarian follicle	all	7755	3718	0.479432624	3718
+HPA 25.1	ovarian follicle	Approved	2959	1035	0.349780331	1035
+HPA 25.1	ovarian follicle	Supported or Enhanced	3605	2225	0.617198336	2225
+HPA 25.1	ovarian stroma	all	13448	8665	0.64433373	8665
+HPA 25.1	ovarian stroma	Approved	5545	3243	0.584851217	3243
+HPA 25.1	ovarian stroma	Supported or Enhanced	5594	3910	0.698963175	3910
+HPA 25.1	uterine glands	all	13478	4506	0.3343226	5848
+HPA 25.1	uterine glands	Approved	5555	1168	0.210261026	1778
+HPA 25.1	uterine glands	Supported or Enhanced	5600	2717	0.485178571	3098
+HPA 25.1	uterine stroma	all	13477	7929	0.588335683	9893
+HPA 25.1	uterine stroma	Approved	5555	2842	0.511611161	3924
+HPA 25.1	uterine stroma	Supported or Enhanced	5600	3725	0.665178571	4201

@@ -1,0 +1,4 @@
+study	lineage	reference	people_in_model	paired_people	log2_C	log2_M	log2_M_minus_C	C_fold	M_fold	relative_M_over_C	lower_C_higher_M	relative_low	relative_high
+GSE179640	stromal_fibroblast	affected lining	8	8	-0.02922	-0.437736	-0.408516	0.979949969	0.738292291	0.753397943	False	0.283107984	2.00491859
+GSE179640	epithelial	affected lining	7	7	-0.000269	0.095434	0.095703	0.999813561	1.06838676	1.06858598	True	0.33626234	3.39578915
+GSE213216	stromal_fibroblast	uterine, 7 affected and 2 non-ENDO	17	4	-0.730243	-0.430591	0.299652	0.602802372	0.74195778	1.23084748	False	0.425998318	3.55631806

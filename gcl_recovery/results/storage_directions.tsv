@@ -1,0 +1,7 @@
+day	series	product_up_GSH_down	product_down_GSH_up	both_up	both_down	at_least_one_unchanged
+7	6	0	0	0	0	6
+14	6	1	0	1	3	1
+21	6	4	1	1	0	0
+28	6	4	0	1	1	0
+35	6	4	0	1	1	0
+41	6	5	0	1	0	0

@@ -1,0 +1,6 @@
+group_or_quantity	units	approximate	pixel_sensitivity_min	pixel_sensitivity_max
+parallel vehicle	nmol/mg protein	105.045	103.755	106.231
+at removal	nmol/mg protein	6.38	5.04	7.567
+vehicle 24 h later	nmol/mg protein	28.635	27.421	29.97
+post / parallel vehicle	fraction	0.273	0.261	0.285
+fraction of group gap closed	fraction	0.226	0.214	0.239

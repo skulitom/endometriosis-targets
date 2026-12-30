@@ -1,0 +1,8 @@
+{
+  "artificial": true,
+  "clinical_predictions": false,
+  "independent_of_all_human_values": true,
+  "label_example": "One label equivalent appears in one unit of time, effective enrichment one half.",
+  "units": "arbitrary",
+  "uses": "Identifiability, time grid, retention, depletion and denominator checks only."
+}

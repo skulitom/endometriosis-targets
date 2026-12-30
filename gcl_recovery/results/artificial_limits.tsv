@@ -1,0 +1,7 @@
+example	lower	upper	unbounded
+only pool observed	0	NA	True
+no entry, loss unknown	2	NA	True
+no entry, loss bounded 1 to 5	3	7	False
+closed, no loss	2	2	False
+label only, retention unknown	2	NA	True
+label and bounded retention	2.5	5	False

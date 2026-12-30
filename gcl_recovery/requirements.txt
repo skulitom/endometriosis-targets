@@ -1,0 +1,9 @@
+# Core analysis. CPython 3.12 on Linux, curl for --fetch.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+pyreadr==0.5.9
+pypdf==6.21.4
+Pillow==13.0.0
+
+fonttools==4.61.1

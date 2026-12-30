@@ -1,0 +1,7 @@
+study	lineage	reference	people_in_model	paired_people	gene	log2	fold	source_p	source_BH	family	reference_df	low_fold	high_fold
+GSE179640	stromal_fibroblast	affected lining	8	8	GCLC	-0.02922	0.979949969	0.892365121	0.952993438	4	7	0.601897356	1.59545798
+GSE179640	stromal_fibroblast	affected lining	8	8	GCLM	-0.437736	0.738292291	0.0648415013	0.271413159	4	7	0.451686894	1.2067552
+GSE179640	epithelial	affected lining	7	7	GCLC	-0.000269	0.999813561	0.998877963	0.999706167	4	6	0.634097621	1.57645625
+GSE179640	epithelial	affected lining	7	7	GCLM	0.095434	1.06838676	0.74708052	0.894416691	4	6	0.530102867	2.15326182
+GSE213216	stromal_fibroblast	uterine, 7 affected and 2 non-ENDO	17	4	GCLC	-0.730243	0.602802372	0.00249604737	0.023764297	2	15	0.42191208	0.861247443
+GSE213216	stromal_fibroblast	uterine, 7 affected and 2 non-ENDO	17	4	GCLM	-0.430591	0.74195778	0.305799831	0.487464931	2	15	0.366889963	1.50045355

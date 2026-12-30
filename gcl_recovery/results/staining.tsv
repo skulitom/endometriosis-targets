@@ -1,0 +1,61 @@
+snapshot	gene	cell	available	entries	reliability	minimum	maximum
+archived 2019 file	GCLC	ovarian follicle	False	NA	NA	NA	NA
+archived 2019 file	GCLM	ovarian follicle	False	NA	NA	NA	NA
+archived 2019 file	GSS	ovarian follicle	False	NA	NA	NA	NA
+archived 2019 file	GSR	ovarian follicle	True	1	Approved	Not detected	Not detected
+archived 2019 file	GPX4	ovarian follicle	True	1	Enhanced	Low	Low
+archived 2019 file	GCLC	ovarian stroma	True	1	Approved	Not detected	Not detected
+archived 2019 file	GCLM	ovarian stroma	True	1	Uncertain	Not detected	Not detected
+archived 2019 file	GSS	ovarian stroma	True	1	Enhanced	Not detected	Not detected
+archived 2019 file	GSR	ovarian stroma	True	1	Approved	Medium	Medium
+archived 2019 file	GPX4	ovarian stroma	True	1	Enhanced	Not detected	Not detected
+archived 2019 file	GCLC	uterine glands	True	2	Approved	Low	Medium
+archived 2019 file	GCLM	uterine glands	True	2	Uncertain	Medium	Medium
+archived 2019 file	GSS	uterine glands	True	2	Enhanced	Low	Low
+archived 2019 file	GSR	uterine glands	True	2	Approved	Medium	Medium
+archived 2019 file	GPX4	uterine glands	True	2	Enhanced	Low	Low
+archived 2019 file	GCLC	uterine stroma	True	2	Approved	Not detected	Not detected
+archived 2019 file	GCLM	uterine stroma	True	2	Uncertain	Not detected	Not detected
+archived 2019 file	GSS	uterine stroma	True	2	Enhanced	Not detected	Not detected
+archived 2019 file	GSR	uterine stroma	True	2	Approved	Not detected	Not detected
+archived 2019 file	GPX4	uterine stroma	True	2	Enhanced	Not detected	Not detected
+legacy snapshot	GCLC	ovarian follicle	False	NA	NA	NA	NA
+legacy snapshot	GCLM	ovarian follicle	False	NA	NA	NA	NA
+legacy snapshot	GSS	ovarian follicle	False	NA	NA	NA	NA
+legacy snapshot	GSR	ovarian follicle	True	1	Approved	Not detected	Not detected
+legacy snapshot	GPX4	ovarian follicle	True	1	Enhanced	Low	Low
+legacy snapshot	GCLC	ovarian stroma	True	1	Approved	Not detected	Not detected
+legacy snapshot	GCLM	ovarian stroma	True	1	Uncertain	Not detected	Not detected
+legacy snapshot	GSS	ovarian stroma	True	1	Enhanced	Not detected	Not detected
+legacy snapshot	GSR	ovarian stroma	True	1	Approved	Medium	Medium
+legacy snapshot	GPX4	ovarian stroma	True	1	Enhanced	Not detected	Not detected
+legacy snapshot	GCLC	uterine glands	True	2	Approved	Low	Medium
+legacy snapshot	GCLM	uterine glands	True	2	Uncertain	Medium	Medium
+legacy snapshot	GSS	uterine glands	True	2	Enhanced	Low	Low
+legacy snapshot	GSR	uterine glands	True	2	Approved	Medium	Medium
+legacy snapshot	GPX4	uterine glands	True	2	Enhanced	Low	Low
+legacy snapshot	GCLC	uterine stroma	True	2	Approved	Not detected	Not detected
+legacy snapshot	GCLM	uterine stroma	True	2	Uncertain	Not detected	Not detected
+legacy snapshot	GSS	uterine stroma	True	2	Enhanced	Not detected	Not detected
+legacy snapshot	GSR	uterine stroma	True	2	Approved	Not detected	Not detected
+legacy snapshot	GPX4	uterine stroma	True	2	Enhanced	Not detected	Not detected
+HPA 25.1	GCLC	ovarian follicle	False	NA	NA	NA	NA
+HPA 25.1	GCLM	ovarian follicle	False	NA	NA	NA	NA
+HPA 25.1	GSS	ovarian follicle	False	NA	NA	NA	NA
+HPA 25.1	GSR	ovarian follicle	True	1	Approved	Not detected	Not detected
+HPA 25.1	GPX4	ovarian follicle	True	1	Enhanced	Low	Low
+HPA 25.1	GCLC	ovarian stroma	True	1	Approved	Not detected	Not detected
+HPA 25.1	GCLM	ovarian stroma	True	1	Uncertain	Not detected	Not detected
+HPA 25.1	GSS	ovarian stroma	True	1	Enhanced	Not detected	Not detected
+HPA 25.1	GSR	ovarian stroma	True	1	Approved	Medium	Medium
+HPA 25.1	GPX4	ovarian stroma	True	1	Enhanced	Not detected	Not detected
+HPA 25.1	GCLC	uterine glands	True	2	Approved	Low	Medium
+HPA 25.1	GCLM	uterine glands	True	2	Uncertain	Medium	Medium
+HPA 25.1	GSS	uterine glands	True	2	Enhanced	Low	Low
+HPA 25.1	GSR	uterine glands	True	2	Approved	Medium	Medium
+HPA 25.1	GPX4	uterine glands	True	2	Enhanced	Low	Low
+HPA 25.1	GCLC	uterine stroma	True	2	Approved	Not detected	Not detected
+HPA 25.1	GCLM	uterine stroma	True	2	Uncertain	Not detected	Not detected
+HPA 25.1	GSS	uterine stroma	True	2	Enhanced	Not detected	Not detected
+HPA 25.1	GSR	uterine stroma	True	2	Approved	Not detected	Not detected
+HPA 25.1	GPX4	uterine stroma	True	2	Enhanced	Not detected	Not detected

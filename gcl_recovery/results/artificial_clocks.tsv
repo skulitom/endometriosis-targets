@@ -1,0 +1,5 @@
+example	constant_supply	turnover	baseline	at_removal	initial_net_slope	exact_half_time	observed_lower	observed_upper
+reference	1	1	1	0.4	0.6	0.693147181	0.5	1
+lower supply, equal turnover	0.5	1	0.5	0.2	0.3	0.693147181	0.5	1
+lower supply, faster turnover	0.5	2	0.25	0.1	0.3	0.34657359	0.25	0.5
+lower supply, slower turnover	0.5	0.5	1	0.4	0.3	1.38629436	1	1.5

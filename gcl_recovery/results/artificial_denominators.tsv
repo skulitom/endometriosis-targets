@@ -1,0 +1,5 @@
+time	viable_fraction	amount_per_survivor	amount_per_original	fraction_per_survivor	fraction_per_original	relative_to_drifting_reference
+0	1	4	4	0	0	0
+1	0.75	6	4.5	0.333333333	0.0833333333	0.242424242
+2	0.6	8	4.8	0.666666667	0.133333333	0.444444444
+3	0.5	10	5	1	0.166666667	0.615384615

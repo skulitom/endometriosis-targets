@@ -1,0 +1,114 @@
+{
+  "group_note.txt": {
+    "bytes": 240,
+    "group": "main",
+    "role": "Count-group discrepancy. No inferred personal linkage",
+    "sha256": "20132a50a09882cc046a3f82ebcdd6fafa2212863b4930ab87b665f626134ffe",
+    "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/results/qc/data_discrepancy_note.txt"
+  },
+  "gse212787.csv": {
+    "bytes": 4375835,
+    "group": "main",
+    "role": "Bulk RNA counts labeled EC, EU and NC",
+    "sha256": "d96dfa948389ef63e15294a8e8b59cce0a60f13a95bcc5815e201a5509f703c1",
+    "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/data/rna/rna_counts.csv"
+  },
+  "gse212787_groups.csv": {
+    "bytes": 332,
+    "group": "main",
+    "role": "Group labels supplied with the RNA table",
+    "sha256": "3096778390151279a278a2959ba6970675a58e9493a59f5bf0bbb0884e49d1b5",
+    "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/metadata/rna_metadata.csv"
+  },
+  "hpa25.rda": {
+    "bytes": 1647907,
+    "group": "main",
+    "role": "HPAanalyze histology object. Embedded version 25.1",
+    "sha256": "74866c07247c98daae52805d574849d42a0ead36ed303eefabc3c5f3a95e5582",
+    "url": "https://raw.githubusercontent.com/anhtr/HPAanalyze/cfad11eeb6d23d8b315cf36c756e2320503b1563/data/hpa_histology_data.rda"
+  },
+  "hpa_archive.zip": {
+    "bytes": 4651562,
+    "group": "main",
+    "role": "Historical normal tissue immunostaining",
+    "sha256": "66692ab0b0fc3f8acd022cea20eac383ff0520a9d0ef43778cf27eaa2b1f7745",
+    "url": "https://raw.githubusercontent.com/tnieuwe/HPAstainR_dev_paper/93cf6ddc084566eb6816af46874547f4dc81aec0/paper_test/old_files/normal_tissue.tsv.zip"
+  },
+  "hpa_legacy.tsv": {
+    "bytes": 82941549,
+    "group": "main",
+    "role": "Normal tissue immunostaining used by the earlier lesion project",
+    "sha256": "1fa9111070f23290d29a32eaa30695689599b5231e7d0bc935b60a777ad3a1cc",
+    "url": "https://raw.githubusercontent.com/abeot/Adverse-effect-prediction/9d94ab1d262af45c140b3e78d56c587e201a0f2b/data/normal_tissue.tsv"
+  },
+  "pmid21657237.txt": {
+    "bytes": 40820,
+    "group": "main",
+    "role": "Wild-type human GCL biochemistry, manuscript text. No table-derived values",
+    "sha256": "330f4265d36c84b54efbba7e798d6bcb184382b9d6dd0e7ae7096207abb9b6be",
+    "url": "https://raw.githubusercontent.com/monarch-initiative/dismech/084906662ecdef77940151f2c6a743785e4602b1/references_cache/PMID_21657237.md"
+  },
+  "pmid37716594.pdf": {
+    "bytes": 2766336,
+    "group": "main",
+    "role": "Yiew et al. 2023, Figure 4C and article text",
+    "sha256": "94295d1080b98be5fcd4da11dd5fd945105af34ead589a47f6808250b75b1603",
+    "url": "https://raw.githubusercontent.com/Vik-u/BioAgentHub/c1603390ca67b837a9435db9ae91b8504bde8349/data/transaminase/37716594.pdf"
+  },
+  "s4.csv": {
+    "bytes": 1003463,
+    "group": "main",
+    "role": "Secondary transcription of supplementary Table S4",
+    "sha256": "d817f97019d586505addfcce69cd1c8858da617538854283a5c3a4f2aec75066",
+    "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/results/protein/EC_vs_NC_DEPs.csv"
+  },
+  "s4_method.txt": {
+    "bytes": 3792,
+    "group": "main",
+    "role": "Source column mapping and filtering. Read as text only",
+    "sha256": "80efd645e38c590b1ea933491452a9c52a17774c1954ca27f96efc7c13901816",
+    "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/scripts/02_protein_analysis.R"
+  },
+  "s4_note.txt": {
+    "bytes": 568,
+    "group": "main",
+    "role": "Table coverage and sample-level protein limitation",
+    "sha256": "97fdaacef64c58d965462b75256a57a716f00567140f144643e6ffac05aa5724",
+    "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/results/protein/protein_source_note.txt"
+  },
+  "s4_readme.txt": {
+    "bytes": 6377,
+    "group": "main",
+    "role": "Secondary study provenance and table labels",
+    "sha256": "8835a1eb6dc8f80d36d052769048e92e59108feaf6e391bd93e38e6e6eb6eea0",
+    "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/README.md"
+  },
+  "s8.csv": {
+    "bytes": 69641,
+    "group": "main",
+    "role": "Secondary transcription of the restricted Table S8 comparison",
+    "sha256": "d43f1d29370807f5d12542b3d686027dcd81f1f26dc1e81bf8b23e61bc0032c0",
+    "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/results/protein/EC_vs_EU_DEPs.csv"
+  },
+  "storage.csv": {
+    "bytes": 460317,
+    "group": "main",
+    "role": "Nemkov et al. 2022, supplementary relative metabolomics, control series only",
+    "sha256": "4c944318d98432fbec53680b61e8978497b1287889806ec419e7901909fd2c20",
+    "url": "https://raw.githubusercontent.com/akey7/blood-storage-in-silico/7edb81892a4832019d46c9694baddf88b214263b/input/Data%20Sheet%201.CSV"
+  },
+  "storage_ref.txt": {
+    "bytes": 2032,
+    "group": "main",
+    "role": "Study and supplementary data attribution",
+    "sha256": "8927482cb34ad83229ebfcaeeb0fefafd489114778b3b558866d9a3b198d5e7c",
+    "url": "https://raw.githubusercontent.com/akey7/blood-storage-in-silico/7edb81892a4832019d46c9694baddf88b214263b/WORKS_CITED.md"
+  },
+  "storage_units.txt": {
+    "bytes": 47591,
+    "group": "main",
+    "role": "Time index annotation, read as text only",
+    "sha256": "3104c259301160b6ebd365ad55e2ebd71c88ae58848fc4fec95722a54dd7eac2",
+    "url": "https://raw.githubusercontent.com/akey7/blood-storage-in-silico/7edb81892a4832019d46c9694baddf88b214263b/src/AbsoluteQuant.jl"
+  }
+}

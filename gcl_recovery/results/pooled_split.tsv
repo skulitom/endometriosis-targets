@@ -1,0 +1,17 @@
+test	reference	metric	cell	test_cells	reference_cells	C_ratio	M_ratio	relative_M_over_C	lower_C_higher_M
+EcO	Ctrl	detection	Epithelial	30	6560	1.57540826	1.90493657	1.20917011	False
+EcO	Ctrl	detection	Stromal	15288	2445	0.697637787	1.50780245	2.16129698	True
+EcO	Ctrl	mean_expression	Epithelial	30	6560	1.10888025	2.17039825	1.95728822	False
+EcO	Ctrl	mean_expression	Stromal	15288	2445	0.581776732	1.54273275	2.65176083	True
+EcO	EuE	detection	Epithelial	30	7507	1.54084565	1.72199686	1.1175661	False
+EcO	EuE	detection	Stromal	15288	10328	0.366630103	0.527594172	1.43903669	False
+EcO	EuE	mean_expression	Epithelial	30	7507	1.14097474	1.84730011	1.61905435	False
+EcO	EuE	mean_expression	Stromal	15288	10328	0.471317713	0.715661521	1.51842696	False
+EcP	Ctrl	detection	Epithelial	1505	6560	1.05725073	1.37898888	1.30431585	False
+EcP	Ctrl	detection	Stromal	6723	2445	1.28957874	1.66275713	1.28938008	False
+EcP	Ctrl	mean_expression	Epithelial	1505	6560	0.840588125	1.42787847	1.69866601	True
+EcP	Ctrl	mean_expression	Stromal	6723	2445	0.809494455	1.21039836	1.49525219	True
+EcP	EuE	detection	Epithelial	1505	7507	1.03405588	1.24655832	1.20550382	False
+EcP	EuE	detection	Stromal	6723	10328	0.677713269	0.581814266	0.8584962	False
+EcP	EuE	mean_expression	Epithelial	1505	7507	0.864917391	1.21531616	1.40512397	True
+EcP	EuE	mean_expression	Stromal	6723	10328	0.655799819	0.561494225	0.856197591	False

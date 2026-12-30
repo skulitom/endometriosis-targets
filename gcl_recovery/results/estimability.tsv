@@ -1,0 +1,25 @@
+test	reference	outcome	verified_compatible_studies_in_screen	relative_rate	half_return_hours	status
+lesion stroma	unaffected uterine stroma	new synthesis	0	NA	NA	unresolved
+lesion stroma	unaffected uterine stroma	reduced pool return	0	NA	NA	unresolved
+lesion stroma	unaffected uterine stroma	total equivalent return	0	NA	NA	unresolved
+lesion stroma	healthy ovarian stroma	new synthesis	0	NA	NA	unresolved
+lesion stroma	healthy ovarian stroma	reduced pool return	0	NA	NA	unresolved
+lesion stroma	healthy ovarian stroma	total equivalent return	0	NA	NA	unresolved
+lesion stroma	healthy granulosa	new synthesis	0	NA	NA	unresolved
+lesion stroma	healthy granulosa	reduced pool return	0	NA	NA	unresolved
+lesion stroma	healthy granulosa	total equivalent return	0	NA	NA	unresolved
+lesion stroma	oocytes	new synthesis	0	NA	NA	unresolved
+lesion stroma	oocytes	reduced pool return	0	NA	NA	unresolved
+lesion stroma	oocytes	total equivalent return	0	NA	NA	unresolved
+lesion epithelium	unaffected uterine epithelium	new synthesis	0	NA	NA	unresolved
+lesion epithelium	unaffected uterine epithelium	reduced pool return	0	NA	NA	unresolved
+lesion epithelium	unaffected uterine epithelium	total equivalent return	0	NA	NA	unresolved
+lesion epithelium	healthy ovarian stroma	new synthesis	0	NA	NA	unresolved
+lesion epithelium	healthy ovarian stroma	reduced pool return	0	NA	NA	unresolved
+lesion epithelium	healthy ovarian stroma	total equivalent return	0	NA	NA	unresolved
+lesion epithelium	healthy granulosa	new synthesis	0	NA	NA	unresolved
+lesion epithelium	healthy granulosa	reduced pool return	0	NA	NA	unresolved
+lesion epithelium	healthy granulosa	total equivalent return	0	NA	NA	unresolved
+lesion epithelium	oocytes	new synthesis	0	NA	NA	unresolved
+lesion epithelium	oocytes	reduced pool return	0	NA	NA	unresolved
+lesion epithelium	oocytes	total equivalent return	0	NA	NA	unresolved

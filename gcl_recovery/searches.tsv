@@ -1,0 +1,322 @@
+batch	index	method	repository	query	limit	returned
+A	0	code	all	"""glutathione recovery"""	50	19
+A	1	code	all	"""recovery of glutathione"" ""cells"""	50	5
+A	2	code	all	"""GSH recovery"" ""cells"""	50	35
+A	3	code	all	"""GSH resynthesis"""	50	14
+A	4	code	all	"""glutathione resynthesis"""	50	20
+A	5	code	all	"""glutathione replenishment"" ""cells"""	50	27
+A	6	code	all	"""replenishment of glutathione"" ""cells"""	50	20
+A	7	code	all	"""GSH replenishment"" ""cells"""	50	40
+A	8	code	all	"""GSH"" ""washout"" ""glutathione"""	50	50
+A	9	code	all	"""GSH"" ""after removal"" ""depletion"""	50	50
+A	10	code	all	"""GSH recovery"" ""washout"""	50	0
+A	11	code	all	"""glutathione"" ""repletion"" ""synthesis"" human"	50	50
+A	12	code	all	"""GSH restoration"" ""cysteine"""	50	31
+A	13	code	all	"""GSH recovery"" ""ferroptosis"""	50	4
+A	14	code	all	"""GSH synthesis"" ""recovery"" ""endometriosis"""	50	7
+A	15	code	all	"""glutathione turnover"" ""endometriosis"""	50	0
+A	16	code	all	"""GSH"" ""endometriotic"" ""withdrawal"""	50	50
+A	17	code	all	"""glutathione levels"" ""endometriotic cells"""	50	2
+A	18	code	all	"""glutathione"" ""washout"" ""stromal"""	50	50
+A	19	code	all	"""glutathione"" ""endometriotic"" ""recovery"""	50	50
+B	0	repo	all	"""glutathione recovery"" in:readme"	50	1
+B	1	repo	all	"""GSH recovery"" in:readme"	50	1
+B	2	repo	all	"""glutathione"" ""washout"" cells in:readme"	50	10
+B	3	repo	all	"""ferroptosis"" ""washout"" in:readme"	50	2
+B	4	repo	all	"""ferroptosis"" ""rescue"" ""time course"" in:readme"	50	0
+B	5	repo	all	"""glutathione"" ""time course"" ""cells"" in:readme"	50	14
+B	6	repo	all	"""glutathione"" ""time series"" cells in:readme"	50	11
+B	7	repo	all	"""glutathione"" ""time-resolved"" metabolite in:readme"	50	5
+B	8	repo	all	"""GSH"" ""GSSG"" ""time course"" cells in:readme"	50	3
+B	9	repo	all	"""glutathione"" ""repletion"" cell in:readme"	50	2
+B	10	repo	all	"""GCLC"" ""glutathione"" ""recovery"" in:readme"	50	2
+B	11	repo	all	"""glutathione"" ""redox"" ""recovery"" imaging in:readme"	50	9
+B	12	repo	all	"""glutathione"" ""oxidative stress"" metabolomics in:readme"	50	7
+B	13	repo	all	"""GSE31515"" in:readme"	50	0
+B	14	repo	all	"""GSE127918"" in:readme"	50	1
+B	15	repo	all	"""endometriosis"" ""oxidative stress"" ""cells"" in:readme"	50	10
+B	16	repo	all	"""endometrium"" ""withdrawal"" in:readme"	50	50
+B	17	repo	all	"""endometrial"" ""withdrawal"" in:readme"	50	50
+B	18	repo	all	"""granulosa"" ""oxidative stress"" human in:readme"	50	4
+B	19	repo	all	"""ovary"" ""reoxygenation"" in:readme"	50	0
+B	20	repo	all	"""endometriosis"" ""GCLC"" in:readme"	50	0
+B	21	repo	all	"""endometrial"" ""glutathione"" in:readme"	50	6
+C	0	code	all	"""Alteration of Nrf2"" ""endometriosis"""	55	0
+C	1	code	all	"""2017.04.362"" ""endometriosis"""	55	0
+C	2	code	all	"""28457937"" ""GCL"""	55	19
+C	3	code	all	"""GCL"" ""endometriotic lesions"""	55	18
+C	4	code	all	"""ectopic endometriosis"" ""GCL"" ""fibrogenesis"""	55	0
+C	5	code	all	"""endometrioma"" ""glutamate-cysteine ligase"""	55	4
+C	6	code	all	"""endometriosis"" ""gamma-glutamylcysteine"""	55	55
+C	7	code	all	"""endometriotic"" ""gamma-glutamylcysteine"""	55	6
+C	8	code	all	"""endometriotic cells"" ""glutathione"" ""Nrf2"""	55	11
+C	9	code	all	"""glutathione synthesis"" ""endometriomas"""	55	4
+C	10	code	all	"""GSH"" ""endometriotic"" ""GCLM"""	55	5
+C	11	code	all	"""glutathione"" ""endometrial stromal cells"" ""recovery"""	55	55
+C	12	code	all	"""glutathione recovery"" ""ovarian"""	55	1
+C	13	code	all	"""GSH"" ""repletion"" ""granulosa cells"""	55	5
+C	14	code	all	"""GSH recovery"" ""granulosa"""	55	1
+C	15	code	all	"""glutathione"" ""glandular epithelial cells"" ""endometriosis"""	55	20
+C	16	code	all	"""endometriotic epithelial cells"" ""GSH"""	55	5
+C	17	code	all	"""glutathione"" ""endometriotic epithelial"""	55	3
+C	18	code	all	"""GSE31515"""	55	6
+C	19	code	all	"""GSE127918"""	55	25
+C	20	code	all	"""GSE8057"" ""time"""	55	21
+C	21	code	all	"""GSE8057"" ""withdrawal"""	55	0
+C	22	code	all	"""GSE243039"""	55	3
+C	23	code	all	"""GSE286888"""	55	0
+C	24	code	all	"""GSE307510"""	55	5
+D	0	code	all	"""GSH"" ""resynthesis"" ""after"" ""human cells"""	60	26
+D	1	code	all	"""rapid GSH recovery"""	60	0
+D	2	code	all	"""recovery of GSH levels"" ""cells"""	60	1
+D	3	code	all	"""recovered"" ""GSH depletion"" ""GSH levels"" human"	60	28
+D	4	code	all	"""GSH levels recovered"" ""cells"""	60	0
+D	5	code	all	"""GSH levels returned"" ""cells"" after"	60	0
+D	6	code	all	"""GSH levels"" ""washout"" cells"	60	60
+D	7	code	all	"""recovery of GSH"" ""washout"""	60	1
+D	8	code	all	"""glutathione recovery"" ""cells"" depletion"	60	7
+D	9	code	all	"""glutathione"" ""after washout"" GSH"	60	60
+D	10	code	all	"""GSH"" ""after wash-out"" glutathione"	60	3
+D	11	code	all	"""oxidative stress"" ""GSH recovery"" ""cell"""	60	11
+D	12	code	all	"""post-washout"" ""GSH"""	60	38
+D	13	code	all	"""removal"" ""GSH replenishment"""	60	7
+D	14	code	all	"""repletion of GSH"" ""cells"""	60	1
+D	15	code	all	"""glutathione synthesis"" ""after removal"""	60	60
+D	16	code	all	"""GSH"" ""endometriosis"" ""washout"" human"	60	60
+D	17	code	all	"""resynthesis"" ""GSH"" ""human erythrocytes"""	60	3
+D	18	code	all	"""repletion"" ""GSH"" ""human erythrocytes"""	60	6
+D	19	code	all	"""repletion"" ""GSH"" ""endometrial"""	60	60
+D	20	code	all	"""GSH synthesis"" ""13C"" ""metabolites"" ""time"""	60	60
+D	21	code	all	"""GSH"" ""washout"" ""ferroptosis"" cells"	60	60
+D	22	code	all	"""glutathione"" ""re-synthesis"" ""depletion"" cells"	60	54
+D	23	code	all	"""GSH"" ""repletion"" ovarian ""BSO"""	60	60
+E	0	repo	all	"""GSH"" ""redox"" glutathione imaging in:readme"	60	6
+E	1	repo	all	"""Grx1"" ""GSH"" in:readme"	60	2
+E	2	repo	all	"""GSH"" ""sensor"" ""recovery"" glutathione in:readme"	60	3
+E	3	repo	all	"""roGFP"" ""recovery"" in:readme"	60	1
+E	4	repo	all	"""glutathione sensor"" in:readme"	60	1
+E	5	repo	all	"""glutathione"" ""kinetics"" ""cells"" in:readme"	60	34
+E	6	repo	all	"""GSH"" ""13C"" glutathione human in:readme"	60	0
+E	7	repo	all	"""glutathione"" ""tracing"" metabolomics ""cells"" in:readme"	60	6
+E	8	repo	all	"""glutathione synthesis"" human cells in:readme"	60	15
+E	9	repo	all	"""glutathione"" ""ferroptosis"" ""times"" in:readme"	60	10
+E	10	repo	all	"""glutathione"" ""ferroptosis"" ""metabolomics"" in:readme"	60	2
+E	11	repo	all	"""glutathione"" ""time-course"" human in:readme"	60	12
+E	12	repo	all	"""glutathione"" ""time points"" ""metabolomics"" in:readme"	60	3
+E	13	repo	all	"metabolomics ""reoxygenation"" human in:readme"	60	0
+E	14	repo	all	"metabolomics glutathione ""hypoxia"" human in:readme"	60	4
+E	15	repo	all	"""isotope tracing"" ""glutathione"" in:readme"	60	3
+E	16	repo	all	"""GSH"" ""timecourse"" in:readme"	60	0
+E	17	repo	all	"""GSSG"" ""timecourse"" in:readme"	60	0
+E	18	repo	all	"""GSH"" ""oxidation"" ""recovery"" in:readme"	60	16
+E	19	repo	all	"""GSH synthesis"" ""cells"" in:readme"	60	9
+E	20	repo	all	"""GCLC"" ""GSH"" ""proteomics"" in:readme"	60	0
+E	21	repo	all	"""metabolomics"" ""oxidative stress"" ""time-course"" in:readme"	60	5
+E	22	repo	all	"""GSH depletion"" in:readme"	60	20
+E	23	repo	all	"""glutathione depletion"" in:readme"	60	36
+E	24	repo	all	"""reoxygenation"" ""endometriosis"" in:readme"	60	0
+E	25	repo	all	"""decidualization"" ""withdrawal"" in:readme"	60	0
+E	26	repo	all	"""decidualisation"" in:readme"	60	2
+E	27	repo	all	"""progesterone withdrawal"" in:readme"	60	4
+F	0	code	rmaitra/endometriosis-researcher	"""glutathione"""	100	100
+F	1	code	rmaitra/endometriosis-researcher	"""GSH"""	100	48
+F	2	code	rmaitra/endometriosis-researcher	"""GCLM"""	100	4
+F	3	code	rmaitra/endometriosis-researcher	"""GCLC"""	100	6
+F	4	code	rmaitra/endometriosis-researcher	"""glutamate-cysteine"""	100	0
+F	5	code	rmaitra/endometriosis-researcher	"""cysteine ligase"""	100	0
+F	6	code	rmaitra/endometriosis-researcher	"""ferroptosis"""	100	100
+F	7	code	rmaitra/endometriosis-researcher	"""washout"""	100	1
+F	8	code	rmaitra/endometriosis-researcher	"""replenishment"""	100	1
+F	9	code	rmaitra/endometriosis-researcher	"""isotope"" ""endometrial"""	100	0
+F	10	code	rmaitra/endometriosis-researcher	"""oxidative"" ""recovery"""	100	11
+F	11	code	rmaitra/endometriosis-researcher	"""redox"" ""recovery"""	100	0
+F	12	code	rmaitra/endometriosis-researcher	"""reoxygenation"""	100	4
+F	13	code	rmaitra/endometriosis-researcher	"""synthesis"" ""Nrf2"""	100	31
+G	0	code	OpenEvalProject/evals	"""GSH"" ""glutathione"" ""washout"""	60	14
+G	1	code	OpenEvalProject/evals	"""GSH"" ""wash-out"""	60	8
+G	2	code	OpenEvalProject/evals	"""after removal"" ""glutathione"""	60	54
+G	3	code	OpenEvalProject/evals	"""washout"" ""glutathione"""	60	38
+G	4	code	OpenEvalProject/evals	"""BSO"" ""recovery"" ""glutathione"""	60	60
+G	5	code	OpenEvalProject/evals	"""diamide"" ""recovery"" ""GSH"""	60	18
+G	6	code	OpenEvalProject/evals	"""glutathione"" ""isotopologue"""	60	31
+G	7	code	OpenEvalProject/evals	"""glutathione synthesis"" ""time"""	60	60
+G	8	code	OpenEvalProject/evals	"""GSH"" ""recovered"" ""glutathione"""	60	60
+G	9	code	OpenEvalProject/evals	"""GSH"" ""resynthesis"""	60	2
+G	10	code	OpenEvalProject/evals	"""glutathione"" ""withdrawal"" ""oxidative stress"""	60	28
+G	11	code	OpenEvalProject/evals	"""glutathione"" ""endometriosis"""	60	0
+G	12	code	OpenEvalProject/evals	"""glutathione"" ""endometrial"""	60	16
+G	13	code	OpenEvalProject/evals	"""glutathione"" ""granulosa"""	60	4
+G	14	code	OpenEvalProject/evals	"""GSH"" ""after refeeding"""	60	1
+G	15	code	OpenEvalProject/evals	"""GSH"" ""reoxygenation"" ""human"""	60	3
+H	0	repo	all	"""normal_tissue"" ""HPA"" in:readme"	65	65
+H	1	repo	all	"""normal_tissue.tsv"" ""proteinatlas"" in:readme"	65	7
+H	2	repo	all	"""HPA"" ""normal_tissue.tsv.zip"" in:readme"	65	5
+H	3	repo	all	"""HPA histology"" tissue expression in:readme"	65	0
+H	4	repo	all	"""endometrium"" ""proteinatlas"" in:readme"	65	8
+H	5	repo	all	"""GCLC"" ""cell type"" ""ovary"" in:readme"	65	1
+H	6	repo	all	"""endometriosis"" ""metabolomics"" in:readme"	65	9
+H	7	repo	all	"""endometrial"" ""metabolomics"" time-course in:readme"	65	53
+H	8	repo	all	"""follicular fluid"" ""metabolomics"" in:readme"	65	4
+H	9	repo	all	"""GSH"" ""oocyte"" in:readme"	65	2
+H	10	repo	all	"""human"" ""granulosa"" ""proteomics"" in:readme"	65	18
+H	11	repo	all	"""follicular"" ""GSH"" in:readme"	65	1
+H	12	repo	all	"""endometriosis"" ""proteomics"" in:readme"	65	44
+H	13	repo	all	"""endometrioma"" ""expression"" in:readme"	65	17
+H	14	repo	all	"""endometriotic"" ""stromal"" in:readme"	65	3
+H	15	repo	all	"""endometriotic"" epithelial in:readme"	65	1
+H	16	repo	all	"""ferroptosis"" endometriosis in:readme"	65	10
+I	0	code	all	"""GSE212787"""	45	21
+I	1	code	all	"""PXD036497"""	45	0
+I	2	code	all	"""12967_2024_5245"""	45	0
+I	3	code	all	"""ubiquitination"" ""endometriosis"" ""fibrosis"" multi-omics"	45	45
+I	4	code	all	"""05245"" ""endometriosis"" ""12967"""	45	45
+I	5	code	all	"""endo"" ""EC1S"" ""EU1S"""	45	45
+I	6	code	all	"""P48506"" ""endometriosis"" ""GCLC"""	45	0
+I	7	code	all	"""P48507"" ""endometriosis"" ""GCLM"""	45	0
+I	8	code	all	"""1.797255902"" ""GCLC"""	45	0
+I	9	code	all	"""0.937026364"" ""GCLM"""	45	0
+I	10	code	all	"""Marcellin"" ""GCL"" ""endometriosis"""	45	45
+I	11	code	all	"""Alteration"" ""Nrf2"" ""GCL"" endometriotic fibrosis"	45	2
+I	12	code	all	"""glutamate-cysteine ligase"" ""ectopic endometrium"""	45	0
+I	13	code	all	"""glutamate-cysteine ligase"" ""endometrioma"""	45	4
+I	14	code	all	"""glutamylcysteine synthetase"" ""endometriosis"""	45	45
+I	15	code	all	"""GCLM"" ""endometriotic lesions"""	45	1
+I	16	code	all	"""GCLC"" ""endometriotic lesions"""	45	3
+I	17	code	all	"""GCLM"" endometriomas stromal"	45	3
+J	0	code	all	"""s12967-024-05245"""	38	0
+J	1	code	all	"""ubiquitination in endometriosis fibrosis"""	38	4
+J	2	code	all	"""ubiquitination in endometriosis"""	38	4
+J	3	code	all	"""ubiquitination"" ""endometriosis-associated fibrosis"""	38	0
+J	4	code	all	"""omics"" ""endometriosis fibrosis"" ""proteome"""	38	4
+J	5	code	all	"""GSE212787"" ""endometriosis"" ""samples"""	38	5
+J	6	code	all	"""role of ubiquitination in endometriosis"""	38	4
+J	7	code	all	"""Marcellin"" ""GCL"" ""Nrf2"" oxidative endometriotic"	38	0
+J	8	code	all	"""37716594"" ""Hepatic pyruvate"""	38	4
+J	9	code	all	"""GCLC"" ""eutopic"" ""endometrium"""	38	8
+J	10	code	all	"""glutamate cysteine ligase"" ""endometriotic"""	38	0
+J	11	code	all	"""ligase"" ""epithelial endometriotic"" glutathione"	38	0
+J	12	code	all	"""guanosine"" ""endometriotic cells"" ""GSH"""	38	6
+J	13	code	all	"""GSE212787"" ""GSE"" ""count"""	38	5
+K	0	repo	all	"""glutathione"" ""kinetics"" ""erythrocytes"" in:readme"	52	3
+K	1	repo	all	"""glutathione"" ""blood"" ""kinetic"" GSH in:readme"	52	1
+K	2	repo	all	"""red blood cells"" ""metabolomics"" in:readme"	52	41
+K	3	repo	all	"G6PD ""recovery"" erythrocyte GSH in:readme"	52	0
+K	4	repo	all	"""glutathione"" ""diamide"" in:readme"	52	0
+K	5	repo	all	"""glutathione"" ""reoxygenation"" cells in:readme"	52	0
+K	6	repo	all	"""buthionine"" ""glutathione"" in:readme"	52	0
+K	7	repo	all	"""roGFP"" dynamics sensor in:readme"	52	0
+K	8	repo	all	"""glutathione"" ""biosensor"" cells redox in:readme"	52	4
+K	9	repo	all	"""GSH"" ""sensor"" cell imaging glutathione in:readme"	52	3
+K	10	repo	all	"""glutathione"" biosynthesis ""13C"" in:readme"	52	1
+K	11	repo	all	"""GSSG"" glutathione modeling in:readme"	52	13
+K	12	repo	all	"""glutathione"" ""stable isotope"" human in:readme"	52	1
+K	13	repo	all	"""GSH"" ""pulse"" ""human"" metabolomics in:readme"	52	11
+K	14	repo	all	"""isotope"" ""cysteine"" metabolomics human in:readme"	52	20
+K	15	repo	all	"""human cells"" ""dynamic"" ""13C"" metabolomics in:readme"	52	1
+K	16	repo	all	"""13c"" ""redox"" ""flux analysis"" glutathione in:readme"	52	0
+K	17	repo	all	"""cysteine starvation"" cells in:readme"	52	0
+K	18	repo	all	"""cystine deprivation"" cells in:readme"	52	2
+K	19	repo	all	"""cysteine deprivation"" cells in:readme"	52	0
+K	20	repo	all	"""GCLC"" ferroptosis in:readme"	52	7
+K	21	repo	all	"redox ""recovery"" cysteine cells metabolomics in:readme"	52	2
+K	22	repo	all	"""GSH"" ""refeeding"" metabolomics in:readme"	52	0
+K	23	repo	all	"""glutathione"" ""oxygen"" ""time"" ""metabolomics"" cells in:readme"	52	41
+L	0	code	all	"""removal of BSO"""	60	4
+L	1	code	all	"""after BSO removal"""	60	0
+L	2	code	all	"""washout of BSO"""	60	0
+L	3	code	all	"""washout of erastin"""	60	0
+L	4	code	all	"""after erastin removal"""	60	0
+L	5	code	all	"""erastin washout"""	60	0
+L	6	code	all	"""after removal of erastin"""	60	0
+L	7	code	all	"""GSH recovery"" depletion ""human"""	60	28
+L	8	code	all	"""GSH resynthesis"" human cells"	60	6
+L	9	code	all	"""glutathione re-synthesis"" cells"	60	3
+L	10	code	all	"""glutathione repletion"" cells BSO"	60	35
+L	11	code	all	"""GSH repletion"" cells depletion BSO"	60	17
+L	12	code	all	"""GSH regeneration"" ""human"" diamide"	60	15
+L	13	code	all	"""GSH restoration"" ""human"" BSO"	60	25
+L	14	code	all	"""glutathione recovery"" ""human"" depletion"	60	7
+L	15	code	all	"""glutathione levels"" ""after removal of"" BSO"	60	31
+L	16	code	all	"""glutathione"" ""washing out"" BSO"	60	60
+L	17	code	all	"""glutathione"" ""washout"" ""diamide"""	60	60
+L	18	code	all	"""GSH"" ""diamide washout"""	60	0
+L	19	code	all	"""cellular GSH"" ""washed"" BSO resynthesis"	60	1
+L	20	code	all	"""glutathione turnover"" ""human"" depletion"	60	26
+L	21	code	all	"""glutathione synthesis rate"" ""after"" human"	60	22
+L	22	code	all	"""glutathione re-synthesis"" ""human"""	60	3
+L	23	code	all	"""glutathione synthesis"" ""after washout"""	60	60
+L	24	code	all	"""recovery of intracellular glutathione"""	60	1
+L	25	code	all	"""recovery of intracellular GSH"""	60	2
+M	0	code	all	"""10.3389/fphys.2022.833242"""	44	1
+M	1	code	all	"""High-Throughput Metabolomics Platform for the Rapid"""	44	4
+M	2	code	all	"""833242"" ""Nemkov"" ""Blood"""	44	5
+M	3	code	all	"""glutathione"" ""rejuvenation"" ""blood storage"""	44	7
+M	4	code	all	"""erythrocytes"" ""glutathione synthesis"" ""storage"" isotope"	44	13
+M	5	code	all	"""glutathione"" ""endometriosis"" ""wash-out"" ""recovery"""	44	12
+M	6	code	all	"""GSH"" ""endometriotic"" ""time course"" oxidative"	44	5
+M	7	code	all	"""glutathione"" ""granulosa"" ""recovery"" ""GSH"" human"	44	44
+M	8	code	all	"""GSH"" ""human oocytes"" ""warming"" glutathione"	44	3
+M	9	code	all	"""glutathione"" ""recovery"" ""human oocytes"" mature"	44	26
+M	10	code	all	"""glutathione"" ""human granulosa cells"" ""recovery"""	44	44
+M	11	code	all	"""glutathione levels"" ""endometriotic"" ""stromal"" ""cells"""	44	3
+M	12	code	all	"""glutathione"" ""ovarian tissue"" ""vitrification"" human"	44	14
+M	13	code	all	"""gclc"" ""human granulosa cells"" glutathione"	44	4
+M	14	code	all	"""glutathione"" ""endometriotic cells"" ""ectopic"" ""GSH"""	44	7
+M	15	code	all	"""glutathione"" ""human endometrial stromal cells"" ""glutathione content"""	44	3
+M	16	code	all	"""glutathione content"" ""endometriotic"" GSH"	44	1
+N	0	code	all	"""GCLC"" ""GCLM"" activity glutathione kinetics human"	47	47
+N	1	code	all	"""GCLC"" ""GCLM"" ""holoenzyme"" activity ""GSH"" human"	47	32
+N	2	code	all	"""GCLC"" ""GCLM"" ""glutathione synthesis"" ""activity"" human cells"	47	47
+N	3	code	all	"""GCLM"" ""GCLC"" ""feedback inhibition"" human glutathione"	47	44
+N	4	code	all	"""GCLM"" ""GCLC"" rate limiting ""holoenzyme"""	47	39
+N	5	code	all	"""GCLC"" ""GCLM"" ""recovery"" ""human cells"""	47	14
+N	6	code	all	"""GSH"" ""gamma-glutamylcysteine"" synthesis ""turnover"" ""human"""	47	47
+N	7	code	all	"""gamma-glutamylcysteine"" ""BSO"" ""recovery"" ""GSH"""	47	47
+N	8	code	all	"""BSO"" ""irreversible"" ""recovery"" ""GCL"" human"	47	47
+N	9	code	all	"""GSH"" ""glutathione depletion"" ""GCL activity"" ""recovery"""	47	1
+N	10	code	all	"""GSH"" ""glutathione synthesis"" ""washout"" depletion ""buthionine"""	47	6
+N	11	code	all	"""Nrf2"" ""endometriotic cells"" ""GCL"""	47	1
+N	12	code	all	"""antioxidant response"" ""Marcellin"" ""endometriosis"" Nrf2 lesions"	47	0
+N	13	code	all	"""GSH"" ""endometrial stromal"" ""replenish"""	47	19
+N	14	code	all	"""GSH"" ""endometriosis"" ""lactylation"" ""ferroptosis"""	47	31
+N	15	code	all	"""12376633"" ""ferroptosis"""	47	2
+N	16	code	all	"""lactylation"" ""endometriotic stromal cells"" ferroptosis ""GSH"""	47	1
+O	0	code	all	"""glutathione"" ""endometriosis"" ""recovery"" ""lesion"" ""oxidative"""	44	44
+O	1	code	all	"""glutathione"" ""human endometriotic"" ""GSH"" levels"	44	11
+O	2	code	all	"""endometriotic cells"" ""glutathione"" Ngo"	44	9
+O	3	code	all	"""glutathione"" ""endometriotic cells"" Marcellin"	44	0
+O	4	code	all	"""Alteration of Nrf2 and Glutamate"""	44	0
+O	5	code	all	"""10.1016/j.freeradbiomed.2017.04.362"""	44	0
+O	6	code	all	"""GCL"" ""ectopic endometria"""	44	44
+O	7	code	all	"""GSH"" ""human endometriotic stromal cells"" metabolism"	44	2
+O	8	code	all	"""Nrf2"" ""endometriotic lesions"" ""fibrogenesis"""	44	3
+O	9	code	all	"""endometriotic stromal cells"" ""glutathione"" Nrf2"	44	5
+O	10	code	all	"""GSH"" ""ectopic endometrial stromal cells"" ferroptosis"	44	12
+O	11	code	all	"""endometriosis"" ""GSH"" ""resynthesis"""	44	44
+O	12	code	all	"""glutathione recovery"" ""endometrium"""	44	0
+O	13	code	all	"""glutathione"" ""endometriosis"" ""washout period"" ""cells"""	44	27
+O	14	code	all	"""glutathione"" ""recovery"" ""endometriosis"" ""endometrial epithelial cells"""	44	3
+O	15	code	all	"""endometriosis"" ""withdrawal"" ""hormonal"" ""GSH"""	44	44
+O	16	code	all	"""human endometrial"" ""glutathione levels"" ""hormone"""	44	10
+O	17	code	all	"""GSH"" ""granulosa"" ""cisplatin"" recovery Pan"	44	44
+O	18	code	all	"""GSH recovery"" ""reproductive"" ovary"	44	0
+O	19	code	all	"""ferroptosis"" ""glutathione"" endometriosis ""granulosa cells"""	44	44
+O	20	code	all	"""glutathione concentration"" ""endometriotic"" cells"	44	0
+O	21	code	all	"""GSH"" ""endometriosis"" ""uterine"" ""washout"""	44	44
+P	0	code	all	"""GCLC"" ""GCLM"" ""Vmax"" human"	52	52
+P	1	code	all	"""GCLC"" ""GCLM"" ""Vmax"" ""holoenzyme"""	52	20
+P	2	code	all	"""GCLC"" ""GCLM"" ""Kcat"" glutathione human catalytic"	52	6
+P	3	code	all	"""GCLM"" ""fold"" ""increased"" ""Vmax"" glutathione"	52	14
+P	4	code	all	"""GCLM"" ""increases"" ""Vmax"" glutathione activity"	52	12
+P	5	code	all	"""GCLM"" increases catalytic efficiency ""glutathione"""	52	52
+P	6	code	all	"""21657237"" ""Glutamate cysteine ligase"""	52	7
+P	7	code	all	"""bi200708w"""	52	1
+P	8	code	all	"""GCLC"" ""GCLM"" ""specific activity"" glutathione wild type"	52	13
+P	9	code	all	"""Gclm"" ""Gclc"" ""fold increase"" binding catalytic activity"	52	49
+P	10	code	all	"""human GCLC"" ""heterodimer"" ATP activity"	52	6
+P	11	code	all	"""GCLC"" GCLM ""fold"" ""holoenzyme"" human activation"	52	38
+P	12	code	all	"""GCL holoenzyme"" ""glutathione"" human fold"	52	6
+P	13	code	all	"""GCL activity"" ""GCLC"" ""GCLM"" ""fold"" ""human cells"""	52	1
+P	14	code	all	"""GCLM"" ""GCLC"" ""molar ratio"""	52	6
+P	15	code	all	"""GCLC"" ""GCLM"" saturation hepatic glutathione human"	52	28
+P	16	code	all	"""GCL modifier"" ""increases"" affinity rates ""GCLC"""	52	1

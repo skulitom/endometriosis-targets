@@ -1,0 +1,28 @@
+{
+  "BH_max_difference": 5.551115123125783e-16,
+  "RNA_features": 61668,
+  "RNA_vs_table_same_sign": 6399,
+  "RNA_vs_table_spearman": 0.8126088900888806,
+  "S8_GCL_subunits": 0,
+  "S8_rows": 517,
+  "label_basis": "supplied sample columns, no inferred pairing or phase",
+  "lowest_raw_GCL": 99,
+  "one_to_one_rows": 7965,
+  "p_values": "secondary table, no re-estimation from protein intensities",
+  "positive_count_genes": 20213,
+  "protein_rows": 7979,
+  "sample_level_protein": false,
+  "suffix_by_tissue": {
+    "P": {
+      "EC": 6,
+      "EU": 4,
+      "NC": 5
+    },
+    "S": {
+      "EC": 1,
+      "EU": 3,
+      "NC": 1
+    }
+  },
+  "unavailable": "Original workbook and per-person abundance data not verified here."
+}

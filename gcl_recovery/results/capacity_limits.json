@@ -1,0 +1,14 @@
+{
+  "activity_boost_measured": null,
+  "catalytic_fold": 0.2877213329427974,
+  "complete_binding_reference_M_over_C_at_peak": 0.15027925081750718,
+  "fraction_bound_measured": null,
+  "homogeneous_concentration_folds_assumed_for_arithmetic_only": true,
+  "lesion_flux_ratio": null,
+  "minimal_boost_for_possible_match_under_complete_binding": 6.182391419302711,
+  "modifier_fold": 1.9145779033207593,
+  "necessary_activity_per_C_fold_to_match": 3.475585177407796,
+  "recovery_time": null,
+  "source": "secondary EC/NC protein contrast, Table S4, whole tissue",
+  "strict_bound_for_reference_fraction_at_finite_boost": 0.2877213329427974
+}
