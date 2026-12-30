@@ -1,0 +1,5 @@
+tissue	people_with_either_class	people_with_both	stromal_cells	epithelial_cells	pooled_epithelial_percent	equal_donor_epithelial_percent	equal_donor_both_classes_only_percent
+EcP	8	7	6723	1505	18.2912008	23.2750031	26.6000035
+EcO	4	3	15288	30	0.195848022	0.479852467	0.63980329
+Ctrl	3	3	2445	6560	72.8484175	73.9885398	73.9885398
+EuE	9	9	10328	7507	42.0913933	46.0113156	46.0113156

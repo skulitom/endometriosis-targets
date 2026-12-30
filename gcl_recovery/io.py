@@ -26,7 +26,8 @@ CORE_KEYS = tuple(SNAP)
 POOL_PINS = json.loads((HERE / "pool_sources.json").read_text())
 CONTEXT_PINS = json.loads((HERE / "context_sources.json").read_text())
 EPITHELIAL_PINS = json.loads((HERE / "epithelial_sources.json").read_text())
-for pins in (POOL_PINS, CONTEXT_PINS, EPITHELIAL_PINS):
+DONOR_PINS = json.loads((HERE / "donor_sources.json").read_text())
+for pins in (POOL_PINS, CONTEXT_PINS, EPITHELIAL_PINS, DONOR_PINS):
     if SNAP.keys() & pins["added"].keys():
         raise ValueError("Duplicate input key")
     SNAP.update(pins["added"])
@@ -70,6 +71,7 @@ def source(key):
             "pool": "gcl_recovery.pool_check",
             "context": "gcl_recovery.context_check",
             "epithelium": "gcl_recovery.epithelium",
+            "donor": "gcl_recovery.donor_check",
         }.get(d.get("group"), "gcl_recovery")
         raise FileNotFoundError(f"Missing {key}. Use python -m {module} --fetch")
     prior.check(p, d)

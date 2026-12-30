@@ -1,0 +1,721 @@
+test	reference	gene	matching	selection	width	max_log2_distance	reference_matches	points_including_target	points_without_any_strictly_lower_in_both	available	below_stroma	below_epithelium	below_both	below_exactly_one	below_neither	ties_either	percent_below_both
+EcP	Ctrl	GCLC	reference	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	Ctrl	GCLC	reference	window	0.25	0.25	39	40	2	39	0	1	0	1	38	0	0
+EcP	Ctrl	GCLC	reference	window	0.5	0.5	284	285	8	284	2	9	0	11	273	0	0
+EcP	Ctrl	GCLC	reference	nearest	50	0.282399731	53	54	2	53	0	1	0	1	52	0	0
+EcP	Ctrl	GCLC	reference	nearest	200	0.433893176	200	201	6	200	1	6	0	7	193	0	0
+EcP	Ctrl	GCLC	reference	nearest	500	0.613276782	500	501	9	500	6	22	0	28	472	0	0
+EcP	Ctrl	GCLC	reference quotient	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	Ctrl	GCLC	reference quotient	window	0.25	0.25	67	68	3	67	1	2	0	3	64	0	0
+EcP	Ctrl	GCLC	reference quotient	window	0.5	0.5	544	545	8	544	4	15	0	19	525	0	0
+EcP	Ctrl	GCLC	reference quotient	nearest	50	0.236760712	50	51	2	50	0	1	0	1	49	0	0
+EcP	Ctrl	GCLC	reference quotient	nearest	200	0.345135486	204	205	7	204	2	5	0	7	197	0	0
+EcP	Ctrl	GCLC	reference quotient	nearest	500	0.486535953	501	502	8	501	4	14	0	18	483	0	0
+EcP	Ctrl	GCLC	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	Ctrl	GCLC	also detection change	window	0.25	0.25	10	11	1	10	0	0	0	0	10	0	0
+EcP	Ctrl	GCLC	also detection change	window	0.5	0.5	173	174	4	173	1	2	0	3	170	0	0
+EcP	Ctrl	GCLC	also detection change	nearest	50	0.357361788	53	54	1	53	0	0	0	0	53	0	0
+EcP	Ctrl	GCLC	also detection change	nearest	200	0.524104153	200	201	6	200	3	3	0	6	194	0	0
+EcP	Ctrl	GCLC	also detection change	nearest	500	0.668180955	500	501	7	500	3	16	0	19	481	0	0
+EcP	Ctrl	GCLM	reference	window	0.1	0.1	7	8	2	7	6	5	4	3	0	0	57.1428571
+EcP	Ctrl	GCLM	reference	window	0.25	0.25	77	78	6	77	56	70	51	24	2	0	66.2337662
+EcP	Ctrl	GCLM	reference	window	0.5	0.5	410	411	5	410	322	383	304	97	9	0	74.1463415
+EcP	Ctrl	GCLM	reference	nearest	50	0.209535524	50	51	5	50	36	44	32	16	2	0	64
+EcP	Ctrl	GCLM	reference	nearest	200	0.358705361	200	201	4	200	152	188	143	54	3	0	71.5
+EcP	Ctrl	GCLM	reference	nearest	500	0.543431172	500	501	6	500	391	468	371	117	12	0	74.2
+EcP	Ctrl	GCLM	reference quotient	window	0.1	0.1	10	11	1	10	7	8	5	5	0	0	50
+EcP	Ctrl	GCLM	reference quotient	window	0.25	0.25	169	170	7	169	128	158	120	46	3	0	71.0059172
+EcP	Ctrl	GCLM	reference quotient	window	0.5	0.5	727	728	6	727	577	687	552	160	15	0	75.9284732
+EcP	Ctrl	GCLM	reference quotient	nearest	50	0.159780444	51	52	2	51	37	47	34	16	1	0	66.6666667
+EcP	Ctrl	GCLM	reference quotient	nearest	200	0.271673324	200	201	6	200	154	187	144	53	3	0	72
+EcP	Ctrl	GCLM	reference quotient	nearest	500	0.419232988	500	501	5	500	402	473	383	109	8	0	76.6
+EcP	Ctrl	GCLM	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	Ctrl	GCLM	also detection change	window	0.25	0.25	8	9	2	8	7	4	4	3	1	0	50
+EcP	Ctrl	GCLM	also detection change	window	0.5	0.5	238	239	7	238	188	216	171	62	5	0	71.8487395
+EcP	Ctrl	GCLM	also detection change	nearest	50	0.35917091	50	51	6	50	39	42	32	17	1	0	64
+EcP	Ctrl	GCLM	also detection change	nearest	200	0.478336969	200	201	6	200	153	182	138	59	3	0	69
+EcP	Ctrl	GCLM	also detection change	nearest	500	0.603246948	500	501	9	500	395	468	372	119	9	0	74.4
+EcP	Ctrl	GSS	reference	window	0.1	0.1	8	9	4	8	7	6	5	3	0	0	62.5
+EcP	Ctrl	GSS	reference	window	0.25	0.25	122	123	6	122	95	105	82	36	4	0	67.2131148
+EcP	Ctrl	GSS	reference	window	0.5	0.5	571	572	5	571	456	507	409	145	17	0	71.6287215
+EcP	Ctrl	GSS	reference	nearest	50	0.175861565	50	51	8	50	45	41	37	12	1	0	74
+EcP	Ctrl	GSS	reference	nearest	200	0.314704155	200	201	7	200	156	173	139	51	10	0	69.5
+EcP	Ctrl	GSS	reference	nearest	500	0.470147526	500	501	5	500	398	443	355	131	14	0	71
+EcP	Ctrl	GSS	reference quotient	window	0.1	0.1	15	16	2	15	13	11	10	4	1	0	66.6666667
+EcP	Ctrl	GSS	reference quotient	window	0.25	0.25	190	191	4	190	147	164	128	55	7	0	67.3684211
+EcP	Ctrl	GSS	reference quotient	window	0.5	0.5	844	845	6	844	667	747	599	216	29	0	70.971564
+EcP	Ctrl	GSS	reference quotient	nearest	50	0.144006645	50	51	5	50	43	40	35	13	2	0	70
+EcP	Ctrl	GSS	reference quotient	nearest	200	0.255914994	204	205	4	204	159	176	138	59	7	0	67.6470588
+EcP	Ctrl	GSS	reference quotient	nearest	500	0.397706962	500	501	5	500	395	436	351	129	20	0	70.2
+EcP	Ctrl	GSS	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	Ctrl	GSS	also detection change	window	0.25	0.25	3	4	2	3	0	3	0	3	0	0	0
+EcP	Ctrl	GSS	also detection change	window	0.5	0.5	96	97	5	96	53	82	48	39	9	0	50
+EcP	Ctrl	GSS	also detection change	nearest	50	0.43937317	50	51	3	50	24	39	21	21	8	0	42
+EcP	Ctrl	GSS	also detection change	nearest	200	0.603109847	200	201	5	200	118	172	105	80	15	0	52.5
+EcP	Ctrl	GSS	also detection change	nearest	500	0.746350396	500	501	7	500	332	431	294	175	31	0	58.8
+EcP	Ctrl	GSR	reference	window	0.1	0.1	2	3	1	2	1	2	1	1	0	0	50
+EcP	Ctrl	GSR	reference	window	0.25	0.25	24	25	3	24	6	17	5	13	6	0	20.8333333
+EcP	Ctrl	GSR	reference	window	0.5	0.5	134	135	5	134	29	100	24	81	29	0	17.9104478
+EcP	Ctrl	GSR	reference	nearest	50	0.323616741	50	51	4	50	13	38	12	27	11	0	24
+EcP	Ctrl	GSR	reference	nearest	200	0.598485082	200	201	5	200	43	152	34	127	39	0	17
+EcP	Ctrl	GSR	reference	nearest	500	0.828665428	501	502	5	501	110	403	95	323	83	0	18.9620758
+EcP	Ctrl	GSR	reference quotient	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EcP	Ctrl	GSR	reference quotient	window	0.25	0.25	49	50	3	49	12	38	11	28	10	0	22.4489796
+EcP	Ctrl	GSR	reference quotient	window	0.5	0.5	224	225	5	224	54	170	42	140	42	0	18.75
+EcP	Ctrl	GSR	reference quotient	nearest	50	0.254045623	52	53	3	52	13	39	12	28	12	0	23.0769231
+EcP	Ctrl	GSR	reference quotient	nearest	200	0.471756453	200	201	5	200	47	149	37	122	41	0	18.5
+EcP	Ctrl	GSR	reference quotient	nearest	500	0.667702932	504	505	5	504	131	400	110	311	83	0	21.8253968
+EcP	Ctrl	GSR	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	Ctrl	GSR	also detection change	window	0.25	0.25	7	8	4	7	0	3	0	3	4	0	0
+EcP	Ctrl	GSR	also detection change	window	0.5	0.5	78	79	4	78	14	59	11	51	16	0	14.1025641
+EcP	Ctrl	GSR	also detection change	nearest	50	0.437405312	50	51	4	50	7	38	6	33	11	0	12
+EcP	Ctrl	GSR	also detection change	nearest	200	0.666012548	200	201	5	200	42	151	34	125	41	0	17
+EcP	Ctrl	GSR	also detection change	nearest	500	0.868141888	500	501	7	500	114	407	98	325	77	0	19.6
+EcP	Ctrl	GPX4	reference	window	0.1	0.1	4	5	1	4	0	0	0	0	4	0	0
+EcP	Ctrl	GPX4	reference	window	0.25	0.25	24	25	2	24	0	2	0	2	22	0	0
+EcP	Ctrl	GPX4	reference	window	0.5	0.5	88	89	1	88	2	4	1	4	83	0	1.13636364
+EcP	Ctrl	GPX4	reference	nearest	50	0.381115252	50	51	1	50	1	3	1	2	47	0	2
+EcP	Ctrl	GPX4	reference	nearest	200	0.797862912	200	201	1	200	8	8	3	10	187	0	1.5
+EcP	Ctrl	GPX4	reference	nearest	500	1.32074063	500	501	2	500	49	13	3	56	441	0	0.6
+EcP	Ctrl	GPX4	reference quotient	window	0.1	0.1	5	6	1	5	0	0	0	0	5	0	0
+EcP	Ctrl	GPX4	reference quotient	window	0.25	0.25	29	30	2	29	0	2	0	2	27	0	0
+EcP	Ctrl	GPX4	reference quotient	window	0.5	0.5	121	122	1	121	4	5	1	7	113	0	0.826446281
+EcP	Ctrl	GPX4	reference quotient	nearest	50	0.312429336	50	51	1	50	2	3	1	3	46	0	2
+EcP	Ctrl	GPX4	reference quotient	nearest	200	0.635505061	200	201	1	200	13	10	3	17	180	0	1.5
+EcP	Ctrl	GPX4	reference quotient	nearest	500	0.933392617	500	501	2	500	50	15	4	57	439	0	0.8
+EcP	Ctrl	GPX4	also detection change	window	0.1	0.1	4	5	1	4	0	0	0	0	4	0	0
+EcP	Ctrl	GPX4	also detection change	window	0.25	0.25	24	25	2	24	0	2	0	2	22	0	0
+EcP	Ctrl	GPX4	also detection change	window	0.5	0.5	88	89	1	88	2	4	1	4	83	0	1.13636364
+EcP	Ctrl	GPX4	also detection change	nearest	50	0.381115252	50	51	1	50	1	3	1	2	47	0	2
+EcP	Ctrl	GPX4	also detection change	nearest	200	0.797862912	200	201	1	200	8	8	3	10	187	0	1.5
+EcP	Ctrl	GPX4	also detection change	nearest	500	1.32074063	500	501	2	500	49	13	3	56	441	0	0.6
+EcP	EuE	GCLC	reference	window	0.1	0.1	7	8	2	7	0	2	0	2	5	0	0
+EcP	EuE	GCLC	reference	window	0.25	0.25	95	96	3	95	3	42	2	41	52	0	2.10526316
+EcP	EuE	GCLC	reference	window	0.5	0.5	598	599	4	598	21	233	12	230	356	0	2.00668896
+EcP	EuE	GCLC	reference	nearest	50	0.190051701	51	52	4	51	2	20	1	20	30	0	1.96078431
+EcP	EuE	GCLC	reference	nearest	200	0.324058691	200	201	4	200	5	86	4	83	113	0	2
+EcP	EuE	GCLC	reference	nearest	500	0.468995136	500	501	5	500	17	193	11	188	301	0	2.2
+EcP	EuE	GCLC	reference quotient	window	0.1	0.1	8	9	3	8	1	3	0	4	4	0	0
+EcP	EuE	GCLC	reference quotient	window	0.25	0.25	157	158	3	157	4	63	3	61	93	0	1.91082803
+EcP	EuE	GCLC	reference quotient	window	0.5	0.5	908	909	5	908	37	338	20	335	553	0	2.20264317
+EcP	EuE	GCLC	reference quotient	nearest	50	0.152924649	50	51	4	50	2	19	1	19	30	0	2
+EcP	EuE	GCLC	reference quotient	nearest	200	0.270775243	200	201	2	200	8	82	7	76	117	0	3.5
+EcP	EuE	GCLC	reference quotient	nearest	500	0.383604991	500	501	3	500	17	185	11	180	309	0	2.2
+EcP	EuE	GCLC	also detection change	window	0.1	0.1	1	2	1	1	0	0	0	0	1	0	0
+EcP	EuE	GCLC	also detection change	window	0.25	0.25	21	22	1	21	1	8	1	7	13	0	4.76190476
+EcP	EuE	GCLC	also detection change	window	0.5	0.5	431	432	8	431	13	180	7	179	245	0	1.62412993
+EcP	EuE	GCLC	also detection change	nearest	50	0.287564901	50	51	3	50	2	17	1	17	32	0	2
+EcP	EuE	GCLC	also detection change	nearest	200	0.412366965	201	202	6	201	6	81	4	79	118	0	1.99004975
+EcP	EuE	GCLC	also detection change	nearest	500	0.52142405	500	501	8	500	15	205	9	202	289	0	1.8
+EcP	EuE	GCLM	reference	window	0.1	0.1	31	32	2	31	1	30	1	29	1	0	3.22580645
+EcP	EuE	GCLM	reference	window	0.25	0.25	366	367	5	366	5	353	5	348	13	0	1.36612022
+EcP	EuE	GCLM	reference	window	0.5	0.5	1365	1366	8	1365	35	1296	34	1263	68	0	2.49084249
+EcP	EuE	GCLM	reference	nearest	50	0.116109801	50	51	2	50	1	48	1	47	2	0	2
+EcP	EuE	GCLM	reference	nearest	200	0.197925979	200	201	5	200	3	192	3	189	8	0	1.5
+EcP	EuE	GCLM	reference	nearest	500	0.290307357	500	501	6	500	11	480	11	469	20	0	2.2
+EcP	EuE	GCLM	reference quotient	window	0.1	0.1	39	40	2	39	2	38	2	36	1	0	5.12820513
+EcP	EuE	GCLM	reference quotient	window	0.25	0.25	620	621	6	620	10	596	10	586	24	0	1.61290323
+EcP	EuE	GCLM	reference quotient	window	0.5	0.5	1968	1969	8	1968	53	1857	50	1810	108	0	2.54065041
+EcP	EuE	GCLM	reference quotient	nearest	50	0.109372376	50	51	3	50	2	49	2	47	1	0	4
+EcP	EuE	GCLM	reference quotient	nearest	200	0.158928648	200	201	4	200	4	195	4	191	5	0	2
+EcP	EuE	GCLM	reference quotient	nearest	500	0.223468658	500	501	6	500	7	483	7	476	17	0	1.4
+EcP	EuE	GCLM	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	EuE	GCLM	also detection change	window	0.25	0.25	2	3	2	2	0	1	0	1	1	0	0
+EcP	EuE	GCLM	also detection change	window	0.5	0.5	412	413	5	412	17	394	16	379	17	0	3.88349515
+EcP	EuE	GCLM	also detection change	nearest	50	0.364351946	50	51	2	50	4	47	4	43	3	0	8
+EcP	EuE	GCLM	also detection change	nearest	200	0.443159938	200	201	5	200	12	191	11	181	8	0	5.5
+EcP	EuE	GCLM	also detection change	nearest	500	0.516523275	500	501	6	500	18	476	17	460	23	0	3.4
+EcP	EuE	GSS	reference	window	0.1	0.1	44	45	4	44	10	44	10	34	0	0	22.7272727
+EcP	EuE	GSS	reference	window	0.25	0.25	389	390	9	389	86	371	85	287	17	0	21.8508997
+EcP	EuE	GSS	reference	window	0.5	0.5	1423	1424	9	1423	308	1325	296	1041	86	0	20.8011244
+EcP	EuE	GSS	reference	nearest	50	0.104266156	50	51	4	50	12	50	12	38	0	0	24
+EcP	EuE	GSS	reference	nearest	200	0.176741061	200	201	8	200	46	196	46	150	4	0	23
+EcP	EuE	GSS	reference	nearest	500	0.280895544	500	501	6	500	116	477	112	369	19	0	22.4
+EcP	EuE	GSS	reference quotient	window	0.1	0.1	84	85	11	84	18	82	18	64	2	0	21.4285714
+EcP	EuE	GSS	reference quotient	window	0.25	0.25	648	649	4	648	147	609	145	466	37	0	22.3765432
+EcP	EuE	GSS	reference quotient	window	0.5	0.5	2015	2016	12	2015	458	1836	434	1426	155	0	21.5384615
+EcP	EuE	GSS	reference quotient	nearest	50	0.0849477189	50	51	5	50	10	50	10	40	0	0	20
+EcP	EuE	GSS	reference quotient	nearest	200	0.14163419	201	202	6	201	48	196	48	148	5	0	23.880597
+EcP	EuE	GSS	reference quotient	nearest	500	0.220285442	500	501	10	500	112	473	110	365	25	0	22
+EcP	EuE	GSS	also detection change	window	0.1	0.1	3	4	1	3	1	3	1	2	0	0	33.3333333
+EcP	EuE	GSS	also detection change	window	0.25	0.25	198	199	7	198	31	184	31	153	14	0	15.6565657
+EcP	EuE	GSS	also detection change	window	0.5	0.5	1290	1291	10	1290	251	1200	241	969	80	0	18.6821705
+EcP	EuE	GSS	also detection change	nearest	50	0.163701783	50	51	7	50	6	49	6	43	1	0	12
+EcP	EuE	GSS	also detection change	nearest	200	0.250629586	200	201	7	200	31	186	31	155	14	0	15.5
+EcP	EuE	GSS	also detection change	nearest	500	0.338227836	500	501	6	500	78	470	78	392	30	0	15.6
+EcP	EuE	GSR	reference	window	0.1	0.1	1	2	1	1	0	0	0	0	1	0	0
+EcP	EuE	GSR	reference	window	0.25	0.25	12	13	3	12	10	1	1	9	2	0	8.33333333
+EcP	EuE	GSR	reference	window	0.5	0.5	75	76	3	75	49	18	13	41	21	0	17.3333333
+EcP	EuE	GSR	reference	nearest	50	0.418146403	50	51	2	50	31	8	6	27	17	0	12
+EcP	EuE	GSR	reference	nearest	200	0.735891645	200	201	6	200	133	62	44	107	49	0	22
+EcP	EuE	GSR	reference	nearest	500	0.990998343	500	501	7	500	355	163	124	270	106	0	24.8
+EcP	EuE	GSR	reference quotient	window	0.1	0.1	2	3	2	2	1	0	0	1	1	0	0
+EcP	EuE	GSR	reference quotient	window	0.25	0.25	26	27	2	26	18	5	4	15	7	0	15.3846154
+EcP	EuE	GSR	reference quotient	window	0.5	0.5	141	142	5	141	93	39	28	76	37	0	19.858156
+EcP	EuE	GSR	reference quotient	nearest	50	0.348779053	50	51	2	50	33	11	8	28	14	0	16
+EcP	EuE	GSR	reference quotient	nearest	200	0.562354603	200	201	5	200	133	53	38	110	52	0	19
+EcP	EuE	GSR	reference quotient	nearest	500	0.764118619	500	501	6	500	368	149	119	279	102	0	23.8
+EcP	EuE	GSR	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	EuE	GSR	also detection change	window	0.25	0.25	1	2	2	1	1	0	0	1	0	0	0
+EcP	EuE	GSR	also detection change	window	0.5	0.5	63	64	2	63	40	13	10	33	20	0	15.8730159
+EcP	EuE	GSR	also detection change	nearest	50	0.47163207	50	51	2	50	31	10	7	27	16	0	14
+EcP	EuE	GSR	also detection change	nearest	200	0.757261332	200	201	4	200	135	61	44	108	48	0	22
+EcP	EuE	GSR	also detection change	nearest	500	0.996429944	500	501	7	500	362	161	125	273	102	0	25
+EcP	EuE	GPX4	reference	window	0.1	0.1	10	11	3	10	8	1	1	7	2	0	10
+EcP	EuE	GPX4	reference	window	0.25	0.25	49	50	2	49	45	2	2	43	4	0	4.08163265
+EcP	EuE	GPX4	reference	window	0.5	0.5	154	155	1	154	138	12	12	126	16	0	7.79220779
+EcP	EuE	GPX4	reference	nearest	50	0.252237193	50	51	2	50	46	2	2	44	4	0	4
+EcP	EuE	GPX4	reference	nearest	200	0.600221085	200	201	2	200	180	15	15	165	20	0	7.5
+EcP	EuE	GPX4	reference	nearest	500	1.0705311	500	501	6	500	451	50	42	417	41	0	8.4
+EcP	EuE	GPX4	reference quotient	window	0.1	0.1	12	13	1	12	10	2	2	8	2	0	16.6666667
+EcP	EuE	GPX4	reference quotient	window	0.25	0.25	61	62	2	61	54	2	2	52	7	0	3.27868852
+EcP	EuE	GPX4	reference quotient	window	0.5	0.5	197	198	3	197	175	17	16	160	21	0	8.12182741
+EcP	EuE	GPX4	reference quotient	nearest	50	0.215557056	50	51	2	50	43	2	2	41	7	0	4
+EcP	EuE	GPX4	reference quotient	nearest	200	0.503263825	200	201	3	200	178	18	17	162	21	0	8.5
+EcP	EuE	GPX4	reference quotient	nearest	500	0.831936046	500	501	6	500	446	55	47	407	46	0	9.4
+EcP	EuE	GPX4	also detection change	window	0.1	0.1	10	11	3	10	8	1	1	7	2	0	10
+EcP	EuE	GPX4	also detection change	window	0.25	0.25	49	50	2	49	45	2	2	43	4	0	4.08163265
+EcP	EuE	GPX4	also detection change	window	0.5	0.5	153	154	1	153	137	11	11	126	16	0	7.18954248
+EcP	EuE	GPX4	also detection change	nearest	50	0.252237193	50	51	2	50	46	2	2	44	4	0	4
+EcP	EuE	GPX4	also detection change	nearest	200	0.605363301	200	201	2	200	180	14	14	166	20	0	7
+EcP	EuE	GPX4	also detection change	nearest	500	1.0705311	500	501	6	500	451	50	42	417	41	0	8.4
+EcP	EcPA	GCLC	reference	window	0.1	0.1	1	2	1	1	1	1	1	0	0	0	100
+EcP	EcPA	GCLC	reference	window	0.25	0.25	26	27	4	26	11	23	9	16	1	0	34.6153846
+EcP	EcPA	GCLC	reference	window	0.5	0.5	215	216	6	215	66	177	55	133	27	0	25.5813953
+EcP	EcPA	GCLC	reference	nearest	50	0.311459082	50	51	4	50	18	44	15	32	3	0	30
+EcP	EcPA	GCLC	reference	nearest	200	0.484159149	200	201	6	200	64	165	53	123	24	0	26.5
+EcP	EcPA	GCLC	reference	nearest	500	0.670956724	500	501	9	500	124	392	101	314	85	0	20.2
+EcP	EcPA	GCLC	reference quotient	window	0.1	0.1	3	4	2	3	2	3	2	1	0	0	66.6666667
+EcP	EcPA	GCLC	reference quotient	window	0.25	0.25	41	42	4	41	19	35	16	22	3	0	39.0243902
+EcP	EcPA	GCLC	reference quotient	window	0.5	0.5	301	302	9	301	91	239	72	186	43	0	23.9202658
+EcP	EcPA	GCLC	reference quotient	nearest	50	0.269016564	50	51	4	50	20	44	17	30	3	0	34
+EcP	EcPA	GCLC	reference quotient	nearest	200	0.433798427	203	204	6	203	63	162	50	125	28	0	24.6305419
+EcP	EcPA	GCLC	reference quotient	nearest	500	0.597496854	508	509	7	508	143	394	116	305	87	0	22.8346457
+EcP	EcPA	GCLC	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	EcPA	GCLC	also detection change	window	0.25	0.25	11	12	4	11	5	10	4	7	0	0	36.3636364
+EcP	EcPA	GCLC	also detection change	window	0.5	0.5	155	156	3	155	37	126	31	101	23	0	20
+EcP	EcPA	GCLC	also detection change	nearest	50	0.354749433	50	51	6	50	12	39	9	33	8	0	18
+EcP	EcPA	GCLC	also detection change	nearest	200	0.53666914	200	201	6	200	54	161	46	123	31	0	23
+EcP	EcPA	GCLC	also detection change	nearest	500	0.692660335	500	501	6	500	123	391	101	312	87	0	20.2
+EcP	EcPA	GCLM	reference	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EcP	EcPA	GCLM	reference	window	0.25	0.25	23	24	5	23	3	15	2	14	7	0	8.69565217
+EcP	EcPA	GCLM	reference	window	0.5	0.5	136	137	3	136	19	96	15	85	36	0	11.0294118
+EcP	EcPA	GCLM	reference	nearest	50	0.342045136	50	51	3	50	5	36	4	33	13	0	8
+EcP	EcPA	GCLM	reference	nearest	200	0.55701596	200	201	5	200	28	147	24	127	49	0	12
+EcP	EcPA	GCLM	reference	nearest	500	0.743664845	500	501	5	500	47	368	38	339	123	0	7.6
+EcP	EcPA	GCLM	reference quotient	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EcP	EcPA	GCLM	reference quotient	window	0.25	0.25	42	43	5	42	7	30	6	25	11	0	14.2857143
+EcP	EcPA	GCLM	reference quotient	window	0.5	0.5	295	296	4	295	34	207	27	187	81	0	9.15254237
+EcP	EcPA	GCLM	reference quotient	nearest	50	0.269076213	50	51	5	50	8	35	6	31	13	0	12
+EcP	EcPA	GCLM	reference quotient	nearest	200	0.439722363	200	201	5	200	26	138	19	126	55	0	9.5
+EcP	EcPA	GCLM	reference quotient	nearest	500	0.595304445	500	501	5	500	49	348	37	323	140	0	7.4
+EcP	EcPA	GCLM	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	EcPA	GCLM	also detection change	window	0.25	0.25	3	4	2	3	0	2	0	2	1	0	0
+EcP	EcPA	GCLM	also detection change	window	0.5	0.5	82	83	3	82	7	50	4	49	29	0	4.87804878
+EcP	EcPA	GCLM	also detection change	nearest	50	0.454706115	50	51	2	50	4	27	2	27	21	0	4
+EcP	EcPA	GCLM	also detection change	nearest	200	0.607589745	200	201	5	200	16	142	12	134	54	0	6
+EcP	EcPA	GCLM	also detection change	nearest	500	0.781776398	500	501	5	500	41	360	32	337	131	0	6.4
+EcP	EcPA	GSS	reference	window	0.1	0.1	16	17	2	16	12	13	9	7	0	0	56.25
+EcP	EcPA	GSS	reference	window	0.25	0.25	248	249	5	248	216	225	196	49	3	0	79.0322581
+EcP	EcPA	GSS	reference	window	0.5	0.5	1162	1163	8	1162	1010	1006	890	236	36	0	76.5920826
+EcP	EcPA	GSS	reference	nearest	50	0.137816507	51	52	6	51	44	45	38	13	0	0	74.5098039
+EcP	EcPA	GSS	reference	nearest	200	0.227280658	202	203	5	202	179	184	163	37	2	0	80.6930693
+EcP	EcPA	GSS	reference	nearest	500	0.33286939	500	501	4	500	427	444	384	103	13	0	76.8
+EcP	EcPA	GSS	reference quotient	window	0.1	0.1	24	25	3	24	18	20	14	10	0	0	58.3333333
+EcP	EcPA	GSS	reference quotient	window	0.25	0.25	456	457	7	456	392	399	347	97	12	0	76.0964912
+EcP	EcPA	GSS	reference quotient	window	0.5	0.5	1781	1782	6	1781	1556	1537	1368	357	56	0	76.8107805
+EcP	EcPA	GSS	reference quotient	nearest	50	0.124118745	50	51	3	50	40	41	32	17	1	0	64
+EcP	EcPA	GSS	reference quotient	nearest	200	0.184800061	200	201	3	200	172	175	150	47	3	0	75
+EcP	EcPA	GSS	reference quotient	nearest	500	0.259901516	500	501	6	500	429	439	381	106	13	0	76.2
+EcP	EcPA	GSS	also detection change	window	0.1	0.1	4	5	2	4	3	2	1	3	0	0	25
+EcP	EcPA	GSS	also detection change	window	0.25	0.25	170	171	5	170	146	154	133	34	3	0	78.2352941
+EcP	EcPA	GSS	also detection change	window	0.5	0.5	1128	1129	8	1128	979	981	865	230	33	0	76.6843972
+EcP	EcPA	GSS	also detection change	nearest	50	0.172665907	50	51	5	50	44	42	36	14	0	0	72
+EcP	EcPA	GSS	also detection change	nearest	200	0.264091633	200	201	4	200	169	181	155	40	5	0	77.5
+EcP	EcPA	GSS	also detection change	nearest	500	0.355116702	500	501	5	500	421	445	381	104	15	0	76.2
+EcP	EcPA	GSR	reference	window	0.1	0.1	1	2	1	1	0	0	0	0	1	0	0
+EcP	EcPA	GSR	reference	window	0.25	0.25	17	18	2	17	14	3	3	11	3	0	17.6470588
+EcP	EcPA	GSR	reference	window	0.5	0.5	82	83	3	82	62	27	18	53	11	0	21.9512195
+EcP	EcPA	GSR	reference	nearest	50	0.437267447	50	51	2	50	40	14	12	30	8	0	24
+EcP	EcPA	GSR	reference	nearest	200	0.678306994	200	201	5	200	154	71	55	115	30	0	27.5
+EcP	EcPA	GSR	reference	nearest	500	0.922330598	500	501	6	500	409	160	133	303	64	0	26.6
+EcP	EcPA	GSR	reference quotient	window	0.1	0.1	1	2	1	1	0	0	0	0	1	0	0
+EcP	EcPA	GSR	reference quotient	window	0.25	0.25	26	27	4	26	23	5	5	18	3	0	19.2307692
+EcP	EcPA	GSR	reference quotient	window	0.5	0.5	181	182	4	181	144	55	42	115	24	0	23.2044199
+EcP	EcPA	GSR	reference quotient	nearest	50	0.333556097	50	51	4	50	42	11	9	35	6	0	18
+EcP	EcPA	GSR	reference quotient	nearest	200	0.513943037	201	202	4	201	157	63	48	124	29	0	23.880597
+EcP	EcPA	GSR	reference quotient	nearest	500	0.687810908	506	507	7	506	419	144	118	327	61	0	23.3201581
+EcP	EcPA	GSR	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcP	EcPA	GSR	also detection change	window	0.25	0.25	6	7	2	6	5	3	3	2	1	0	50
+EcP	EcPA	GSR	also detection change	window	0.5	0.5	66	67	2	66	53	19	15	42	9	0	22.7272727
+EcP	EcPA	GSR	also detection change	nearest	50	0.459013362	50	51	3	50	40	14	11	32	7	0	22
+EcP	EcPA	GSR	also detection change	nearest	200	0.714735231	200	201	4	200	154	65	52	115	33	0	26
+EcP	EcPA	GSR	also detection change	nearest	500	0.937085802	500	501	5	500	411	157	134	300	66	0	26.8
+EcP	EcPA	GPX4	reference	window	0.1	0.1	7	8	3	7	7	7	7	0	0	0	100
+EcP	EcPA	GPX4	reference	window	0.25	0.25	37	38	5	37	33	32	31	3	3	0	83.7837838
+EcP	EcPA	GPX4	reference	window	0.5	0.5	161	162	3	161	131	141	124	24	13	0	77.0186335
+EcP	EcPA	GPX4	reference	nearest	50	0.280707704	50	51	2	50	43	43	40	6	4	0	80
+EcP	EcPA	GPX4	reference	nearest	200	0.566874475	200	201	3	200	167	175	155	32	13	0	77.5
+EcP	EcPA	GPX4	reference	nearest	500	1.07431172	500	501	1	500	429	448	396	85	19	0	79.2
+EcP	EcPA	GPX4	reference quotient	window	0.1	0.1	4	5	1	4	4	4	4	0	0	0	100
+EcP	EcPA	GPX4	reference quotient	window	0.25	0.25	60	61	2	60	52	49	45	11	4	0	75
+EcP	EcPA	GPX4	reference quotient	window	0.5	0.5	265	266	3	265	227	231	206	46	13	0	77.7358491
+EcP	EcPA	GPX4	reference quotient	nearest	50	0.228924391	50	51	2	50	44	43	40	7	3	0	80
+EcP	EcPA	GPX4	reference quotient	nearest	200	0.435574935	200	201	3	200	167	173	153	34	13	0	76.5
+EcP	EcPA	GPX4	reference quotient	nearest	500	0.727948654	500	501	2	500	435	446	402	77	21	0	80.4
+EcP	EcPA	GPX4	also detection change	window	0.1	0.1	5	6	3	5	5	5	5	0	0	0	100
+EcP	EcPA	GPX4	also detection change	window	0.25	0.25	37	38	5	37	33	32	31	3	3	0	83.7837838
+EcP	EcPA	GPX4	also detection change	window	0.5	0.5	161	162	3	161	131	141	124	24	13	0	77.0186335
+EcP	EcPA	GPX4	also detection change	nearest	50	0.280707704	50	51	2	50	43	43	40	6	4	0	80
+EcP	EcPA	GPX4	also detection change	nearest	200	0.566874475	200	201	3	200	167	175	155	32	13	0	77.5
+EcP	EcPA	GPX4	also detection change	nearest	500	1.07493506	500	501	1	500	429	448	396	85	19	0	79.2
+EcO	Ctrl	GCLC	reference	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	Ctrl	GCLC	reference	window	0.25	0.25	39	40	4	39	1	15	0	16	23	0	0
+EcO	Ctrl	GCLC	reference	window	0.5	0.5	284	285	6	284	6	108	1	112	171	0	0.352112676
+EcO	Ctrl	GCLC	reference	nearest	50	0.282399731	53	54	5	53	2	19	0	21	32	0	0
+EcO	Ctrl	GCLC	reference	nearest	200	0.433893176	200	201	6	200	6	82	1	86	113	0	0.5
+EcO	Ctrl	GCLC	reference	nearest	500	0.613276782	500	501	8	500	10	179	3	183	314	0	0.6
+EcO	Ctrl	GCLC	reference quotient	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	Ctrl	GCLC	reference quotient	window	0.25	0.25	67	68	6	67	2	25	0	27	40	0	0
+EcO	Ctrl	GCLC	reference quotient	window	0.5	0.5	544	545	3	544	10	215	3	219	322	0	0.551470588
+EcO	Ctrl	GCLC	reference quotient	nearest	50	0.236760712	50	51	6	50	2	18	0	20	30	0	0
+EcO	Ctrl	GCLC	reference quotient	nearest	200	0.345135486	204	205	6	204	3	73	1	74	129	0	0.490196078
+EcO	Ctrl	GCLC	reference quotient	nearest	500	0.486535953	501	502	2	501	9	200	3	203	295	0	0.598802395
+EcO	Ctrl	GCLC	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	Ctrl	GCLC	also detection change	window	0.25	0.25	2	3	2	2	0	1	0	1	1	0	0
+EcO	Ctrl	GCLC	also detection change	window	0.5	0.5	86	87	6	86	0	36	0	36	50	0	0
+EcO	Ctrl	GCLC	also detection change	nearest	50	0.43442998	50	51	7	50	0	23	0	23	27	0	0
+EcO	Ctrl	GCLC	also detection change	nearest	200	0.597901556	202	203	4	202	1	72	1	71	130	0	0.495049505
+EcO	Ctrl	GCLC	also detection change	nearest	500	0.749216128	500	501	8	500	3	200	3	197	300	0	0.6
+EcO	Ctrl	GCLM	reference	window	0.1	0.1	7	8	4	7	5	7	5	2	0	0	71.4285714
+EcO	Ctrl	GCLM	reference	window	0.25	0.25	77	78	4	77	52	77	52	25	0	0	67.5324675
+EcO	Ctrl	GCLM	reference	window	0.5	0.5	410	411	6	410	284	403	281	125	4	0	68.5365854
+EcO	Ctrl	GCLM	reference	nearest	50	0.209535524	50	51	4	50	34	50	34	16	0	0	68
+EcO	Ctrl	GCLM	reference	nearest	200	0.358705361	200	201	4	200	131	199	130	70	0	0	65
+EcO	Ctrl	GCLM	reference	nearest	500	0.543431172	500	501	6	500	345	493	342	154	4	0	68.4
+EcO	Ctrl	GCLM	reference quotient	window	0.1	0.1	10	11	2	10	7	10	7	3	0	0	70
+EcO	Ctrl	GCLM	reference quotient	window	0.25	0.25	169	170	4	169	117	166	115	53	1	0	68.0473373
+EcO	Ctrl	GCLM	reference quotient	window	0.5	0.5	727	728	1	727	508	718	504	218	5	0	69.3259972
+EcO	Ctrl	GCLM	reference quotient	nearest	50	0.159780444	51	52	3	51	38	51	38	13	0	0	74.5098039
+EcO	Ctrl	GCLM	reference quotient	nearest	200	0.271673324	200	201	5	200	137	196	135	63	2	0	67.5
+EcO	Ctrl	GCLM	reference quotient	nearest	500	0.419232988	500	501	5	500	355	493	351	146	3	0	70.2
+EcO	Ctrl	GCLM	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	Ctrl	GCLM	also detection change	window	0.25	0.25	3	4	2	3	2	3	2	1	0	0	66.6666667
+EcO	Ctrl	GCLM	also detection change	window	0.5	0.5	94	95	2	94	48	92	47	46	1	0	50
+EcO	Ctrl	GCLM	also detection change	nearest	50	0.41830611	50	51	5	50	21	48	20	29	1	0	40
+EcO	Ctrl	GCLM	also detection change	nearest	200	0.59403088	200	201	2	200	107	197	106	92	2	0	53
+EcO	Ctrl	GCLM	also detection change	nearest	500	0.75560086	500	501	8	500	296	495	293	205	2	0	58.6
+EcO	Ctrl	GSS	reference	window	0.1	0.1	8	9	3	8	4	5	3	3	2	0	37.5
+EcO	Ctrl	GSS	reference	window	0.25	0.25	122	123	3	122	35	97	30	72	20	0	24.5901639
+EcO	Ctrl	GSS	reference	window	0.5	0.5	571	572	4	571	220	430	158	334	79	0	27.6707531
+EcO	Ctrl	GSS	reference	nearest	50	0.175861565	50	51	2	50	18	39	15	27	8	0	30
+EcO	Ctrl	GSS	reference	nearest	200	0.314704155	200	201	5	200	64	149	43	127	30	0	21.5
+EcO	Ctrl	GSS	reference	nearest	500	0.470147526	500	501	4	500	187	372	131	297	72	0	26.2
+EcO	Ctrl	GSS	reference quotient	window	0.1	0.1	15	16	5	15	6	12	6	6	3	0	40
+EcO	Ctrl	GSS	reference quotient	window	0.25	0.25	190	191	3	190	65	141	44	118	28	0	23.1578947
+EcO	Ctrl	GSS	reference quotient	window	0.5	0.5	844	845	7	844	345	636	250	481	113	0	29.6208531
+EcO	Ctrl	GSS	reference quotient	nearest	50	0.144006645	50	51	2	50	16	40	13	30	7	0	26
+EcO	Ctrl	GSS	reference quotient	nearest	200	0.255914994	204	205	3	204	70	148	45	128	31	0	22.0588235
+EcO	Ctrl	GSS	reference quotient	nearest	500	0.397706962	500	501	5	500	196	369	139	287	74	0	27.8
+EcO	Ctrl	GSS	also detection change	window	0.1	0.1	1	2	1	1	1	1	1	0	0	0	100
+EcO	Ctrl	GSS	also detection change	window	0.25	0.25	23	24	4	23	8	22	8	14	1	0	34.7826087
+EcO	Ctrl	GSS	also detection change	window	0.5	0.5	319	320	7	319	114	241	81	193	45	0	25.3918495
+EcO	Ctrl	GSS	also detection change	nearest	50	0.306810534	50	51	7	50	18	40	13	32	5	0	26
+EcO	Ctrl	GSS	also detection change	nearest	200	0.435962958	200	201	6	200	66	149	47	121	32	0	23.5
+EcO	Ctrl	GSS	also detection change	nearest	500	0.566890303	500	501	10	500	192	388	148	284	68	0	29.6
+EcO	Ctrl	GSR	reference	window	0.1	0.1	2	3	1	2	2	2	2	0	0	0	100
+EcO	Ctrl	GSR	reference	window	0.25	0.25	24	25	7	24	15	18	11	11	2	0	45.8333333
+EcO	Ctrl	GSR	reference	window	0.5	0.5	134	135	3	134	87	86	58	57	19	0	43.2835821
+EcO	Ctrl	GSR	reference	nearest	50	0.323616741	50	51	6	50	34	32	22	22	6	0	44
+EcO	Ctrl	GSR	reference	nearest	200	0.598485082	200	201	2	200	121	137	84	90	26	0	42
+EcO	Ctrl	GSR	reference	nearest	500	0.828665428	501	502	3	501	314	364	225	228	48	0	44.9101796
+EcO	Ctrl	GSR	reference quotient	window	0.1	0.1	1	2	1	1	1	1	1	0	0	0	100
+EcO	Ctrl	GSR	reference quotient	window	0.25	0.25	49	50	5	49	34	33	23	21	5	0	46.9387755
+EcO	Ctrl	GSR	reference quotient	window	0.5	0.5	224	225	1	224	146	152	101	96	27	0	45.0892857
+EcO	Ctrl	GSR	reference quotient	nearest	50	0.254045623	52	53	5	52	35	35	23	24	5	0	44.2307692
+EcO	Ctrl	GSR	reference quotient	nearest	200	0.471756453	200	201	1	200	129	131	87	86	27	0	43.5
+EcO	Ctrl	GSR	reference quotient	nearest	500	0.667702932	504	505	3	504	321	361	230	222	52	0	45.6349206
+EcO	Ctrl	GSR	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	Ctrl	GSR	also detection change	window	0.25	0.25	2	3	2	2	0	1	0	1	1	0	0
+EcO	Ctrl	GSR	also detection change	window	0.5	0.5	32	33	5	32	6	18	4	16	12	0	12.5
+EcO	Ctrl	GSR	also detection change	nearest	50	0.590638045	50	51	6	50	11	31	7	28	15	0	14
+EcO	Ctrl	GSR	also detection change	nearest	200	0.859554548	200	201	6	200	63	132	41	113	46	0	20.5
+EcO	Ctrl	GSR	also detection change	nearest	500	1.0674895	500	501	7	500	217	341	152	254	94	0	30.4
+EcO	Ctrl	GPX4	reference	window	0.1	0.1	4	5	2	4	1	2	1	1	2	0	25
+EcO	Ctrl	GPX4	reference	window	0.25	0.25	24	25	3	24	3	8	1	9	14	0	4.16666667
+EcO	Ctrl	GPX4	reference	window	0.5	0.5	88	89	6	88	5	32	1	35	52	0	1.13636364
+EcO	Ctrl	GPX4	reference	nearest	50	0.381115252	50	51	3	50	4	17	1	19	30	0	2
+EcO	Ctrl	GPX4	reference	nearest	200	0.797862912	200	201	4	200	8	74	2	78	120	0	1
+EcO	Ctrl	GPX4	reference	nearest	500	1.32074063	500	501	4	500	10	199	2	205	293	0	0.4
+EcO	Ctrl	GPX4	reference quotient	window	0.1	0.1	5	6	2	5	1	2	1	1	3	0	20
+EcO	Ctrl	GPX4	reference quotient	window	0.25	0.25	29	30	3	29	3	9	1	10	18	0	3.44827586
+EcO	Ctrl	GPX4	reference quotient	window	0.5	0.5	121	122	8	121	5	48	1	51	69	0	0.826446281
+EcO	Ctrl	GPX4	reference quotient	nearest	50	0.312429336	50	51	5	50	4	19	1	21	28	0	2
+EcO	Ctrl	GPX4	reference quotient	nearest	200	0.635505061	200	201	3	200	7	78	2	81	117	0	1
+EcO	Ctrl	GPX4	reference quotient	nearest	500	0.933392617	500	501	4	500	8	207	2	211	287	0	0.4
+EcO	Ctrl	GPX4	also detection change	window	0.1	0.1	1	2	1	1	0	0	0	0	1	0	0
+EcO	Ctrl	GPX4	also detection change	window	0.25	0.25	14	15	3	14	2	5	1	5	8	0	7.14285714
+EcO	Ctrl	GPX4	also detection change	window	0.5	0.5	86	87	6	86	3	32	1	33	52	0	1.1627907
+EcO	Ctrl	GPX4	also detection change	nearest	50	0.393190898	50	51	4	50	2	19	1	19	30	0	2
+EcO	Ctrl	GPX4	also detection change	nearest	200	0.805231491	200	201	4	200	7	76	2	79	119	0	1
+EcO	Ctrl	GPX4	also detection change	nearest	500	1.32177463	500	501	4	500	10	199	2	205	293	0	0.4
+EcO	EuE	GCLC	reference	window	0.1	0.1	7	8	4	7	0	3	0	3	4	0	0
+EcO	EuE	GCLC	reference	window	0.25	0.25	95	96	8	95	1	63	0	64	31	0	0
+EcO	EuE	GCLC	reference	window	0.5	0.5	598	599	2	598	23	394	18	381	199	0	3.01003344
+EcO	EuE	GCLC	reference	nearest	50	0.190051701	51	52	7	51	0	34	0	34	17	0	0
+EcO	EuE	GCLC	reference	nearest	200	0.324058691	200	201	6	200	6	133	4	131	65	0	2
+EcO	EuE	GCLC	reference	nearest	500	0.468995136	500	501	1	500	18	329	14	319	167	0	2.8
+EcO	EuE	GCLC	reference quotient	window	0.1	0.1	8	9	3	8	0	5	0	5	3	0	0
+EcO	EuE	GCLC	reference quotient	window	0.25	0.25	157	158	11	157	2	101	0	103	54	0	0
+EcO	EuE	GCLC	reference quotient	window	0.5	0.5	908	909	2	908	39	627	27	612	269	0	2.97356828
+EcO	EuE	GCLC	reference quotient	nearest	50	0.152924649	50	51	7	50	0	33	0	33	17	0	0
+EcO	EuE	GCLC	reference quotient	nearest	200	0.270775243	200	201	4	200	6	137	4	135	61	0	2
+EcO	EuE	GCLC	reference quotient	nearest	500	0.383604991	500	501	8	500	20	346	15	336	149	0	3
+EcO	EuE	GCLC	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	EuE	GCLC	also detection change	window	0.25	0.25	6	7	4	6	0	5	0	5	1	0	0
+EcO	EuE	GCLC	also detection change	window	0.5	0.5	177	178	6	177	6	117	5	113	59	0	2.82485876
+EcO	EuE	GCLC	also detection change	nearest	50	0.380423744	50	51	6	50	0	32	0	32	18	0	0
+EcO	EuE	GCLC	also detection change	nearest	200	0.515467702	200	201	5	200	7	134	6	129	65	0	3
+EcO	EuE	GCLC	also detection change	nearest	500	0.635012677	500	501	3	500	19	335	14	326	160	0	2.8
+EcO	EuE	GCLM	reference	window	0.1	0.1	31	32	3	31	6	31	6	25	0	0	19.3548387
+EcO	EuE	GCLM	reference	window	0.25	0.25	366	367	3	366	84	365	84	281	1	0	22.9508197
+EcO	EuE	GCLM	reference	window	0.5	0.5	1365	1366	6	1365	313	1358	313	1045	7	0	22.9304029
+EcO	EuE	GCLM	reference	nearest	50	0.116109801	50	51	3	50	9	50	9	41	0	0	18
+EcO	EuE	GCLM	reference	nearest	200	0.197925979	200	201	5	200	50	200	50	150	0	0	25
+EcO	EuE	GCLM	reference	nearest	500	0.290307357	500	501	3	500	111	498	111	387	2	0	22.2
+EcO	EuE	GCLM	reference quotient	window	0.1	0.1	39	40	3	39	10	39	10	29	0	0	25.6410256
+EcO	EuE	GCLM	reference quotient	window	0.25	0.25	620	621	3	620	123	619	123	496	1	0	19.8387097
+EcO	EuE	GCLM	reference quotient	window	0.5	0.5	1968	1969	9	1968	446	1954	445	1510	13	0	22.6117886
+EcO	EuE	GCLM	reference quotient	nearest	50	0.109372376	50	51	3	50	13	50	13	37	0	0	26
+EcO	EuE	GCLM	reference quotient	nearest	200	0.158928648	200	201	2	200	47	200	47	153	0	0	23.5
+EcO	EuE	GCLM	reference quotient	nearest	500	0.223468658	500	501	3	500	106	499	106	393	1	0	21.2
+EcO	EuE	GCLM	also detection change	window	0.1	0.1	2	3	3	2	0	2	0	2	0	0	0
+EcO	EuE	GCLM	also detection change	window	0.25	0.25	55	56	6	55	5	55	5	50	0	0	9.09090909
+EcO	EuE	GCLM	also detection change	window	0.5	0.5	709	710	3	709	132	704	132	572	5	0	18.6177715
+EcO	EuE	GCLM	also detection change	nearest	50	0.246793765	50	51	5	50	3	50	3	47	0	0	6
+EcO	EuE	GCLM	also detection change	nearest	200	0.352606759	200	201	5	200	28	199	28	171	1	0	14
+EcO	EuE	GCLM	also detection change	nearest	500	0.448645319	500	501	3	500	95	497	95	402	3	0	19
+EcO	EuE	GSS	reference	window	0.1	0.1	44	45	4	44	3	38	3	35	6	0	6.81818182
+EcO	EuE	GSS	reference	window	0.25	0.25	389	390	4	389	48	325	41	291	57	0	10.5398458
+EcO	EuE	GSS	reference	window	0.5	0.5	1423	1424	4	1423	210	1146	173	1010	240	0	12.1574139
+EcO	EuE	GSS	reference	nearest	50	0.104266156	50	51	5	50	4	44	4	40	6	0	8
+EcO	EuE	GSS	reference	nearest	200	0.176741061	200	201	4	200	20	169	18	153	29	0	9
+EcO	EuE	GSS	reference	nearest	500	0.280895544	500	501	4	500	62	405	52	363	85	0	10.4
+EcO	EuE	GSS	reference quotient	window	0.1	0.1	84	85	5	84	5	70	4	67	13	0	4.76190476
+EcO	EuE	GSS	reference quotient	window	0.25	0.25	648	649	4	648	89	525	72	470	106	0	11.1111111
+EcO	EuE	GSS	reference quotient	window	0.5	0.5	2015	2016	11	2015	373	1578	295	1361	359	0	14.6401985
+EcO	EuE	GSS	reference quotient	nearest	50	0.0849477189	50	51	4	50	3	39	2	38	10	0	4
+EcO	EuE	GSS	reference quotient	nearest	200	0.14163419	201	202	4	201	22	165	18	151	32	0	8.95522388
+EcO	EuE	GSS	reference quotient	nearest	500	0.220285442	500	501	4	500	67	414	56	369	75	0	11.2
+EcO	EuE	GSS	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	EuE	GSS	also detection change	window	0.25	0.25	17	18	2	17	6	15	5	11	1	0	29.4117647
+EcO	EuE	GSS	also detection change	window	0.5	0.5	388	389	4	388	132	315	106	235	47	0	27.3195876
+EcO	EuE	GSS	also detection change	nearest	50	0.302777334	50	51	5	50	20	42	16	30	4	0	32
+EcO	EuE	GSS	also detection change	nearest	200	0.424720749	200	201	3	200	72	164	58	120	22	0	29
+EcO	EuE	GSS	also detection change	nearest	500	0.535360526	500	501	5	500	168	401	134	301	65	0	26.8
+EcO	EuE	GSR	reference	window	0.1	0.1	1	2	2	1	1	0	0	1	0	0	0
+EcO	EuE	GSR	reference	window	0.25	0.25	12	13	4	12	10	5	3	9	0	0	25
+EcO	EuE	GSR	reference	window	0.5	0.5	75	76	3	75	62	30	24	44	7	0	32
+EcO	EuE	GSR	reference	nearest	50	0.418146403	50	51	3	50	40	19	14	31	5	0	28
+EcO	EuE	GSR	reference	nearest	200	0.735891645	200	201	6	200	174	92	81	104	15	0	40.5
+EcO	EuE	GSR	reference	nearest	500	0.990998343	500	501	6	500	450	235	214	257	29	0	42.8
+EcO	EuE	GSR	reference quotient	window	0.1	0.1	2	3	1	2	2	1	1	1	0	0	50
+EcO	EuE	GSR	reference quotient	window	0.25	0.25	26	27	4	26	22	10	6	20	0	0	23.0769231
+EcO	EuE	GSR	reference quotient	window	0.5	0.5	141	142	5	141	124	58	51	80	10	0	36.1702128
+EcO	EuE	GSR	reference quotient	nearest	50	0.348779053	50	51	4	50	45	20	16	33	1	0	32
+EcO	EuE	GSR	reference quotient	nearest	200	0.562354603	200	201	5	200	176	82	73	112	15	0	36.5
+EcO	EuE	GSR	reference quotient	nearest	500	0.764118619	500	501	8	500	453	236	216	257	27	0	43.2
+EcO	EuE	GSR	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	EuE	GSR	also detection change	window	0.25	0.25	1	2	2	1	1	0	0	1	0	0	0
+EcO	EuE	GSR	also detection change	window	0.5	0.5	19	20	6	19	14	5	2	15	2	0	10.5263158
+EcO	EuE	GSR	also detection change	nearest	50	0.671831455	50	51	5	50	39	20	15	29	6	0	30
+EcO	EuE	GSR	also detection change	nearest	200	0.946958284	200	201	5	200	170	88	73	112	15	0	36.5
+EcO	EuE	GSR	also detection change	nearest	500	1.11818125	500	501	6	500	444	225	201	267	32	0	40.2
+EcO	EuE	GPX4	reference	window	0.1	0.1	10	11	3	10	2	6	2	4	4	0	20
+EcO	EuE	GPX4	reference	window	0.25	0.25	49	50	4	49	21	26	10	27	12	0	20.4081633
+EcO	EuE	GPX4	reference	window	0.5	0.5	154	155	2	154	68	81	38	73	43	0	24.6753247
+EcO	EuE	GPX4	reference	nearest	50	0.252237193	50	51	4	50	21	27	10	28	12	0	20
+EcO	EuE	GPX4	reference	nearest	200	0.600221085	200	201	2	200	85	110	47	101	52	0	23.5
+EcO	EuE	GPX4	reference	nearest	500	1.0705311	500	501	5	500	126	292	70	278	152	0	14
+EcO	EuE	GPX4	reference quotient	window	0.1	0.1	12	13	2	12	4	6	3	4	5	0	25
+EcO	EuE	GPX4	reference quotient	window	0.25	0.25	61	62	4	61	27	35	16	30	15	0	26.2295082
+EcO	EuE	GPX4	reference quotient	window	0.5	0.5	197	198	3	197	84	107	48	95	54	0	24.3654822
+EcO	EuE	GPX4	reference quotient	nearest	50	0.215557056	50	51	4	50	20	26	10	26	14	0	20
+EcO	EuE	GPX4	reference quotient	nearest	200	0.503263825	200	201	3	200	85	110	49	97	54	0	24.5
+EcO	EuE	GPX4	reference quotient	nearest	500	0.831936046	500	501	5	500	127	303	73	284	143	0	14.6
+EcO	EuE	GPX4	also detection change	window	0.1	0.1	5	6	3	5	1	4	1	3	1	0	20
+EcO	EuE	GPX4	also detection change	window	0.25	0.25	42	43	3	42	17	24	8	25	9	0	19.047619
+EcO	EuE	GPX4	also detection change	window	0.5	0.5	149	150	4	149	63	78	35	71	43	0	23.4899329
+EcO	EuE	GPX4	also detection change	nearest	50	0.27366928	50	51	4	50	21	29	11	28	11	0	22
+EcO	EuE	GPX4	also detection change	nearest	200	0.617122369	200	201	3	200	81	108	45	99	56	0	22.5
+EcO	EuE	GPX4	also detection change	nearest	500	1.07772093	500	501	3	500	123	288	66	279	155	0	13.2
+EcO	EcPA	GCLC	reference	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EcO	EcPA	GCLC	reference	window	0.25	0.25	26	27	7	26	3	24	3	21	2	0	11.5384615
+EcO	EcPA	GCLC	reference	window	0.5	0.5	215	216	3	215	28	173	24	153	38	0	11.1627907
+EcO	EcPA	GCLC	reference	nearest	50	0.311459082	50	51	7	50	4	43	4	39	7	0	8
+EcO	EcPA	GCLC	reference	nearest	200	0.484159149	200	201	3	200	26	161	22	143	35	0	11
+EcO	EcPA	GCLC	reference	nearest	500	0.670956724	500	501	9	500	58	394	44	364	92	0	8.8
+EcO	EcPA	GCLC	reference quotient	window	0.1	0.1	3	4	2	3	0	3	0	3	0	0	0
+EcO	EcPA	GCLC	reference quotient	window	0.25	0.25	41	42	5	41	6	39	6	33	2	0	14.6341463
+EcO	EcPA	GCLC	reference quotient	window	0.5	0.5	301	302	4	301	45	230	37	201	63	0	12.2923588
+EcO	EcPA	GCLC	reference quotient	nearest	50	0.269016564	50	51	5	50	6	47	6	41	3	0	12
+EcO	EcPA	GCLC	reference quotient	nearest	200	0.433798427	203	204	3	203	30	167	26	145	32	0	12.8078818
+EcO	EcPA	GCLC	reference quotient	nearest	500	0.597496854	508	509	8	508	63	400	50	363	95	0	9.84251969
+EcO	EcPA	GCLC	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	EcPA	GCLC	also detection change	window	0.25	0.25	2	3	2	2	0	2	0	2	0	0	0
+EcO	EcPA	GCLC	also detection change	window	0.5	0.5	91	92	2	91	10	73	10	63	18	0	10.989011
+EcO	EcPA	GCLC	also detection change	nearest	50	0.428272274	50	51	2	50	8	42	8	34	8	0	16
+EcO	EcPA	GCLC	also detection change	nearest	200	0.606943206	200	201	4	200	19	158	18	141	41	0	9
+EcO	EcPA	GCLC	also detection change	nearest	500	0.760753616	500	501	8	500	36	403	28	383	89	0	5.6
+EcO	EcPA	GCLM	reference	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EcO	EcPA	GCLM	reference	window	0.25	0.25	23	24	3	23	4	22	4	18	1	0	17.3913043
+EcO	EcPA	GCLM	reference	window	0.5	0.5	136	137	6	136	34	128	32	98	6	0	23.5294118
+EcO	EcPA	GCLM	reference	nearest	50	0.342045136	50	51	6	50	12	48	11	38	1	0	22
+EcO	EcPA	GCLM	reference	nearest	200	0.55701596	200	201	6	200	49	189	47	144	9	0	23.5
+EcO	EcPA	GCLM	reference	nearest	500	0.743664845	500	501	3	500	98	481	95	389	16	0	19
+EcO	EcPA	GCLM	reference quotient	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EcO	EcPA	GCLM	reference quotient	window	0.25	0.25	42	43	6	42	14	40	13	28	1	0	30.952381
+EcO	EcPA	GCLM	reference quotient	window	0.5	0.5	295	296	5	295	61	284	59	227	9	0	20
+EcO	EcPA	GCLM	reference quotient	nearest	50	0.269076213	50	51	7	50	17	48	16	33	1	0	32
+EcO	EcPA	GCLM	reference quotient	nearest	200	0.439722363	200	201	3	200	44	192	42	152	6	0	21
+EcO	EcPA	GCLM	reference quotient	nearest	500	0.595304445	500	501	4	500	90	480	86	398	16	0	17.2
+EcO	EcPA	GCLM	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	EcPA	GCLM	also detection change	window	0.25	0.25	0	1	1	0	0	0	0	0	0	0	NA
+EcO	EcPA	GCLM	also detection change	window	0.5	0.5	46	47	5	46	8	41	6	37	3	0	13.0434783
+EcO	EcPA	GCLM	also detection change	nearest	50	0.516406398	50	51	5	50	8	44	6	40	4	0	12
+EcO	EcPA	GCLM	also detection change	nearest	200	0.735354663	200	201	5	200	27	189	24	168	8	0	12
+EcO	EcPA	GCLM	also detection change	nearest	500	0.911679642	500	501	7	500	45	483	41	446	13	0	8.2
+EcO	EcPA	GSS	reference	window	0.1	0.1	16	17	3	16	6	13	6	7	3	0	37.5
+EcO	EcPA	GSS	reference	window	0.25	0.25	248	249	5	248	133	187	100	120	28	0	40.3225806
+EcO	EcPA	GSS	reference	window	0.5	0.5	1162	1163	8	1162	665	872	512	513	137	0	44.0619621
+EcO	EcPA	GSS	reference	nearest	50	0.137816507	51	52	7	51	19	35	13	28	10	0	25.4901961
+EcO	EcPA	GSS	reference	nearest	200	0.227280658	202	203	5	202	107	147	78	98	26	0	38.6138614
+EcO	EcPA	GSS	reference	nearest	500	0.33286939	500	501	7	500	264	374	204	230	66	0	40.8
+EcO	EcPA	GSS	reference quotient	window	0.1	0.1	24	25	4	24	5	17	4	14	6	0	16.6666667
+EcO	EcPA	GSS	reference quotient	window	0.25	0.25	456	457	4	456	243	348	191	209	56	0	41.8859649
+EcO	EcPA	GSS	reference quotient	window	0.5	0.5	1781	1782	6	1781	1068	1288	793	770	218	0	44.5255474
+EcO	EcPA	GSS	reference quotient	nearest	50	0.124118745	50	51	6	50	18	32	12	26	12	0	24
+EcO	EcPA	GSS	reference quotient	nearest	200	0.184800061	200	201	7	200	95	147	75	92	33	0	37.5
+EcO	EcPA	GSS	reference quotient	nearest	500	0.259901516	500	501	4	500	266	383	209	231	60	0	41.8
+EcO	EcPA	GSS	also detection change	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EcO	EcPA	GSS	also detection change	window	0.25	0.25	21	22	3	21	13	16	9	11	1	0	42.8571429
+EcO	EcPA	GSS	also detection change	window	0.5	0.5	430	431	3	430	299	325	229	166	35	0	53.255814
+EcO	EcPA	GSS	also detection change	nearest	50	0.300637278	50	51	4	50	34	43	28	21	1	0	56
+EcO	EcPA	GSS	also detection change	nearest	200	0.414443857	200	201	6	200	139	159	113	72	15	0	56.5
+EcO	EcPA	GSS	also detection change	nearest	500	0.523661833	500	501	3	500	341	380	262	197	41	0	52.4
+EcO	EcPA	GSR	reference	window	0.1	0.1	1	2	1	1	1	1	1	0	0	0	100
+EcO	EcPA	GSR	reference	window	0.25	0.25	17	18	5	17	17	6	6	11	0	0	35.2941176
+EcO	EcPA	GSR	reference	window	0.5	0.5	82	83	7	82	80	36	35	46	1	0	42.6829268
+EcO	EcPA	GSR	reference	nearest	50	0.437267447	50	51	6	50	49	24	24	25	1	0	48
+EcO	EcPA	GSR	reference	nearest	200	0.678306994	200	201	4	200	191	101	96	100	4	0	48
+EcO	EcPA	GSR	reference	nearest	500	0.922330598	500	501	5	500	471	254	239	247	14	0	47.8
+EcO	EcPA	GSR	reference quotient	window	0.1	0.1	1	2	1	1	1	1	1	0	0	0	100
+EcO	EcPA	GSR	reference quotient	window	0.25	0.25	26	27	3	26	25	10	10	15	1	0	38.4615385
+EcO	EcPA	GSR	reference quotient	window	0.5	0.5	181	182	8	181	176	92	89	90	2	0	49.1712707
+EcO	EcPA	GSR	reference quotient	nearest	50	0.333556097	50	51	5	50	49	23	23	26	1	0	46
+EcO	EcPA	GSR	reference quotient	nearest	200	0.513943037	201	202	7	201	194	104	100	98	3	0	49.7512438
+EcO	EcPA	GSR	reference quotient	nearest	500	0.687810908	506	507	5	506	482	257	245	249	12	0	48.4189723
+EcO	EcPA	GSR	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcO	EcPA	GSR	also detection change	window	0.25	0.25	1	2	2	1	1	0	0	1	0	0	0
+EcO	EcPA	GSR	also detection change	window	0.5	0.5	17	18	4	17	15	6	5	11	1	0	29.4117647
+EcO	EcPA	GSR	also detection change	nearest	50	0.651462107	50	51	4	50	46	20	17	32	1	0	34
+EcO	EcPA	GSR	also detection change	nearest	200	0.879026061	200	201	6	200	184	101	93	99	8	0	46.5
+EcO	EcPA	GSR	also detection change	nearest	500	1.05341966	500	501	3	500	468	243	228	255	17	0	45.6
+EcO	EcPA	GPX4	reference	window	0.1	0.1	7	8	2	7	1	7	1	6	0	0	14.2857143
+EcO	EcPA	GPX4	reference	window	0.25	0.25	37	38	5	37	13	37	13	24	0	0	35.1351351
+EcO	EcPA	GPX4	reference	window	0.5	0.5	161	162	2	161	43	153	40	116	5	0	24.8447205
+EcO	EcPA	GPX4	reference	nearest	50	0.280707704	50	51	6	50	18	48	17	32	1	0	34
+EcO	EcPA	GPX4	reference	nearest	200	0.566874475	200	201	2	200	49	191	46	148	6	0	23
+EcO	EcPA	GPX4	reference	nearest	500	1.07431172	500	501	3	500	104	475	94	391	15	0	18.8
+EcO	EcPA	GPX4	reference quotient	window	0.1	0.1	4	5	2	4	1	4	1	3	0	0	25
+EcO	EcPA	GPX4	reference quotient	window	0.25	0.25	60	61	7	60	24	57	23	35	2	0	38.3333333
+EcO	EcPA	GPX4	reference quotient	window	0.5	0.5	265	266	7	265	62	250	57	198	10	0	21.509434
+EcO	EcPA	GPX4	reference quotient	nearest	50	0.228924391	50	51	6	50	20	48	19	30	1	0	38
+EcO	EcPA	GPX4	reference quotient	nearest	200	0.435574935	200	201	4	200	53	187	49	142	9	0	24.5
+EcO	EcPA	GPX4	reference quotient	nearest	500	0.727948654	500	501	4	500	92	473	83	399	18	0	16.6
+EcO	EcPA	GPX4	also detection change	window	0.1	0.1	4	5	2	4	0	4	0	4	0	0	0
+EcO	EcPA	GPX4	also detection change	window	0.25	0.25	36	37	5	36	13	36	13	23	0	0	36.1111111
+EcO	EcPA	GPX4	also detection change	window	0.5	0.5	153	154	5	153	36	149	36	113	4	0	23.5294118
+EcO	EcPA	GPX4	also detection change	nearest	50	0.288248589	50	51	7	50	19	49	19	30	1	0	38
+EcO	EcPA	GPX4	also detection change	nearest	200	0.575409694	200	201	4	200	45	192	43	151	6	0	21.5
+EcO	EcPA	GPX4	also detection change	nearest	500	1.07653853	500	501	3	500	101	475	91	394	15	0	18.2
+EuE	Ctrl	GCLC	reference	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EuE	Ctrl	GCLC	reference	window	0.25	0.25	39	40	5	39	3	1	0	4	35	0	0
+EuE	Ctrl	GCLC	reference	window	0.5	0.5	284	285	1	284	43	15	3	52	229	0	1.05633803
+EuE	Ctrl	GCLC	reference	nearest	50	0.282399731	53	54	5	53	4	1	0	5	48	0	0
+EuE	Ctrl	GCLC	reference	nearest	200	0.433893176	200	201	5	200	33	10	2	39	159	0	1
+EuE	Ctrl	GCLC	reference	nearest	500	0.613276782	500	501	2	500	73	26	7	85	408	0	1.4
+EuE	Ctrl	GCLC	reference quotient	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EuE	Ctrl	GCLC	reference quotient	window	0.25	0.25	67	68	6	67	6	2	0	8	59	0	0
+EuE	Ctrl	GCLC	reference quotient	window	0.5	0.5	544	545	5	544	77	20	5	87	452	0	0.919117647
+EuE	Ctrl	GCLC	reference quotient	nearest	50	0.236760712	50	51	5	50	5	2	0	7	43	0	0
+EuE	Ctrl	GCLC	reference quotient	nearest	200	0.345135486	204	205	5	204	32	6	1	36	167	0	0.490196078
+EuE	Ctrl	GCLC	reference quotient	nearest	500	0.486535953	501	502	5	501	69	19	5	78	418	0	0.998003992
+EuE	Ctrl	GCLC	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EuE	Ctrl	GCLC	also detection change	window	0.25	0.25	9	10	2	9	1	0	0	1	8	0	0
+EuE	Ctrl	GCLC	also detection change	window	0.5	0.5	197	198	5	197	25	2	0	27	170	0	0
+EuE	Ctrl	GCLC	also detection change	nearest	50	0.351261589	52	53	4	52	8	1	0	9	43	0	0
+EuE	Ctrl	GCLC	also detection change	nearest	200	0.502041541	203	204	6	203	27	2	0	29	174	0	0
+EuE	Ctrl	GCLC	also detection change	nearest	500	0.657355959	500	501	8	500	58	12	2	66	432	0	0.4
+EuE	Ctrl	GCLM	reference	window	0.1	0.1	7	8	1	7	7	3	3	4	0	0	42.8571429
+EuE	Ctrl	GCLM	reference	window	0.25	0.25	77	78	5	77	75	35	34	42	1	0	44.1558442
+EuE	Ctrl	GCLM	reference	window	0.5	0.5	410	411	3	410	397	206	202	199	9	0	49.2682927
+EuE	Ctrl	GCLM	reference	nearest	50	0.209535524	50	51	4	50	49	21	21	28	1	0	42
+EuE	Ctrl	GCLM	reference	nearest	200	0.358705361	200	201	6	200	195	103	100	98	2	0	50
+EuE	Ctrl	GCLM	reference	nearest	500	0.543431172	500	501	4	500	481	248	242	245	13	0	48.4
+EuE	Ctrl	GCLM	reference quotient	window	0.1	0.1	10	11	1	10	10	4	4	6	0	0	40
+EuE	Ctrl	GCLM	reference quotient	window	0.25	0.25	169	170	7	169	163	80	77	89	3	0	45.5621302
+EuE	Ctrl	GCLM	reference quotient	window	0.5	0.5	727	728	5	727	703	347	340	370	17	0	46.7675378
+EuE	Ctrl	GCLM	reference quotient	nearest	50	0.159780444	51	52	2	51	49	23	23	26	2	0	45.0980392
+EuE	Ctrl	GCLM	reference quotient	nearest	200	0.271673324	200	201	8	200	194	100	97	100	3	0	48.5
+EuE	Ctrl	GCLM	reference quotient	nearest	500	0.419232988	500	501	7	500	488	248	244	248	8	0	48.8
+EuE	Ctrl	GCLM	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EuE	Ctrl	GCLM	also detection change	window	0.25	0.25	6	7	1	6	6	2	2	4	0	0	33.3333333
+EuE	Ctrl	GCLM	also detection change	window	0.5	0.5	119	120	4	119	113	52	50	65	4	0	42.0168067
+EuE	Ctrl	GCLM	also detection change	nearest	50	0.392400701	50	51	5	50	48	23	22	27	1	0	44
+EuE	Ctrl	GCLM	also detection change	nearest	200	0.564009624	200	201	6	200	189	88	85	107	8	0	42.5
+EuE	Ctrl	GCLM	also detection change	nearest	500	0.703682743	500	501	7	500	476	221	215	267	18	0	43
+EuE	Ctrl	GSS	reference	window	0.1	0.1	8	9	2	8	8	1	1	7	0	0	12.5
+EuE	Ctrl	GSS	reference	window	0.25	0.25	122	123	4	122	109	44	39	75	8	0	31.9672131
+EuE	Ctrl	GSS	reference	window	0.5	0.5	571	572	5	571	523	200	189	345	37	0	33.0998249
+EuE	Ctrl	GSS	reference	nearest	50	0.175861565	50	51	3	50	48	17	16	33	1	0	32
+EuE	Ctrl	GSS	reference	nearest	200	0.314704155	200	201	6	200	177	70	63	121	16	0	31.5
+EuE	Ctrl	GSS	reference	nearest	500	0.470147526	500	501	5	500	456	176	165	302	33	0	33
+EuE	Ctrl	GSS	reference quotient	window	0.1	0.1	15	16	2	15	14	4	4	10	1	0	26.6666667
+EuE	Ctrl	GSS	reference quotient	window	0.25	0.25	190	191	9	190	172	70	65	112	13	0	34.2105263
+EuE	Ctrl	GSS	reference quotient	window	0.5	0.5	844	845	5	844	774	267	253	535	56	0	29.9763033
+EuE	Ctrl	GSS	reference quotient	nearest	50	0.144006645	50	51	1	50	48	17	17	31	2	0	34
+EuE	Ctrl	GSS	reference quotient	nearest	200	0.255914994	204	205	9	204	185	75	70	120	14	0	34.3137255
+EuE	Ctrl	GSS	reference quotient	nearest	500	0.397706962	500	501	7	500	457	160	150	317	33	0	30
+EuE	Ctrl	GSS	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EuE	Ctrl	GSS	also detection change	window	0.25	0.25	5	6	4	5	2	1	0	3	2	0	0
+EuE	Ctrl	GSS	also detection change	window	0.5	0.5	131	132	7	131	102	36	28	82	21	0	21.3740458
+EuE	Ctrl	GSS	also detection change	nearest	50	0.40544153	50	51	7	50	36	13	9	31	10	0	18
+EuE	Ctrl	GSS	also detection change	nearest	200	0.555301392	200	201	4	200	161	55	46	124	30	0	23
+EuE	Ctrl	GSS	also detection change	nearest	500	0.688747056	500	501	6	500	429	126	113	329	58	0	22.6
+EuE	Ctrl	GSR	reference	window	0.1	0.1	2	3	2	2	0	2	0	2	0	0	0
+EuE	Ctrl	GSR	reference	window	0.25	0.25	24	25	3	24	6	22	5	18	1	0	20.8333333
+EuE	Ctrl	GSR	reference	window	0.5	0.5	134	135	6	134	17	117	15	104	15	0	11.1940299
+EuE	Ctrl	GSR	reference	nearest	50	0.323616741	50	51	4	50	9	47	8	40	2	0	16
+EuE	Ctrl	GSR	reference	nearest	200	0.598485082	200	201	6	200	18	177	16	163	21	0	8
+EuE	Ctrl	GSR	reference	nearest	500	0.828665428	501	502	10	501	39	455	35	424	42	0	6.98602794
+EuE	Ctrl	GSR	reference quotient	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EuE	Ctrl	GSR	reference quotient	window	0.25	0.25	49	50	3	49	9	46	8	39	2	0	16.3265306
+EuE	Ctrl	GSR	reference quotient	window	0.5	0.5	224	225	8	224	27	199	24	178	22	0	10.7142857
+EuE	Ctrl	GSR	reference quotient	nearest	50	0.254045623	52	53	3	52	9	49	8	42	2	0	15.3846154
+EuE	Ctrl	GSR	reference quotient	nearest	200	0.471756453	200	201	7	200	23	177	20	160	20	0	10
+EuE	Ctrl	GSR	reference quotient	nearest	500	0.667702932	504	505	10	504	46	464	43	424	37	0	8.53174603
+EuE	Ctrl	GSR	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EuE	Ctrl	GSR	also detection change	window	0.25	0.25	1	2	2	1	0	1	0	1	0	0	0
+EuE	Ctrl	GSR	also detection change	window	0.5	0.5	56	57	3	56	5	43	3	42	11	0	5.35714286
+EuE	Ctrl	GSR	also detection change	nearest	50	0.481016072	50	51	3	50	5	37	3	36	11	0	6
+EuE	Ctrl	GSR	also detection change	nearest	200	0.687857164	200	201	4	200	19	173	16	160	24	0	8
+EuE	Ctrl	GSR	also detection change	nearest	500	0.870716983	500	501	10	500	33	457	30	430	40	0	6
+EuE	Ctrl	GPX4	reference	window	0.1	0.1	4	5	3	4	0	2	0	2	2	0	0
+EuE	Ctrl	GPX4	reference	window	0.25	0.25	24	25	3	24	0	12	0	12	12	0	0
+EuE	Ctrl	GPX4	reference	window	0.5	0.5	88	89	5	88	1	46	1	45	42	0	1.13636364
+EuE	Ctrl	GPX4	reference	nearest	50	0.381115252	50	51	5	50	1	28	1	27	22	0	2
+EuE	Ctrl	GPX4	reference	nearest	200	0.797862912	200	201	7	200	7	102	2	105	93	0	1
+EuE	Ctrl	GPX4	reference	nearest	500	1.32074063	500	501	6	500	28	250	10	258	232	0	2
+EuE	Ctrl	GPX4	reference quotient	window	0.1	0.1	5	6	2	5	0	3	0	3	2	0	0
+EuE	Ctrl	GPX4	reference quotient	window	0.25	0.25	29	30	3	29	0	16	0	16	13	0	0
+EuE	Ctrl	GPX4	reference quotient	window	0.5	0.5	121	122	5	121	2	57	1	57	63	0	0.826446281
+EuE	Ctrl	GPX4	reference quotient	nearest	50	0.312429336	50	51	5	50	1	26	1	25	24	0	2
+EuE	Ctrl	GPX4	reference quotient	nearest	200	0.635505061	200	201	7	200	11	94	3	99	98	0	1.5
+EuE	Ctrl	GPX4	reference quotient	nearest	500	0.933392617	500	501	5	500	28	241	9	251	240	0	1.8
+EuE	Ctrl	GPX4	also detection change	window	0.1	0.1	4	5	3	4	0	2	0	2	2	0	0
+EuE	Ctrl	GPX4	also detection change	window	0.25	0.25	24	25	3	24	0	12	0	12	12	0	0
+EuE	Ctrl	GPX4	also detection change	window	0.5	0.5	88	89	5	88	1	46	1	45	42	0	1.13636364
+EuE	Ctrl	GPX4	also detection change	nearest	50	0.381115252	50	51	5	50	1	28	1	27	22	0	2
+EuE	Ctrl	GPX4	also detection change	nearest	200	0.797862912	200	201	7	200	7	102	2	105	93	0	1
+EuE	Ctrl	GPX4	also detection change	nearest	500	1.32074063	500	501	6	500	28	250	10	258	232	0	2
+EcPA	Ctrl	GCLC	reference	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcPA	Ctrl	GCLC	reference	window	0.25	0.25	39	40	5	39	5	0	0	5	34	0	0
+EcPA	Ctrl	GCLC	reference	window	0.5	0.5	284	285	6	284	35	5	0	40	244	0	0
+EcPA	Ctrl	GCLC	reference	nearest	50	0.282399731	53	54	6	53	7	0	0	7	46	0	0
+EcPA	Ctrl	GCLC	reference	nearest	200	0.433893176	200	201	4	200	29	4	0	33	167	0	0
+EcPA	Ctrl	GCLC	reference	nearest	500	0.613276782	500	501	8	500	65	10	1	73	426	0	0.2
+EcPA	Ctrl	GCLC	reference quotient	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcPA	Ctrl	GCLC	reference quotient	window	0.25	0.25	67	68	4	67	8	1	0	9	58	0	0
+EcPA	Ctrl	GCLC	reference quotient	window	0.5	0.5	544	545	8	544	71	7	1	76	467	0	0.183823529
+EcPA	Ctrl	GCLC	reference quotient	nearest	50	0.236760712	50	51	2	50	6	0	0	6	44	0	0
+EcPA	Ctrl	GCLC	reference quotient	nearest	200	0.345135486	204	205	7	204	30	4	0	34	170	0	0
+EcPA	Ctrl	GCLC	reference quotient	nearest	500	0.486535953	501	502	8	501	67	7	1	72	428	0	0.199600798
+EcPA	Ctrl	GCLC	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcPA	Ctrl	GCLC	also detection change	window	0.25	0.25	2	3	1	2	0	0	0	0	2	0	0
+EcPA	Ctrl	GCLC	also detection change	window	0.5	0.5	92	93	5	92	18	1	0	19	73	0	0
+EcPA	Ctrl	GCLC	also detection change	nearest	50	0.424955353	50	51	4	50	11	1	0	12	38	0	0
+EcPA	Ctrl	GCLC	also detection change	nearest	200	0.591574372	200	201	7	200	39	2	0	41	159	0	0
+EcPA	Ctrl	GCLC	also detection change	nearest	500	0.744742945	500	501	9	500	68	3	0	71	429	0	0
+EcPA	Ctrl	GCLM	reference	window	0.1	0.1	7	8	2	7	7	6	6	1	0	0	85.7142857
+EcPA	Ctrl	GCLM	reference	window	0.25	0.25	77	78	3	77	68	68	61	14	2	0	79.2207792
+EcPA	Ctrl	GCLM	reference	window	0.5	0.5	410	411	6	410	370	369	338	63	9	0	82.4390244
+EcPA	Ctrl	GCLM	reference	nearest	50	0.209535524	50	51	3	50	43	44	39	9	2	0	78
+EcPA	Ctrl	GCLM	reference	nearest	200	0.358705361	200	201	3	200	179	178	160	37	3	0	80
+EcPA	Ctrl	GCLM	reference	nearest	500	0.543431172	500	501	6	500	452	452	415	74	11	0	83
+EcPA	Ctrl	GCLM	reference quotient	window	0.1	0.1	10	11	2	10	10	9	9	1	0	0	90
+EcPA	Ctrl	GCLM	reference quotient	window	0.25	0.25	169	170	6	169	149	156	139	27	3	0	82.2485207
+EcPA	Ctrl	GCLM	reference quotient	window	0.5	0.5	727	728	7	727	664	654	608	102	17	0	83.6313618
+EcPA	Ctrl	GCLM	reference quotient	nearest	50	0.159780444	51	52	2	51	45	47	42	8	1	0	82.3529412
+EcPA	Ctrl	GCLM	reference quotient	nearest	200	0.271673324	200	201	6	200	177	184	165	31	4	0	82.5
+EcPA	Ctrl	GCLM	reference quotient	nearest	500	0.419232988	500	501	6	500	456	455	421	69	10	0	84.2
+EcPA	Ctrl	GCLM	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcPA	Ctrl	GCLM	also detection change	window	0.25	0.25	6	7	1	6	6	5	5	1	0	0	83.3333333
+EcPA	Ctrl	GCLM	also detection change	window	0.5	0.5	170	171	4	170	166	150	148	20	2	0	87.0588235
+EcPA	Ctrl	GCLM	also detection change	nearest	50	0.389720311	50	51	1	50	48	42	41	8	1	0	82
+EcPA	Ctrl	GCLM	also detection change	nearest	200	0.51599658	200	201	4	200	194	177	173	25	2	0	86.5
+EcPA	Ctrl	GCLM	also detection change	nearest	500	0.631115051	500	501	6	500	474	444	426	66	8	0	85.2
+EcPA	Ctrl	GSS	reference	window	0.1	0.1	8	9	6	8	3	2	0	5	3	0	0
+EcPA	Ctrl	GSS	reference	window	0.25	0.25	122	123	5	122	49	61	25	60	37	0	20.4918033
+EcPA	Ctrl	GSS	reference	window	0.5	0.5	571	572	5	571	250	329	158	263	150	0	27.6707531
+EcPA	Ctrl	GSS	reference	nearest	50	0.175861565	50	51	3	50	24	22	12	22	16	0	24
+EcPA	Ctrl	GSS	reference	nearest	200	0.314704155	200	201	7	200	79	100	43	93	64	0	21.5
+EcPA	Ctrl	GSS	reference	nearest	500	0.470147526	500	501	6	500	219	280	134	231	135	0	26.8
+EcPA	Ctrl	GSS	reference quotient	window	0.1	0.1	15	16	2	15	8	5	2	9	4	0	13.3333333
+EcPA	Ctrl	GSS	reference quotient	window	0.25	0.25	190	191	3	190	79	95	37	100	53	0	19.4736842
+EcPA	Ctrl	GSS	reference quotient	window	0.5	0.5	844	845	5	844	363	476	228	383	233	0	27.014218
+EcPA	Ctrl	GSS	reference quotient	nearest	50	0.144006645	50	51	3	50	23	22	12	21	17	0	24
+EcPA	Ctrl	GSS	reference quotient	nearest	200	0.255914994	204	205	3	204	85	103	41	106	57	0	20.0980392
+EcPA	Ctrl	GSS	reference quotient	nearest	500	0.397706962	500	501	4	500	221	270	130	231	139	0	26
+EcPA	Ctrl	GSS	also detection change	window	0.1	0.1	1	2	2	1	1	0	0	1	0	0	0
+EcPA	Ctrl	GSS	also detection change	window	0.25	0.25	16	17	5	16	2	5	0	7	9	0	0
+EcPA	Ctrl	GSS	also detection change	window	0.5	0.5	211	212	5	211	56	93	22	105	84	0	10.4265403
+EcPA	Ctrl	GSS	also detection change	nearest	50	0.346605647	50	51	2	50	10	19	3	23	24	0	6
+EcPA	Ctrl	GSS	also detection change	nearest	200	0.493260725	200	201	5	200	53	87	20	100	80	0	10
+EcPA	Ctrl	GSS	also detection change	nearest	500	0.641610156	500	501	6	500	146	232	71	236	193	0	14.2
+EcPA	Ctrl	GSR	reference	window	0.1	0.1	2	3	1	2	1	2	1	1	0	0	50
+EcPA	Ctrl	GSR	reference	window	0.25	0.25	24	25	2	24	7	21	7	14	3	0	29.1666667
+EcPA	Ctrl	GSR	reference	window	0.5	0.5	134	135	4	134	17	111	14	100	20	0	10.4477612
+EcPA	Ctrl	GSR	reference	nearest	50	0.323616741	50	51	3	50	12	43	12	31	7	0	24
+EcPA	Ctrl	GSR	reference	nearest	200	0.598485082	200	201	4	200	21	169	18	154	28	0	9
+EcPA	Ctrl	GSR	reference	nearest	500	0.828665428	501	502	8	501	60	439	56	387	58	0	11.1776447
+EcPA	Ctrl	GSR	reference quotient	window	0.1	0.1	1	2	2	1	0	1	0	1	0	0	0
+EcPA	Ctrl	GSR	reference quotient	window	0.25	0.25	49	50	2	49	11	44	11	33	5	0	22.4489796
+EcPA	Ctrl	GSR	reference quotient	window	0.5	0.5	224	225	5	224	28	194	24	174	26	0	10.7142857
+EcPA	Ctrl	GSR	reference quotient	nearest	50	0.254045623	52	53	2	52	11	47	11	36	5	0	21.1538462
+EcPA	Ctrl	GSR	reference quotient	nearest	200	0.471756453	200	201	5	200	25	173	21	156	23	0	10.5
+EcPA	Ctrl	GSR	reference quotient	nearest	500	0.667702932	504	505	7	504	58	444	54	394	56	0	10.7142857
+EcPA	Ctrl	GSR	also detection change	window	0.1	0.1	0	1	1	0	0	0	0	0	0	0	NA
+EcPA	Ctrl	GSR	also detection change	window	0.25	0.25	6	7	1	6	2	6	2	4	0	0	33.3333333
+EcPA	Ctrl	GSR	also detection change	window	0.5	0.5	77	78	5	77	7	66	6	61	10	0	7.79220779
+EcPA	Ctrl	GSR	also detection change	nearest	50	0.449088096	50	51	3	50	6	45	6	39	5	0	12
+EcPA	Ctrl	GSR	also detection change	nearest	200	0.659442086	200	201	2	200	14	177	13	165	22	0	6.5
+EcPA	Ctrl	GSR	also detection change	nearest	500	0.865425154	500	501	6	500	51	449	49	402	49	0	9.8
+EcPA	Ctrl	GPX4	reference	window	0.1	0.1	4	5	1	4	0	0	0	0	4	0	0
+EcPA	Ctrl	GPX4	reference	window	0.25	0.25	24	25	3	24	0	3	0	3	21	0	0
+EcPA	Ctrl	GPX4	reference	window	0.5	0.5	88	89	3	88	1	4	1	3	84	0	1.13636364
+EcPA	Ctrl	GPX4	reference	nearest	50	0.381115252	50	51	3	50	1	4	1	3	46	0	2
+EcPA	Ctrl	GPX4	reference	nearest	200	0.797862912	200	201	1	200	8	8	4	8	188	0	2
+EcPA	Ctrl	GPX4	reference	nearest	500	1.32074063	500	501	1	500	26	11	5	27	468	0	1
+EcPA	Ctrl	GPX4	reference quotient	window	0.1	0.1	5	6	1	5	0	0	0	0	5	0	0
+EcPA	Ctrl	GPX4	reference quotient	window	0.25	0.25	29	30	3	29	0	3	0	3	26	0	0
+EcPA	Ctrl	GPX4	reference quotient	window	0.5	0.5	121	122	3	121	3	5	2	4	115	0	1.65289256
+EcPA	Ctrl	GPX4	reference quotient	nearest	50	0.312429336	50	51	3	50	1	4	1	3	46	0	2
+EcPA	Ctrl	GPX4	reference quotient	nearest	200	0.635505061	200	201	1	200	12	8	4	12	184	0	2
+EcPA	Ctrl	GPX4	reference quotient	nearest	500	0.933392617	500	501	2	500	25	12	6	25	469	0	1.2
+EcPA	Ctrl	GPX4	also detection change	window	0.1	0.1	4	5	1	4	0	0	0	0	4	0	0
+EcPA	Ctrl	GPX4	also detection change	window	0.25	0.25	23	24	3	23	0	3	0	3	20	0	0
+EcPA	Ctrl	GPX4	also detection change	window	0.5	0.5	88	89	3	88	1	4	1	3	84	0	1.13636364
+EcPA	Ctrl	GPX4	also detection change	nearest	50	0.381115252	50	51	3	50	1	4	1	3	46	0	2
+EcPA	Ctrl	GPX4	also detection change	nearest	200	0.797862912	200	201	1	200	8	8	4	8	188	0	2
+EcPA	Ctrl	GPX4	also detection change	nearest	500	1.32074063	500	501	1	500	26	11	5	27	468	0	1

@@ -1,0 +1,5 @@
+assumed_scale	assumed_mean_over	one_detection_rows	near_integer	fraction_near_integer	compatible_with_upper_limit
+8855	all	55761	54833	0.983357544	55761
+8855	positive only	55761	0	0	1
+10000	all	55761	17	0.000304872581	55380
+10000	positive only	55761	0	0	1

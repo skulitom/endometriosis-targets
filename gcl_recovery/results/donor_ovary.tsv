@@ -1,0 +1,13 @@
+test	additional_ovarian_class	outcome	baseline_profiles	baseline_donor_codes	baseline_nucleus_codes	both_GCL_positive_means	compatible_follow_up_in_atlas	relative_rate	half_return_hours	status
+lesion stroma	theca	new synthesis	1431	6	5	5	False	NA	NA	unresolved
+lesion stroma	theca	reduced pool return	1431	6	5	5	False	NA	NA	unresolved
+lesion stroma	theca	total equivalent return	1431	6	5	5	False	NA	NA	unresolved
+lesion stroma	epithelial	new synthesis	621	6	5	4	False	NA	NA	unresolved
+lesion stroma	epithelial	reduced pool return	621	6	5	4	False	NA	NA	unresolved
+lesion stroma	epithelial	total equivalent return	621	6	5	4	False	NA	NA	unresolved
+lesion epithelium	theca	new synthesis	1431	6	5	5	False	NA	NA	unresolved
+lesion epithelium	theca	reduced pool return	1431	6	5	5	False	NA	NA	unresolved
+lesion epithelium	theca	total equivalent return	1431	6	5	5	False	NA	NA	unresolved
+lesion epithelium	epithelial	new synthesis	621	6	5	4	False	NA	NA	unresolved
+lesion epithelium	epithelial	reduced pool return	621	6	5	4	False	NA	NA	unresolved
+lesion epithelium	epithelial	total equivalent return	621	6	5	4	False	NA	NA	unresolved

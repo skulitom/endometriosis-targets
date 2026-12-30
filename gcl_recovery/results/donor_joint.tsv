@@ -1,0 +1,73 @@
+lesion	reference	selection	minimum_cells	measure	C_lower_M_higher_compatible	C_lower_M_higher_required	C_higher_M_lower_compatible	C_higher_M_lower_required	both_lower_compatible	both_lower_required	both_higher_compatible	both_higher_required	class_coverage
+EcO	Ctrl	separate groups	1	detection	True	False	True	False	True	False	True	False	True
+EcO	Ctrl	separate groups	1	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcO	Ctrl	separate groups	1	signal_scale	True	False	True	False	True	False	True	False	True
+EcO	Ctrl	separate groups	10	detection	True	False	False	False	False	False	True	False	True
+EcO	Ctrl	separate groups	10	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcO	Ctrl	separate groups	10	signal_scale	True	False	True	False	True	False	True	False	True
+EcO	Ctrl	separate groups	50	detection	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	Ctrl	separate groups	50	signal_relaxed	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	Ctrl	separate groups	50	signal_scale	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	paired both classes	1	detection	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired both classes	1	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired both classes	1	signal_scale	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired both classes	10	detection	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired both classes	10	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired both classes	10	signal_scale	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired both classes	50	detection	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	paired both classes	50	signal_relaxed	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	paired both classes	50	signal_scale	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	paired class	1	detection	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired class	1	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired class	1	signal_scale	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired class	10	detection	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired class	10	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired class	10	signal_scale	True	False	True	False	True	False	True	False	True
+EcO	EuE	paired class	50	detection	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	paired class	50	signal_relaxed	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	paired class	50	signal_scale	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	separate groups	1	detection	True	False	True	False	True	False	True	False	True
+EcO	EuE	separate groups	1	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcO	EuE	separate groups	1	signal_scale	True	False	True	False	True	False	True	False	True
+EcO	EuE	separate groups	10	detection	True	False	True	False	True	False	True	False	True
+EcO	EuE	separate groups	10	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcO	EuE	separate groups	10	signal_scale	True	False	True	False	True	False	True	False	True
+EcO	EuE	separate groups	50	detection	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	separate groups	50	signal_relaxed	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcO	EuE	separate groups	50	signal_scale	NA	NA	NA	NA	NA	NA	NA	NA	False
+EcP	Ctrl	separate groups	1	detection	True	False	True	False	True	False	True	False	True
+EcP	Ctrl	separate groups	1	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	Ctrl	separate groups	1	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	Ctrl	separate groups	10	detection	True	False	True	False	True	False	True	False	True
+EcP	Ctrl	separate groups	10	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	Ctrl	separate groups	10	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	Ctrl	separate groups	50	detection	True	False	True	False	True	False	True	False	True
+EcP	Ctrl	separate groups	50	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	Ctrl	separate groups	50	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	1	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	1	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	1	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	10	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	10	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	10	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	50	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	50	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired both classes	50	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	1	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	1	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	1	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	10	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	10	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	10	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	50	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	50	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	paired class	50	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	1	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	1	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	1	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	10	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	10	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	10	signal_scale	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	50	detection	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	50	signal_relaxed	True	False	True	False	True	False	True	False	True
+EcP	EuE	separate groups	50	signal_scale	True	False	True	False	True	False	True	False	True

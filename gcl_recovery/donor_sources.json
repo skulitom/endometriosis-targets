@@ -1,0 +1,58 @@
+{
+  "added": {
+    "ge_composition.csv": {
+      "bytes": 15226,
+      "group": "donor",
+      "role": "Group sizes for arithmetic bounds and composition only",
+      "sha256": "7ac05593653dc524cc5f8ad08e5d5df4d18fa61ca14e43e0a8f0229bc93c9edc",
+      "url": "https://raw.githubusercontent.com/shahdhossam000/endometriosis-gene-expression-ml/4a3d281fb886ab1d0262b1bca29e18a444fdcfea/results/CellComposition/CellComposition_all_patients.csv"
+    },
+    "ge_means.csv": {
+      "bytes": 707,
+      "group": "donor",
+      "role": "Reference composition means",
+      "sha256": "d5526cc9c00c438817e5c7f460dc8a1777726807678a7c35bde9b913bb038129",
+      "url": "https://raw.githubusercontent.com/shahdhossam000/endometriosis-gene-expression-ml/4a3d281fb886ab1d0262b1bca29e18a444fdcfea/results/CellComposition/CellComposition_paired_statistics.csv"
+    },
+    "ge_method.txt": {
+      "bytes": 21240,
+      "group": "donor",
+      "role": "R pipeline, normalization and filtering, read only as text",
+      "sha256": "fae2cc73cb314bc02b23a788091f4edb287f09c70b017d6410560b11b615adfa",
+      "url": "https://raw.githubusercontent.com/shahdhossam000/endometriosis-gene-expression-ml/4a3d281fb886ab1d0262b1bca29e18a444fdcfea/scripts/01_r_pipeline/01_endometriosis_pipeline.R"
+    },
+    "ge_pairing.csv": {
+      "bytes": 8239,
+      "group": "donor",
+      "role": "Check contributor overlap and class counts",
+      "sha256": "ed4c63fc545fc2c7f6a4ee370ef37fd4dd78df6db34d02a57263ff2abc7030e4",
+      "url": "https://raw.githubusercontent.com/shahdhossam000/endometriosis-gene-expression-ml/4a3d281fb886ab1d0262b1bca29e18a444fdcfea/results/CellComposition/CellComposition_paired_EcP_EuE.csv"
+    },
+    "ge_readme.txt": {
+      "bytes": 16931,
+      "group": "donor",
+      "role": "Public study description and stromal contrast",
+      "sha256": "7660848089491d253f0c4b1504f3d4cae7513e591198058e2bfe25f714cd6222",
+      "url": "https://raw.githubusercontent.com/shahdhossam000/endometriosis-gene-expression-ml/4a3d281fb886ab1d0262b1bca29e18a444fdcfea/README.md"
+    },
+    "ge_stromal.csv": {
+      "bytes": 2426518,
+      "group": "donor",
+      "role": "Stromal paired comparison, all genes",
+      "sha256": "efb347837730a34a5da151976bb56743a938af1f54a4a2f70b7a015e814a7ed4",
+      "url": "https://raw.githubusercontent.com/shahdhossam000/endometriosis-gene-expression-ml/4a3d281fb886ab1d0262b1bca29e18a444fdcfea/results/pathway_analysis/Stromal_EcP_vs_EuE_all_genes.csv"
+    },
+    "ge_subset.csv": {
+      "bytes": 96521,
+      "group": "donor",
+      "role": "Stromal gene subset from the same summary",
+      "sha256": "ea12162700b0340d418a4f15de5c5b2b797ee7e09388d12384a1d495d7502be4",
+      "url": "https://raw.githubusercontent.com/shahdhossam000/endometriosis-gene-expression-ml/4a3d281fb886ab1d0262b1bca29e18a444fdcfea/results/pathway_analysis/Stromal_EcP_vs_EuE_significant_genes.csv"
+    }
+  },
+  "reuse": {
+    "GSE179640_pseudobulk_samples.tsv": "dfa8ade86282610c9babd7c36a15b9cc9ff9f01e9c82c644acf03d2ce7cb54cc",
+    "GeneExplorer.zip": "6f2677f5f85dca3186197515f3e5045780ed8386df7003da6cd5541b25d0afdd",
+    "m0_GSE179640_samples.tsv": "ef98eea9eb4d105d64f5413c2e14363a798aedfeb338a2e21e3a4dc800683273"
+  }
+}

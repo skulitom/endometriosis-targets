@@ -1,0 +1,11 @@
+site	class	study_donor_codes	contributing_codes_pooled	contributing_codes_alternate	contributing_codes_shared	cells_pooled	cells_alternate	alternate_sum_library_per_cell
+EcP	Stromal	8	8	8	8	6723	6673	14916.5927
+EcP	Epithelial	8	7	7	7	1505	1968	20357.7876
+EcO	Stromal	4	4	4	4	15288	15496	8287.65449
+EcO	Epithelial	4	3	1	1	30	22	NA
+Ctrl	Stromal	3	3	3	3	2445	2008	8333.83914
+Ctrl	Epithelial	3	3	3	3	6560	7709	21740.7419
+EuE	Stromal	9	9	9	9	10328	11313	14928.4462
+EuE	Epithelial	9	9	9	9	7507	8417	21270.1779
+EcPA	Stromal	6	6	6	6	2780	2201	13150.8869
+EcPA	Epithelial	6	5	5	5	1123	1365	21049.9473

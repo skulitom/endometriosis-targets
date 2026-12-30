@@ -37,6 +37,18 @@ The [follow-up report](REPRODUCTIVE.md) explains the source contrasts and their 
 | [Ion coverage](results/ion_check.tsv) · [Candidates](results/ion_matches.tsv) · [Group results](results/ion_context.tsv) · [Cross-mode readings](results/ion_labels.tsv) · [Audit](results/ion_audit.json) | The processed fluid tables did not resolve GSH or GSSG. |
 | [Search log](context_queries.tsv) · [Secondary triage](results/secondary_leads.json) | Discovery only. No kinetic estimates from generated summaries. |
 
+## Donor contributions and peritoneal references
+
+[Results, assumptions and verification](DONORS.md)
+
+| Files | Interpretation |
+|---|---|
+| [Contributor counts](results/donor_sources.tsv) · [Coverage](results/donor_coverage.tsv) · [Mix](results/donor_mix.tsv) · [Audit](results/donor_audit.json) | GSE179640 has only three control donors. Both classes in lesion and own lining are represented for seven peritoneal and two ovarian lesion donors. |
+| [Components](results/donor_components.tsv) · [Sites](results/donor_site.tsv) · [Scale check](results/donor_scale.tsv) · [Gene counts](results/donor_complexity.tsv) | A lower average with more detections means less average signal per detection on the reported scale. Capture and normalization can change this quantity. |
+| [Separate matches](results/donor_background.tsv) · [Common matches](results/donor_common.tsv) | The epithelial GCLC quotient is close to 1 against adjacent peritoneal tissue. The ranking depends on the reference. |
+| [Limits](results/donor_bounds.tsv) · [Joint](results/donor_joint.tsv) · [Paired](results/donor_pair_directions.tsv) · [Variation](results/donor_heterogeneity.tsv) | Individual directions are unidentified from pooled RNA. Mathematical bounds describe feasible allocations under stated assumptions. |
+| [Stromal model](results/donor_stromal.tsv) · [Additional ovarian comparisons](results/donor_ovary.tsv) | A second processing of the same study gives an eight-pair stromal RNA estimate. Twelve more kinetic comparisons for theca and ovarian epithelial cells remain unresolved. |
+
 ## Whole tissue versus a cell type
 
 | Files | Interpretation |

@@ -1,0 +1,721 @@
+lesion	reference	selection	class	minimum_cells	gene	lesion_codes	reference_codes	measure	direction	lesion_low	lesion_high	reference_low	reference_high	difference_low	difference_high
+EcP	Ctrl	separate groups	Stromal	1	GCLC	8	3	detection	either sign	0.0335378323	0.481666667	0.0486714023	0.339591568	-0.306053736	0.432995264
+EcP	Ctrl	separate groups	Stromal	1	GCLC	8	3	signal_relaxed	either sign	0.0172467946	0.795630431	0.0398732143	0.304333509	-0.287086715	0.755757217
+EcP	Ctrl	separate groups	Stromal	1	GCLC	8	3	signal_scale	either sign	0.0172467946	0.705226181	0.0398732143	0.301627382	-0.284380587	0.665352967
+EcP	Ctrl	separate groups	Stromal	1	GCLM	8	3	detection	either sign	0.0518916155	0.549715909	0.0584056827	0.351778656	-0.299887041	0.491310226
+EcP	Ctrl	separate groups	Stromal	1	GCLM	8	3	signal_relaxed	either sign	0.0276900429	1.27739915	0.0428136285	0.326776309	-0.299086266	1.23458552
+EcP	Ctrl	separate groups	Stromal	1	GCLM	8	3	signal_scale	either sign	0.0276900429	1.12092924	0.0428136285	0.318800355	-0.291110312	1.07811561
+EcP	Ctrl	separate groups	Stromal	1	GSS	8	3	detection	either sign	0.088803681	0.65473301	0.0623520126	0.356719368	-0.267915687	0.592380997
+EcP	Ctrl	separate groups	Stromal	1	GSS	8	3	signal_relaxed	either sign	0.0460588586	2.12479074	0.044498164	0.339633577	-0.293574719	2.08029258
+EcP	Ctrl	separate groups	Stromal	1	GSS	8	3	signal_scale	either sign	0.0460588586	1.63552705	0.044498164	0.329521207	-0.283462348	1.59102888
+EcP	Ctrl	separate groups	Stromal	1	GSR	8	3	detection	either sign	0.0511758691	0.547506313	0.0505130229	0.341897233	-0.290721364	0.49699329
+EcP	Ctrl	separate groups	Stromal	1	GSR	8	3	signal_relaxed	either sign	0.0269344587	1.24254248	0.0388971671	0.2968838	-0.269949341	1.20364532
+EcP	Ctrl	separate groups	Stromal	1	GSR	8	3	signal_scale	either sign	0.0269344587	1.08868663	0.0388971671	0.293180678	-0.266246219	1.04978947
+EcP	Ctrl	separate groups	Stromal	1	GPX4	8	3	detection	either sign	0.579166667	0.97392638	0.728915663	0.964483031	-0.385316364	0.245010718
+EcP	Ctrl	separate groups	Stromal	1	GPX4	8	3	signal_relaxed	either sign	0.51456356	23.737885	1.21329757	9.26053023	-8.74596667	22.5245874
+EcP	Ctrl	separate groups	Stromal	1	GPX4	8	3	signal_scale	either sign	0.536753358	5.09519637	1.22357934	4.04531654	-3.50856318	3.87161703
+EcP	Ctrl	separate groups	Epithelial	1	GCLC	7	3	detection	either sign	0.163763066	0.609099804	0.232107023	0.422812193	-0.259049127	0.376992781
+EcP	Ctrl	separate groups	Epithelial	1	GCLC	7	3	signal_relaxed	either sign	0.0642863167	3.67235584	0.118884279	0.231421872	-0.167135555	3.55347156
+EcP	Ctrl	separate groups	Epithelial	1	GCLC	7	3	signal_scale	either sign	0.064787016	1.48701784	0.118884279	0.228960412	-0.164173396	1.36813356
+EcP	Ctrl	separate groups	Epithelial	1	GCLM	7	3	detection	either sign	0.244337979	0.699608611	0.243143813	0.439036382	-0.194698402	0.456464798
+EcP	Ctrl	separate groups	Epithelial	1	GCLM	7	3	signal_relaxed	either sign	0.10717733	6.122505	0.116681184	0.227133294	-0.119955963	6.00582382
+EcP	Ctrl	separate groups	Epithelial	1	GCLM	7	3	signal_scale	either sign	0.109607808	1.69422387	0.116681184	0.224225526	-0.114617718	1.57754269
+EcP	Ctrl	separate groups	Epithelial	1	GSS	7	3	detection	either sign	0.216898955	0.668786693	0.242920847	0.43870862	-0.221809665	0.425865845
+EcP	Ctrl	separate groups	Epithelial	1	GSS	7	3	signal_relaxed	either sign	0.0831206894	4.74826938	0.104153078	0.2027459	-0.11962521	4.6441163
+EcP	Ctrl	separate groups	Epithelial	1	GSS	7	3	signal_scale	either sign	0.0848939994	1.57401947	0.104153078	0.199847148	-0.114953149	1.46986639
+EcP	Ctrl	separate groups	Epithelial	1	GSR	7	3	detection	either sign	0.276132404	0.733013937	0.332552954	0.570468699	-0.294336295	0.400460983
+EcP	Ctrl	separate groups	Epithelial	1	GSR	7	3	signal_relaxed	either sign	0.122645893	7.00614665	0.172752441	0.336282422	-0.213636528	6.8333942
+EcP	Ctrl	separate groups	Epithelial	1	GSR	7	3	signal_scale	either sign	0.125837851	1.76814216	0.172752441	0.329759103	-0.203921252	1.59538972
+EcP	Ctrl	separate groups	Epithelial	1	GPX4	7	3	detection	either sign	0.685004437	0.959987496	0.950086806	0.974358974	-0.289354538	0.00990069054
+EcP	Ctrl	separate groups	Epithelial	1	GPX4	7	3	signal_relaxed	either sign	0.623030001	35.5905888	1.19767745	2.33141639	-1.70838639	34.3929114
+EcP	Ctrl	separate groups	Epithelial	1	GPX4	7	3	signal_scale	either sign	0.644628317	3.55984397	1.21841404	2.29753387	-1.65290555	2.34142993
+EcP	Ctrl	separate groups	Stromal	10	GCLC	8	3	detection	either sign	0.0335378323	0.481666667	0.0486714023	0.339591568	-0.306053736	0.432995264
+EcP	Ctrl	separate groups	Stromal	10	GCLC	8	3	signal_relaxed	either sign	0.0172467946	0.795630431	0.0398732143	0.304333509	-0.287086715	0.755757217
+EcP	Ctrl	separate groups	Stromal	10	GCLC	8	3	signal_scale	either sign	0.0172467946	0.705226181	0.0398732143	0.301627382	-0.284380587	0.665352967
+EcP	Ctrl	separate groups	Stromal	10	GCLM	8	3	detection	either sign	0.0518916155	0.549715909	0.0584056827	0.351778656	-0.299887041	0.491310226
+EcP	Ctrl	separate groups	Stromal	10	GCLM	8	3	signal_relaxed	either sign	0.0276900429	1.27739915	0.0428136285	0.326776309	-0.299086266	1.23458552
+EcP	Ctrl	separate groups	Stromal	10	GCLM	8	3	signal_scale	either sign	0.0276900429	1.12092924	0.0428136285	0.318800355	-0.291110312	1.07811561
+EcP	Ctrl	separate groups	Stromal	10	GSS	8	3	detection	either sign	0.088803681	0.65473301	0.0623520126	0.356719368	-0.267915687	0.592380997
+EcP	Ctrl	separate groups	Stromal	10	GSS	8	3	signal_relaxed	either sign	0.0460588586	2.12479074	0.044498164	0.339633577	-0.293574719	2.08029258
+EcP	Ctrl	separate groups	Stromal	10	GSS	8	3	signal_scale	either sign	0.0460588586	1.63552705	0.044498164	0.329521207	-0.283462348	1.59102888
+EcP	Ctrl	separate groups	Stromal	10	GSR	8	3	detection	either sign	0.0511758691	0.547506313	0.0505130229	0.341897233	-0.290721364	0.49699329
+EcP	Ctrl	separate groups	Stromal	10	GSR	8	3	signal_relaxed	either sign	0.0269344587	1.24254248	0.0388971671	0.2968838	-0.269949341	1.20364532
+EcP	Ctrl	separate groups	Stromal	10	GSR	8	3	signal_scale	either sign	0.0269344587	1.08868663	0.0388971671	0.293180678	-0.266246219	1.04978947
+EcP	Ctrl	separate groups	Stromal	10	GPX4	8	3	detection	either sign	0.579166667	0.97392638	0.728915663	0.964483031	-0.385316364	0.245010718
+EcP	Ctrl	separate groups	Stromal	10	GPX4	8	3	signal_relaxed	either sign	0.51456356	23.737885	1.21329757	9.26053023	-8.74596667	22.5245874
+EcP	Ctrl	separate groups	Stromal	10	GPX4	8	3	signal_scale	either sign	0.536753358	5.09519637	1.22357934	4.04531654	-3.50856318	3.87161703
+EcP	Ctrl	separate groups	Epithelial	10	GCLC	6	3	detection	either sign	0.18699187	0.548515982	0.232107023	0.422812193	-0.235820323	0.316408958
+EcP	Ctrl	separate groups	Epithelial	10	GCLC	6	3	signal_relaxed	either sign	0	0.393969209	0.118884279	0.231421872	-0.231421872	0.27508493
+EcP	Ctrl	separate groups	Epithelial	10	GCLC	6	3	signal_scale	either sign	0.0489700598	0.358425555	0.118884279	0.228960412	-0.179990353	0.239541276
+EcP	Ctrl	separate groups	Epithelial	10	GCLM	6	3	detection	either sign	0.280995935	0.654109589	0.243143813	0.439036382	-0.158040447	0.410965776
+EcP	Ctrl	separate groups	Epithelial	10	GCLM	6	3	signal_relaxed	either sign	0	0.65682046	0.116681184	0.227133294	-0.227133294	0.540139276
+EcP	Ctrl	separate groups	Epithelial	10	GCLM	6	3	signal_scale	either sign	0.101260984	0.600165926	0.116681184	0.224225526	-0.122964542	0.483484742
+EcP	Ctrl	separate groups	Epithelial	10	GSS	6	3	detection	either sign	0.24898374	0.618150685	0.242920847	0.43870862	-0.18972488	0.375229838
+EcP	Ctrl	separate groups	Epithelial	10	GSS	6	3	signal_relaxed	either sign	0	0.509392884	0.104153078	0.2027459	-0.2027459	0.405239806
+EcP	Ctrl	separate groups	Epithelial	10	GSS	6	3	signal_scale	either sign	0.0724282071	0.45992746	0.104153078	0.199847148	-0.127418941	0.355774383
+EcP	Ctrl	separate groups	Epithelial	10	GSR	6	3	detection	either sign	0.318089431	0.692581301	0.332552954	0.570468699	-0.252379268	0.360028347
+EcP	Ctrl	separate groups	Epithelial	10	GSR	6	3	signal_relaxed	either sign	0	0.751617265	0.172752441	0.336282422	-0.336282422	0.578864823
+EcP	Ctrl	separate groups	Epithelial	10	GSR	6	3	signal_scale	either sign	0.120196034	0.686361411	0.172752441	0.329759103	-0.209563069	0.513608969
+EcP	Ctrl	separate groups	Epithelial	10	GPX4	6	3	detection	either sign	0.790890269	0.956236324	0.950086806	0.974358974	-0.183468705	0.0061495183
+EcP	Ctrl	separate groups	Epithelial	10	GPX4	6	3	signal_relaxed	either sign	0	3.81814746	1.19767745	2.33141639	-2.33141639	2.62047001
+EcP	Ctrl	separate groups	Epithelial	10	GPX4	6	3	signal_scale	either sign	0.725093819	2.71315776	1.21841404	2.29753387	-1.57244005	1.49474371
+EcP	Ctrl	separate groups	Stromal	50	GCLC	8	3	detection	either sign	0.0335378323	0.481666667	0.0486714023	0.339591568	-0.306053736	0.432995264
+EcP	Ctrl	separate groups	Stromal	50	GCLC	8	3	signal_relaxed	either sign	0.0172467946	0.795630431	0.0398732143	0.304333509	-0.287086715	0.755757217
+EcP	Ctrl	separate groups	Stromal	50	GCLC	8	3	signal_scale	either sign	0.0172467946	0.705226181	0.0398732143	0.301627382	-0.284380587	0.665352967
+EcP	Ctrl	separate groups	Stromal	50	GCLM	8	3	detection	either sign	0.0518916155	0.549715909	0.0584056827	0.351778656	-0.299887041	0.491310226
+EcP	Ctrl	separate groups	Stromal	50	GCLM	8	3	signal_relaxed	either sign	0.0276900429	1.27739915	0.0428136285	0.326776309	-0.299086266	1.23458552
+EcP	Ctrl	separate groups	Stromal	50	GCLM	8	3	signal_scale	either sign	0.0276900429	1.12092924	0.0428136285	0.318800355	-0.291110312	1.07811561
+EcP	Ctrl	separate groups	Stromal	50	GSS	8	3	detection	either sign	0.088803681	0.65473301	0.0623520126	0.356719368	-0.267915687	0.592380997
+EcP	Ctrl	separate groups	Stromal	50	GSS	8	3	signal_relaxed	either sign	0.0460588586	2.12479074	0.044498164	0.339633577	-0.293574719	2.08029258
+EcP	Ctrl	separate groups	Stromal	50	GSS	8	3	signal_scale	either sign	0.0460588586	1.63552705	0.044498164	0.329521207	-0.283462348	1.59102888
+EcP	Ctrl	separate groups	Stromal	50	GSR	8	3	detection	either sign	0.0511758691	0.547506313	0.0505130229	0.341897233	-0.290721364	0.49699329
+EcP	Ctrl	separate groups	Stromal	50	GSR	8	3	signal_relaxed	either sign	0.0269344587	1.24254248	0.0388971671	0.2968838	-0.269949341	1.20364532
+EcP	Ctrl	separate groups	Stromal	50	GSR	8	3	signal_scale	either sign	0.0269344587	1.08868663	0.0388971671	0.293180678	-0.266246219	1.04978947
+EcP	Ctrl	separate groups	Stromal	50	GPX4	8	3	detection	either sign	0.579166667	0.97392638	0.728915663	0.964483031	-0.385316364	0.245010718
+EcP	Ctrl	separate groups	Stromal	50	GPX4	8	3	signal_relaxed	either sign	0.51456356	23.737885	1.21329757	9.26053023	-8.74596667	22.5245874
+EcP	Ctrl	separate groups	Stromal	50	GPX4	8	3	signal_scale	either sign	0.536753358	5.09519637	1.22357934	4.04531654	-3.50856318	3.87161703
+EcP	Ctrl	separate groups	Epithelial	50	GCLC	6	3	detection	either sign	0.18699187	0.548515982	0.232107023	0.422812193	-0.235820323	0.316408958
+EcP	Ctrl	separate groups	Epithelial	50	GCLC	6	3	signal_relaxed	either sign	0	0.393969209	0.118884279	0.231421872	-0.231421872	0.27508493
+EcP	Ctrl	separate groups	Epithelial	50	GCLC	6	3	signal_scale	either sign	0.0489700598	0.358425555	0.118884279	0.228960412	-0.179990353	0.239541276
+EcP	Ctrl	separate groups	Epithelial	50	GCLM	6	3	detection	either sign	0.280995935	0.654109589	0.243143813	0.439036382	-0.158040447	0.410965776
+EcP	Ctrl	separate groups	Epithelial	50	GCLM	6	3	signal_relaxed	either sign	0	0.65682046	0.116681184	0.227133294	-0.227133294	0.540139276
+EcP	Ctrl	separate groups	Epithelial	50	GCLM	6	3	signal_scale	either sign	0.101260984	0.600165926	0.116681184	0.224225526	-0.122964542	0.483484742
+EcP	Ctrl	separate groups	Epithelial	50	GSS	6	3	detection	either sign	0.24898374	0.618150685	0.242920847	0.43870862	-0.18972488	0.375229838
+EcP	Ctrl	separate groups	Epithelial	50	GSS	6	3	signal_relaxed	either sign	0	0.509392884	0.104153078	0.2027459	-0.2027459	0.405239806
+EcP	Ctrl	separate groups	Epithelial	50	GSS	6	3	signal_scale	either sign	0.0724282071	0.45992746	0.104153078	0.199847148	-0.127418941	0.355774383
+EcP	Ctrl	separate groups	Epithelial	50	GSR	6	3	detection	either sign	0.318089431	0.692581301	0.332552954	0.570468699	-0.252379268	0.360028347
+EcP	Ctrl	separate groups	Epithelial	50	GSR	6	3	signal_relaxed	either sign	0	0.751617265	0.172752441	0.336282422	-0.336282422	0.578864823
+EcP	Ctrl	separate groups	Epithelial	50	GSR	6	3	signal_scale	either sign	0.120196034	0.686361411	0.172752441	0.329759103	-0.209563069	0.513608969
+EcP	Ctrl	separate groups	Epithelial	50	GPX4	6	3	detection	either sign	0.790890269	0.956236324	0.950086806	0.974358974	-0.183468705	0.0061495183
+EcP	Ctrl	separate groups	Epithelial	50	GPX4	6	3	signal_relaxed	either sign	0	3.81814746	1.19767745	2.33141639	-2.33141639	2.62047001
+EcP	Ctrl	separate groups	Epithelial	50	GPX4	6	3	signal_scale	either sign	0.725093819	2.71315776	1.21841404	2.29753387	-1.57244005	1.49474371
+EcP	EuE	separate groups	Stromal	1	GCLC	8	9	detection	either sign	0.0335378323	0.481666667	0.0672181539	0.483650794	-0.450112961	0.414448513
+EcP	EuE	separate groups	Stromal	1	GCLC	8	9	signal_relaxed	either sign	0.0172467946	0.795630431	0.0357219107	1.20280077	-1.18555398	0.759908521
+EcP	EuE	separate groups	Stromal	1	GCLC	8	9	signal_scale	either sign	0.0172467946	0.705226181	0.0357219107	1.04653767	-1.02929087	0.66950427
+EcP	EuE	separate groups	Stromal	1	GCLM	8	9	detection	either sign	0.0518916155	0.549715909	0.123475355	0.574823766	-0.522932151	0.426240554
+EcP	EuE	separate groups	Stromal	1	GCLM	8	9	signal_relaxed	either sign	0.0276900429	1.27739915	0.0669847461	2.25545899	-2.22776894	1.2104144
+EcP	EuE	separate groups	Stromal	1	GCLM	8	9	signal_scale	either sign	0.0276900429	1.12092924	0.0671823524	1.49452284	-1.4668328	1.05374689
+EcP	EuE	separate groups	Stromal	1	GSS	8	9	detection	either sign	0.088803681	0.65473301	0.139793929	0.594494797	-0.505691116	0.51493908
+EcP	EuE	separate groups	Stromal	1	GSS	8	9	signal_relaxed	either sign	0.0460588586	2.12479074	0.0699558826	2.35550081	-2.30944195	2.05483486
+EcP	EuE	separate groups	Stromal	1	GSS	8	9	signal_scale	either sign	0.0460588586	1.63552705	0.0704142936	1.52666721	-1.48060835	1.56511275
+EcP	EuE	separate groups	Stromal	1	GSR	8	9	detection	either sign	0.0511758691	0.547506313	0.0707440557	0.48984127	-0.438665401	0.476762257
+EcP	EuE	separate groups	Stromal	1	GSR	8	9	signal_relaxed	either sign	0.0269344587	1.24254248	0.0349688195	1.17744327	-1.15050881	1.20757366
+EcP	EuE	separate groups	Stromal	1	GSR	8	9	signal_scale	either sign	0.0269344587	1.08868663	0.0349688195	1.0168968	-0.989962337	1.05371781
+EcP	EuE	separate groups	Stromal	1	GPX4	8	9	detection	either sign	0.579166667	0.97392638	0.592420727	0.961576711	-0.382410044	0.381505653
+EcP	EuE	separate groups	Stromal	1	GPX4	8	9	signal_relaxed	either sign	0.51456356	23.737885	0.622819274	20.9710928	-20.4565293	23.1150657
+EcP	EuE	separate groups	Stromal	1	GPX4	8	9	signal_scale	either sign	0.536753358	5.09519637	0.636732278	4.40343397	-3.86668061	4.4584641
+EcP	EuE	separate groups	Epithelial	1	GCLC	7	9	detection	either sign	0.163763066	0.609099804	0.0991089955	0.630621353	-0.466858286	0.509990809
+EcP	EuE	separate groups	Epithelial	1	GCLC	7	9	signal_relaxed	either sign	0.0642863167	3.67235584	0.0482529489	0.570471011	-0.506184694	3.62410289
+EcP	EuE	separate groups	Epithelial	1	GCLC	7	9	signal_scale	either sign	0.064787016	1.48701784	0.0482529489	0.524560905	-0.45977389	1.43876489
+EcP	EuE	separate groups	Epithelial	1	GCLM	7	9	detection	either sign	0.244337979	0.699608611	0.114385505	0.667770054	-0.423432075	0.585223105
+EcP	EuE	separate groups	Epithelial	1	GCLM	7	9	signal_relaxed	either sign	0.10717733	6.122505	0.0572523886	0.676866984	-0.569689654	6.06525261
+EcP	EuE	separate groups	Epithelial	1	GCLM	7	9	signal_scale	either sign	0.109607808	1.69422387	0.0574266499	0.62084517	-0.511237361	1.63679722
+EcP	EuE	separate groups	Epithelial	1	GSS	7	9	detection	either sign	0.216898955	0.668786693	0.107530819	0.654308273	-0.437409319	0.561255874
+EcP	EuE	separate groups	Epithelial	1	GSS	7	9	signal_relaxed	either sign	0.0831206894	4.74826938	0.0477363152	0.564363103	-0.481242414	4.70053306
+EcP	EuE	separate groups	Epithelial	1	GSS	7	9	signal_scale	either sign	0.0848939994	1.57401947	0.0477363152	0.512014828	-0.427120828	1.52628315
+EcP	EuE	separate groups	Epithelial	1	GSR	7	9	detection	either sign	0.276132404	0.733013937	0.325388944	0.878847413	-0.602715009	0.407624993
+EcP	EuE	separate groups	Epithelial	1	GSR	7	9	signal_relaxed	either sign	0.122645893	7.00614665	0.118795147	1.40445691	-1.28181102	6.8873515
+EcP	EuE	separate groups	Epithelial	1	GSR	7	9	signal_scale	either sign	0.125837851	1.76814216	0.130234137	1.27247739	-1.14663953	1.63790802
+EcP	EuE	separate groups	Epithelial	1	GPX4	7	9	detection	either sign	0.685004437	0.959987496	0.829986613	0.985231295	-0.300226858	0.130000883
+EcP	EuE	separate groups	Epithelial	1	GPX4	7	9	signal_relaxed	either sign	0.623030001	35.5905888	0.461699258	5.45844448	-4.83541448	35.1288896
+EcP	EuE	separate groups	Epithelial	1	GPX4	7	9	signal_scale	either sign	0.644628317	3.55984397	0.507459709	3.97657606	-3.33194774	3.05238426
+EcP	EuE	paired class	Stromal	1	GCLC	8	8	detection	either sign	0.0335378323	0.481666667	0.0719080553	0.425625	-0.392087168	0.409758611
+EcP	EuE	paired class	Stromal	1	GCLC	8	8	signal_relaxed	either sign	0.0172467946	0.795630431	0	0.66295311	-0.645706316	0.795630431
+EcP	EuE	paired class	Stromal	1	GCLC	8	8	signal_scale	either sign	0.0172467946	0.705226181	0.00644599385	0.593221288	-0.575974493	0.698780187
+EcP	EuE	paired class	Stromal	1	GCLM	8	8	detection	either sign	0.0518916155	0.549715909	0.13433584	0.527190332	-0.475298717	0.415380069
+EcP	EuE	paired class	Stromal	1	GCLM	8	8	signal_relaxed	either sign	0.0276900429	1.27739915	0	1.24315147	-1.21546143	1.27739915
+EcP	EuE	paired class	Stromal	1	GCLM	8	8	signal_scale	either sign	0.0276900429	1.12092924	0.0417658898	1.0971194	-1.06942936	1.07916335
+EcP	EuE	paired class	Stromal	1	GSS	8	8	detection	either sign	0.088803681	0.65473301	0.152694236	0.549320242	-0.460516561	0.502038774
+EcP	EuE	paired class	Stromal	1	GSS	8	8	signal_relaxed	either sign	0.0460588586	2.12479074	0	1.29829198	-1.25223312	2.12479074
+EcP	EuE	paired class	Stromal	1	GSS	8	8	signal_scale	either sign	0.0460588586	1.63552705	0.0454018237	1.13328182	-1.08722296	1.59012522
+EcP	EuE	paired class	Stromal	1	GSR	8	8	detection	either sign	0.0511758691	0.547506313	0.0758746949	0.432589286	-0.381413417	0.471631618
+EcP	EuE	paired class	Stromal	1	GSR	8	8	signal_relaxed	either sign	0.0269344587	1.24254248	0	0.6489767	-0.622042241	1.24254248
+EcP	EuE	paired class	Stromal	1	GSR	8	8	signal_scale	either sign	0.0269344587	1.08868663	0.00643770499	0.574283734	-0.547349275	1.08224893
+EcP	EuE	paired class	Stromal	1	GPX4	8	8	detection	either sign	0.579166667	0.97392638	0.645301624	0.960486168	-0.381319501	0.328624756
+EcP	EuE	paired class	Stromal	1	GPX4	8	8	signal_relaxed	either sign	0.51456356	23.737885	0	11.5587315	-11.044168	23.737885
+EcP	EuE	paired class	Stromal	1	GPX4	8	8	signal_scale	either sign	0.536753358	5.09519637	0.681101293	3.8767587	-3.34000534	4.41409508
+EcP	EuE	paired class	Epithelial	1	GCLC	7	7	detection	either sign	0.163763066	0.609099804	0	0.746205135	-0.582442069	0.609099804
+EcP	EuE	paired class	Epithelial	1	GCLC	7	7	signal_relaxed	either sign	0.0642863167	3.67235584	0	0.733462729	-0.669176412	3.67235584
+EcP	EuE	paired class	Epithelial	1	GCLC	7	7	signal_scale	either sign	0.064787016	1.48701784	0	0.668954894	-0.604167878	1.48701784
+EcP	EuE	paired class	Epithelial	1	GCLM	7	7	detection	either sign	0.244337979	0.699608611	0	0.792310966	-0.547972987	0.699608611
+EcP	EuE	paired class	Epithelial	1	GCLM	7	7	signal_relaxed	either sign	0.10717733	6.122505	0	0.870257551	-0.763080221	6.122505
+EcP	EuE	paired class	Epithelial	1	GCLM	7	7	signal_scale	either sign	0.109607808	1.69422387	0	0.792608376	-0.683000567	1.69422387
+EcP	EuE	paired class	Epithelial	1	GSS	7	7	detection	either sign	0.216898955	0.668786693	0	0.775571003	-0.558672048	0.668786693
+EcP	EuE	paired class	Epithelial	1	GSS	7	7	signal_relaxed	either sign	0.0831206894	4.74826938	0	0.725609704	-0.642489015	4.74826938
+EcP	EuE	paired class	Epithelial	1	GSS	7	7	signal_scale	either sign	0.0848939994	1.57401947	0	0.652731846	-0.567837847	1.57401947
+EcP	EuE	paired class	Epithelial	1	GSR	7	7	detection	either sign	0.276132404	0.733013937	0.19889346	1	-0.723867596	0.534120477
+EcP	EuE	paired class	Epithelial	1	GSR	7	7	signal_relaxed	either sign	0.122645893	7.00614665	0	1.80573032	-1.68308442	7.00614665
+EcP	EuE	paired class	Epithelial	1	GSR	7	7	signal_scale	either sign	0.125837851	1.76814216	0.016875421	1.62501683	-1.49917898	1.75126674
+EcP	EuE	paired class	Epithelial	1	GPX4	7	7	detection	either sign	0.685004437	0.959987496	0.78141136	1	-0.314995563	0.178576136
+EcP	EuE	paired class	Epithelial	1	GPX4	7	7	signal_relaxed	either sign	0.623030001	35.5905888	0	7.01800005	-6.39497004	35.5905888
+EcP	EuE	paired class	Epithelial	1	GPX4	7	7	signal_scale	either sign	0.644628317	3.55984397	0.0663000466	5.09010988	-4.44548156	3.49354393
+EcP	EuE	paired both classes	Stromal	1	GCLC	7	7	detection	either sign	0.0208004674	0.474747475	0.0735208648	0.35877551	-0.337975043	0.40122661
+EcP	EuE	paired both classes	Stromal	1	GCLC	7	7	signal_relaxed	either sign	0	0.909291922	0	0.332033659	-0.332033659	0.909291922
+EcP	EuE	paired both classes	Stromal	1	GCLC	7	7	signal_scale	either sign	0.0017648476	0.799547459	0.00623799066	0.309463258	-0.30769841	0.793309469
+EcP	EuE	paired both classes	Stromal	1	GCLM	7	7	detection	either sign	0.0417762197	0.539502165	0.142857143	0.472507553	-0.430731333	0.396645022
+EcP	EuE	paired both classes	Stromal	1	GCLM	7	7	signal_relaxed	either sign	0	1.45988474	0	0.622620401	-0.622620401	1.45988474
+EcP	EuE	paired both classes	Stromal	1	GCLM	7	7	signal_scale	either sign	0.0035445675	1.27353232	0.0121209336	0.567169552	-0.563624985	1.26141138
+EcP	EuE	paired both classes	Stromal	1	GSS	7	7	detection	either sign	0.0839614373	0.647018031	0.163838167	0.497798878	-0.413837441	0.483179864
+EcP	EuE	paired both classes	Stromal	1	GSS	7	7	signal_relaxed	either sign	0	2.42833228	0	0.650236989	-0.650236989	2.42833228
+EcP	EuE	paired both classes	Stromal	1	GSS	7	7	signal_scale	either sign	0.00712383707	1.8605832	0.0139011008	0.58648663	-0.579362793	1.8466821
+EcP	EuE	paired both classes	Stromal	1	GSR	7	7	detection	either sign	0.0409582238	0.536976912	0.0780541672	0.366734694	-0.32577647	0.458922745
+EcP	EuE	paired both classes	Stromal	1	GSR	7	7	signal_relaxed	either sign	0	1.42004855	0	0.325033708	-0.325033708	1.42004855
+EcP	EuE	paired both classes	Stromal	1	GSR	7	7	signal_scale	either sign	0.00347516338	1.23668362	0.00662262566	0.300357932	-0.296882769	1.230061
+EcP	EuE	paired both classes	Stromal	1	GPX4	7	7	detection	either sign	0.551587302	0.987730061	0.70622449	0.963501104	-0.411913803	0.281505572
+EcP	EuE	paired both classes	Stromal	1	GPX4	7	7	signal_relaxed	either sign	0	27.1290114	0	5.78907898	-5.78907898	27.1290114
+EcP	EuE	paired both classes	Stromal	1	GPX4	7	7	signal_scale	either sign	0.446245818	5.01339124	0.697776312	3.26980652	-2.8235607	4.31561493
+EcP	EuE	paired both classes	Epithelial	1	GCLC	7	7	detection	either sign	0.163763066	0.609099804	0	0.746205135	-0.582442069	0.609099804
+EcP	EuE	paired both classes	Epithelial	1	GCLC	7	7	signal_relaxed	either sign	0.0642863167	3.67235584	0	0.733462729	-0.669176412	3.67235584
+EcP	EuE	paired both classes	Epithelial	1	GCLC	7	7	signal_scale	either sign	0.064787016	1.48701784	0	0.668954894	-0.604167878	1.48701784
+EcP	EuE	paired both classes	Epithelial	1	GCLM	7	7	detection	either sign	0.244337979	0.699608611	0	0.792310966	-0.547972987	0.699608611
+EcP	EuE	paired both classes	Epithelial	1	GCLM	7	7	signal_relaxed	either sign	0.10717733	6.122505	0	0.870257551	-0.763080221	6.122505
+EcP	EuE	paired both classes	Epithelial	1	GCLM	7	7	signal_scale	either sign	0.109607808	1.69422387	0	0.792608376	-0.683000567	1.69422387
+EcP	EuE	paired both classes	Epithelial	1	GSS	7	7	detection	either sign	0.216898955	0.668786693	0	0.775571003	-0.558672048	0.668786693
+EcP	EuE	paired both classes	Epithelial	1	GSS	7	7	signal_relaxed	either sign	0.0831206894	4.74826938	0	0.725609704	-0.642489015	4.74826938
+EcP	EuE	paired both classes	Epithelial	1	GSS	7	7	signal_scale	either sign	0.0848939994	1.57401947	0	0.652731846	-0.567837847	1.57401947
+EcP	EuE	paired both classes	Epithelial	1	GSR	7	7	detection	either sign	0.276132404	0.733013937	0.19889346	1	-0.723867596	0.534120477
+EcP	EuE	paired both classes	Epithelial	1	GSR	7	7	signal_relaxed	either sign	0.122645893	7.00614665	0	1.80573032	-1.68308442	7.00614665
+EcP	EuE	paired both classes	Epithelial	1	GSR	7	7	signal_scale	either sign	0.125837851	1.76814216	0.016875421	1.62501683	-1.49917898	1.75126674
+EcP	EuE	paired both classes	Epithelial	1	GPX4	7	7	detection	either sign	0.685004437	0.959987496	0.78141136	1	-0.314995563	0.178576136
+EcP	EuE	paired both classes	Epithelial	1	GPX4	7	7	signal_relaxed	either sign	0.623030001	35.5905888	0	7.01800005	-6.39497004	35.5905888
+EcP	EuE	paired both classes	Epithelial	1	GPX4	7	7	signal_scale	either sign	0.644628317	3.55984397	0.0663000466	5.09010988	-4.44548156	3.49354393
+EcP	EuE	separate groups	Stromal	10	GCLC	8	9	detection	either sign	0.0335378323	0.481666667	0.0672181539	0.483650794	-0.450112961	0.414448513
+EcP	EuE	separate groups	Stromal	10	GCLC	8	9	signal_relaxed	either sign	0.0172467946	0.795630431	0.0357219107	1.20280077	-1.18555398	0.759908521
+EcP	EuE	separate groups	Stromal	10	GCLC	8	9	signal_scale	either sign	0.0172467946	0.705226181	0.0357219107	1.04653767	-1.02929087	0.66950427
+EcP	EuE	separate groups	Stromal	10	GCLM	8	9	detection	either sign	0.0518916155	0.549715909	0.123475355	0.574823766	-0.522932151	0.426240554
+EcP	EuE	separate groups	Stromal	10	GCLM	8	9	signal_relaxed	either sign	0.0276900429	1.27739915	0.0669847461	2.25545899	-2.22776894	1.2104144
+EcP	EuE	separate groups	Stromal	10	GCLM	8	9	signal_scale	either sign	0.0276900429	1.12092924	0.0671823524	1.49452284	-1.4668328	1.05374689
+EcP	EuE	separate groups	Stromal	10	GSS	8	9	detection	either sign	0.088803681	0.65473301	0.139793929	0.594494797	-0.505691116	0.51493908
+EcP	EuE	separate groups	Stromal	10	GSS	8	9	signal_relaxed	either sign	0.0460588586	2.12479074	0.0699558826	2.35550081	-2.30944195	2.05483486
+EcP	EuE	separate groups	Stromal	10	GSS	8	9	signal_scale	either sign	0.0460588586	1.63552705	0.0704142936	1.52666721	-1.48060835	1.56511275
+EcP	EuE	separate groups	Stromal	10	GSR	8	9	detection	either sign	0.0511758691	0.547506313	0.0707440557	0.48984127	-0.438665401	0.476762257
+EcP	EuE	separate groups	Stromal	10	GSR	8	9	signal_relaxed	either sign	0.0269344587	1.24254248	0.0349688195	1.17744327	-1.15050881	1.20757366
+EcP	EuE	separate groups	Stromal	10	GSR	8	9	signal_scale	either sign	0.0269344587	1.08868663	0.0349688195	1.0168968	-0.989962337	1.05371781
+EcP	EuE	separate groups	Stromal	10	GPX4	8	9	detection	either sign	0.579166667	0.97392638	0.592420727	0.961576711	-0.382410044	0.381505653
+EcP	EuE	separate groups	Stromal	10	GPX4	8	9	signal_relaxed	either sign	0.51456356	23.737885	0.622819274	20.9710928	-20.4565293	23.1150657
+EcP	EuE	separate groups	Stromal	10	GPX4	8	9	signal_scale	either sign	0.536753358	5.09519637	0.636732278	4.40343397	-3.86668061	4.4584641
+EcP	EuE	separate groups	Epithelial	10	GCLC	6	9	detection	either sign	0.18699187	0.548515982	0.0991089955	0.630621353	-0.443629483	0.449406986
+EcP	EuE	separate groups	Epithelial	10	GCLC	6	9	signal_relaxed	either sign	0	0.393969209	0.0482529489	0.570471011	-0.570471011	0.34571626
+EcP	EuE	separate groups	Epithelial	10	GCLC	6	9	signal_scale	either sign	0.0489700598	0.358425555	0.0482529489	0.524560905	-0.475590846	0.310172607
+EcP	EuE	separate groups	Epithelial	10	GCLM	6	9	detection	either sign	0.280995935	0.654109589	0.114385505	0.667770054	-0.386774119	0.539724084
+EcP	EuE	separate groups	Epithelial	10	GCLM	6	9	signal_relaxed	either sign	0	0.65682046	0.0572523886	0.676866984	-0.676866984	0.599568071
+EcP	EuE	separate groups	Epithelial	10	GCLM	6	9	signal_scale	either sign	0.101260984	0.600165926	0.0574266499	0.62084517	-0.519584185	0.542739276
+EcP	EuE	separate groups	Epithelial	10	GSS	6	9	detection	either sign	0.24898374	0.618150685	0.107530819	0.654308273	-0.405324533	0.510619866
+EcP	EuE	separate groups	Epithelial	10	GSS	6	9	signal_relaxed	either sign	0	0.509392884	0.0477363152	0.564363103	-0.564363103	0.461656568
+EcP	EuE	separate groups	Epithelial	10	GSS	6	9	signal_scale	either sign	0.0724282071	0.45992746	0.0477363152	0.512014828	-0.43958662	0.412191145
+EcP	EuE	separate groups	Epithelial	10	GSR	6	9	detection	either sign	0.318089431	0.692581301	0.325388944	0.878847413	-0.560757982	0.367192357
+EcP	EuE	separate groups	Epithelial	10	GSR	6	9	signal_relaxed	either sign	0	0.751617265	0.118795147	1.40445691	-1.40445691	0.632822118
+EcP	EuE	separate groups	Epithelial	10	GSR	6	9	signal_scale	either sign	0.120196034	0.686361411	0.130234137	1.27247739	-1.15228135	0.556127274
+EcP	EuE	separate groups	Epithelial	10	GPX4	6	9	detection	either sign	0.790890269	0.956236324	0.829986613	0.985231295	-0.194341026	0.126249711
+EcP	EuE	separate groups	Epithelial	10	GPX4	6	9	signal_relaxed	either sign	0	3.81814746	0.461699258	5.45844448	-5.45844448	3.3564482
+EcP	EuE	separate groups	Epithelial	10	GPX4	6	9	signal_scale	either sign	0.725093819	2.71315776	0.507459709	3.97657606	-3.25148224	2.20569805
+EcP	EuE	paired class	Stromal	10	GCLC	8	8	detection	either sign	0.0335378323	0.481666667	0.0719080553	0.425625	-0.392087168	0.409758611
+EcP	EuE	paired class	Stromal	10	GCLC	8	8	signal_relaxed	either sign	0.0172467946	0.795630431	0	0.66295311	-0.645706316	0.795630431
+EcP	EuE	paired class	Stromal	10	GCLC	8	8	signal_scale	either sign	0.0172467946	0.705226181	0.00644599385	0.593221288	-0.575974493	0.698780187
+EcP	EuE	paired class	Stromal	10	GCLM	8	8	detection	either sign	0.0518916155	0.549715909	0.13433584	0.527190332	-0.475298717	0.415380069
+EcP	EuE	paired class	Stromal	10	GCLM	8	8	signal_relaxed	either sign	0.0276900429	1.27739915	0	1.24315147	-1.21546143	1.27739915
+EcP	EuE	paired class	Stromal	10	GCLM	8	8	signal_scale	either sign	0.0276900429	1.12092924	0.0417658898	1.0971194	-1.06942936	1.07916335
+EcP	EuE	paired class	Stromal	10	GSS	8	8	detection	either sign	0.088803681	0.65473301	0.152694236	0.549320242	-0.460516561	0.502038774
+EcP	EuE	paired class	Stromal	10	GSS	8	8	signal_relaxed	either sign	0.0460588586	2.12479074	0	1.29829198	-1.25223312	2.12479074
+EcP	EuE	paired class	Stromal	10	GSS	8	8	signal_scale	either sign	0.0460588586	1.63552705	0.0454018237	1.13328182	-1.08722296	1.59012522
+EcP	EuE	paired class	Stromal	10	GSR	8	8	detection	either sign	0.0511758691	0.547506313	0.0758746949	0.432589286	-0.381413417	0.471631618
+EcP	EuE	paired class	Stromal	10	GSR	8	8	signal_relaxed	either sign	0.0269344587	1.24254248	0	0.6489767	-0.622042241	1.24254248
+EcP	EuE	paired class	Stromal	10	GSR	8	8	signal_scale	either sign	0.0269344587	1.08868663	0.00643770499	0.574283734	-0.547349275	1.08224893
+EcP	EuE	paired class	Stromal	10	GPX4	8	8	detection	either sign	0.579166667	0.97392638	0.645301624	0.960486168	-0.381319501	0.328624756
+EcP	EuE	paired class	Stromal	10	GPX4	8	8	signal_relaxed	either sign	0.51456356	23.737885	0	11.5587315	-11.044168	23.737885
+EcP	EuE	paired class	Stromal	10	GPX4	8	8	signal_scale	either sign	0.536753358	5.09519637	0.681101293	3.8767587	-3.34000534	4.41409508
+EcP	EuE	paired class	Epithelial	10	GCLC	6	6	detection	either sign	0.18699187	0.548515982	0	0.742138365	-0.555146495	0.548515982
+EcP	EuE	paired class	Epithelial	10	GCLC	6	6	signal_relaxed	either sign	0	0.393969209	0	0.793848214	-0.793848214	0.393969209
+EcP	EuE	paired class	Epithelial	10	GCLC	6	6	signal_scale	either sign	0.0489700598	0.358425555	0	0.718471933	-0.669501873	0.358425555
+EcP	EuE	paired class	Epithelial	10	GCLM	6	6	detection	either sign	0.280995935	0.654109589	0	0.7959285	-0.514932566	0.654109589
+EcP	EuE	paired class	Epithelial	10	GCLM	6	6	signal_relaxed	either sign	0	0.65682046	0	0.941905261	-0.941905261	0.65682046
+EcP	EuE	paired class	Epithelial	10	GCLM	6	6	signal_scale	either sign	0.101260984	0.600165926	0	0.852635642	-0.751374658	0.600165926
+EcP	EuE	paired class	Epithelial	10	GSS	6	6	detection	either sign	0.24898374	0.618150685	0	0.776398544	-0.527414804	0.618150685
+EcP	EuE	paired class	Epithelial	10	GSS	6	6	signal_relaxed	either sign	0	0.509392884	0	0.785348656	-0.785348656	0.509392884
+EcP	EuE	paired class	Epithelial	10	GSS	6	6	signal_scale	either sign	0.0724282071	0.45992746	0	0.701123387	-0.62869518	0.45992746
+EcP	EuE	paired class	Epithelial	10	GSR	6	6	detection	either sign	0.318089431	0.692581301	0.193809997	1	-0.681910569	0.498771304
+EcP	EuE	paired class	Epithelial	10	GSR	6	6	signal_relaxed	either sign	0	0.751617265	0	1.95439486	-1.95439486	0.751617265
+EcP	EuE	paired class	Epithelial	10	GSR	6	6	signal_scale	either sign	0.120196034	0.686361411	0.0164441067	1.72801781	-1.60782177	0.669917304
+EcP	EuE	paired class	Epithelial	10	GPX4	6	6	detection	either sign	0.790890269	0.956236324	0.775406504	1	-0.209109731	0.18082982
+EcP	EuE	paired class	Epithelial	10	GPX4	6	6	signal_relaxed	either sign	0	3.81814746	0	7.5957872	-7.5957872	3.81814746
+EcP	EuE	paired class	Epithelial	10	GPX4	6	6	signal_scale	either sign	0.725093819	2.71315776	0.0657905554	4.87124989	-4.14615607	2.6473672
+EcP	EuE	paired both classes	Stromal	10	GCLC	6	6	detection	either sign	0.0190865712	0.403198653	0	0.418571429	-0.399484857	0.403198653
+EcP	EuE	paired both classes	Stromal	10	GCLC	6	6	signal_relaxed	either sign	0	1.06084058	0	0.387372602	-0.387372602	1.06084058
+EcP	EuE	paired both classes	Stromal	10	GCLC	6	6	signal_scale	either sign	0.00161942944	0.920021253	0	0.361040468	-0.359421038	0.920021253
+EcP	EuE	paired both classes	Stromal	10	GCLM	6	6	detection	either sign	0.0435582822	0.478745791	0	0.551258812	-0.507700529	0.478745791
+EcP	EuE	paired both classes	Stromal	10	GCLM	6	6	signal_relaxed	either sign	0	1.70319887	0	0.726390467	-0.726390467	1.70319887
+EcP	EuE	paired both classes	Stromal	10	GCLM	6	6	signal_scale	either sign	0.00369576933	1.47300359	0	0.661697811	-0.658002042	1.47300359
+EcP	EuE	paired both classes	Stromal	10	GSS	6	6	detection	either sign	0.0927743695	0.600485437	0.0244778613	0.580765358	-0.487990988	0.576007576
+EcP	EuE	paired both classes	Stromal	10	GSS	6	6	signal_relaxed	either sign	0	2.83305432	0	0.758609821	-0.758609821	2.83305432
+EcP	EuE	paired both classes	Stromal	10	GSS	6	6	signal_scale	either sign	0.00787158382	1.72155532	0.00207686173	0.684234401	-0.676362818	1.71947846
+EcP	EuE	paired both classes	Stromal	10	GSR	6	6	detection	either sign	0.0426039536	0.475799663	0	0.427857143	-0.385253189	0.475799663
+EcP	EuE	paired both classes	Stromal	10	GSR	6	6	signal_relaxed	either sign	0	1.65672331	0	0.379205993	-0.379205993	1.65672331
+EcP	EuE	paired both classes	Stromal	10	GSR	6	6	signal_scale	either sign	0.00361479786	1.43001345	0	0.350417587	-0.34680279	1.43001345
+EcP	EuE	paired both classes	Stromal	10	GPX4	6	6	detection	either sign	0.627525253	0.990865712	0.657261905	1	-0.372474747	0.333603808
+EcP	EuE	paired both classes	Stromal	10	GPX4	6	6	signal_relaxed	either sign	0	31.6505133	0	6.75392548	-6.75392548	31.6505133
+EcP	EuE	paired both classes	Stromal	10	GPX4	6	6	signal_scale	either sign	0.472616638	4.47859102	0.0557663955	3.80424612	-3.33162948	4.42282463
+EcP	EuE	paired both classes	Epithelial	10	GCLC	6	6	detection	either sign	0.18699187	0.548515982	0	0.742138365	-0.555146495	0.548515982
+EcP	EuE	paired both classes	Epithelial	10	GCLC	6	6	signal_relaxed	either sign	0	0.393969209	0	0.793848214	-0.793848214	0.393969209
+EcP	EuE	paired both classes	Epithelial	10	GCLC	6	6	signal_scale	either sign	0.0489700598	0.358425555	0	0.718471933	-0.669501873	0.358425555
+EcP	EuE	paired both classes	Epithelial	10	GCLM	6	6	detection	either sign	0.280995935	0.654109589	0	0.7959285	-0.514932566	0.654109589
+EcP	EuE	paired both classes	Epithelial	10	GCLM	6	6	signal_relaxed	either sign	0	0.65682046	0	0.941905261	-0.941905261	0.65682046
+EcP	EuE	paired both classes	Epithelial	10	GCLM	6	6	signal_scale	either sign	0.101260984	0.600165926	0	0.852635642	-0.751374658	0.600165926
+EcP	EuE	paired both classes	Epithelial	10	GSS	6	6	detection	either sign	0.24898374	0.618150685	0	0.776398544	-0.527414804	0.618150685
+EcP	EuE	paired both classes	Epithelial	10	GSS	6	6	signal_relaxed	either sign	0	0.509392884	0	0.785348656	-0.785348656	0.509392884
+EcP	EuE	paired both classes	Epithelial	10	GSS	6	6	signal_scale	either sign	0.0724282071	0.45992746	0	0.701123387	-0.62869518	0.45992746
+EcP	EuE	paired both classes	Epithelial	10	GSR	6	6	detection	either sign	0.318089431	0.692581301	0.193809997	1	-0.681910569	0.498771304
+EcP	EuE	paired both classes	Epithelial	10	GSR	6	6	signal_relaxed	either sign	0	0.751617265	0	1.95439486	-1.95439486	0.751617265
+EcP	EuE	paired both classes	Epithelial	10	GSR	6	6	signal_scale	either sign	0.120196034	0.686361411	0.0164441067	1.72801781	-1.60782177	0.669917304
+EcP	EuE	paired both classes	Epithelial	10	GPX4	6	6	detection	either sign	0.790890269	0.956236324	0.775406504	1	-0.209109731	0.18082982
+EcP	EuE	paired both classes	Epithelial	10	GPX4	6	6	signal_relaxed	either sign	0	3.81814746	0	7.5957872	-7.5957872	3.81814746
+EcP	EuE	paired both classes	Epithelial	10	GPX4	6	6	signal_scale	either sign	0.725093819	2.71315776	0.0657905554	4.87124989	-4.14615607	2.6473672
+EcP	EuE	separate groups	Stromal	50	GCLC	8	9	detection	either sign	0.0335378323	0.481666667	0.0672181539	0.483650794	-0.450112961	0.414448513
+EcP	EuE	separate groups	Stromal	50	GCLC	8	9	signal_relaxed	either sign	0.0172467946	0.795630431	0.0357219107	1.20280077	-1.18555398	0.759908521
+EcP	EuE	separate groups	Stromal	50	GCLC	8	9	signal_scale	either sign	0.0172467946	0.705226181	0.0357219107	1.04653767	-1.02929087	0.66950427
+EcP	EuE	separate groups	Stromal	50	GCLM	8	9	detection	either sign	0.0518916155	0.549715909	0.123475355	0.574823766	-0.522932151	0.426240554
+EcP	EuE	separate groups	Stromal	50	GCLM	8	9	signal_relaxed	either sign	0.0276900429	1.27739915	0.0669847461	2.25545899	-2.22776894	1.2104144
+EcP	EuE	separate groups	Stromal	50	GCLM	8	9	signal_scale	either sign	0.0276900429	1.12092924	0.0671823524	1.49452284	-1.4668328	1.05374689
+EcP	EuE	separate groups	Stromal	50	GSS	8	9	detection	either sign	0.088803681	0.65473301	0.139793929	0.594494797	-0.505691116	0.51493908
+EcP	EuE	separate groups	Stromal	50	GSS	8	9	signal_relaxed	either sign	0.0460588586	2.12479074	0.0699558826	2.35550081	-2.30944195	2.05483486
+EcP	EuE	separate groups	Stromal	50	GSS	8	9	signal_scale	either sign	0.0460588586	1.63552705	0.0704142936	1.52666721	-1.48060835	1.56511275
+EcP	EuE	separate groups	Stromal	50	GSR	8	9	detection	either sign	0.0511758691	0.547506313	0.0707440557	0.48984127	-0.438665401	0.476762257
+EcP	EuE	separate groups	Stromal	50	GSR	8	9	signal_relaxed	either sign	0.0269344587	1.24254248	0.0349688195	1.17744327	-1.15050881	1.20757366
+EcP	EuE	separate groups	Stromal	50	GSR	8	9	signal_scale	either sign	0.0269344587	1.08868663	0.0349688195	1.0168968	-0.989962337	1.05371781
+EcP	EuE	separate groups	Stromal	50	GPX4	8	9	detection	either sign	0.579166667	0.97392638	0.592420727	0.961576711	-0.382410044	0.381505653
+EcP	EuE	separate groups	Stromal	50	GPX4	8	9	signal_relaxed	either sign	0.51456356	23.737885	0.622819274	20.9710928	-20.4565293	23.1150657
+EcP	EuE	separate groups	Stromal	50	GPX4	8	9	signal_scale	either sign	0.536753358	5.09519637	0.636732278	4.40343397	-3.86668061	4.4584641
+EcP	EuE	separate groups	Epithelial	50	GCLC	6	9	detection	either sign	0.18699187	0.548515982	0.0991089955	0.630621353	-0.443629483	0.449406986
+EcP	EuE	separate groups	Epithelial	50	GCLC	6	9	signal_relaxed	either sign	0	0.393969209	0.0482529489	0.570471011	-0.570471011	0.34571626
+EcP	EuE	separate groups	Epithelial	50	GCLC	6	9	signal_scale	either sign	0.0489700598	0.358425555	0.0482529489	0.524560905	-0.475590846	0.310172607
+EcP	EuE	separate groups	Epithelial	50	GCLM	6	9	detection	either sign	0.280995935	0.654109589	0.114385505	0.667770054	-0.386774119	0.539724084
+EcP	EuE	separate groups	Epithelial	50	GCLM	6	9	signal_relaxed	either sign	0	0.65682046	0.0572523886	0.676866984	-0.676866984	0.599568071
+EcP	EuE	separate groups	Epithelial	50	GCLM	6	9	signal_scale	either sign	0.101260984	0.600165926	0.0574266499	0.62084517	-0.519584185	0.542739276
+EcP	EuE	separate groups	Epithelial	50	GSS	6	9	detection	either sign	0.24898374	0.618150685	0.107530819	0.654308273	-0.405324533	0.510619866
+EcP	EuE	separate groups	Epithelial	50	GSS	6	9	signal_relaxed	either sign	0	0.509392884	0.0477363152	0.564363103	-0.564363103	0.461656568
+EcP	EuE	separate groups	Epithelial	50	GSS	6	9	signal_scale	either sign	0.0724282071	0.45992746	0.0477363152	0.512014828	-0.43958662	0.412191145
+EcP	EuE	separate groups	Epithelial	50	GSR	6	9	detection	either sign	0.318089431	0.692581301	0.325388944	0.878847413	-0.560757982	0.367192357
+EcP	EuE	separate groups	Epithelial	50	GSR	6	9	signal_relaxed	either sign	0	0.751617265	0.118795147	1.40445691	-1.40445691	0.632822118
+EcP	EuE	separate groups	Epithelial	50	GSR	6	9	signal_scale	either sign	0.120196034	0.686361411	0.130234137	1.27247739	-1.15228135	0.556127274
+EcP	EuE	separate groups	Epithelial	50	GPX4	6	9	detection	either sign	0.790890269	0.956236324	0.829986613	0.985231295	-0.194341026	0.126249711
+EcP	EuE	separate groups	Epithelial	50	GPX4	6	9	signal_relaxed	either sign	0	3.81814746	0.461699258	5.45844448	-5.45844448	3.3564482
+EcP	EuE	separate groups	Epithelial	50	GPX4	6	9	signal_scale	either sign	0.725093819	2.71315776	0.507459709	3.97657606	-3.25148224	2.20569805
+EcP	EuE	paired class	Stromal	50	GCLC	8	8	detection	either sign	0.0335378323	0.481666667	0.0719080553	0.425625	-0.392087168	0.409758611
+EcP	EuE	paired class	Stromal	50	GCLC	8	8	signal_relaxed	either sign	0.0172467946	0.795630431	0	0.66295311	-0.645706316	0.795630431
+EcP	EuE	paired class	Stromal	50	GCLC	8	8	signal_scale	either sign	0.0172467946	0.705226181	0.00644599385	0.593221288	-0.575974493	0.698780187
+EcP	EuE	paired class	Stromal	50	GCLM	8	8	detection	either sign	0.0518916155	0.549715909	0.13433584	0.527190332	-0.475298717	0.415380069
+EcP	EuE	paired class	Stromal	50	GCLM	8	8	signal_relaxed	either sign	0.0276900429	1.27739915	0	1.24315147	-1.21546143	1.27739915
+EcP	EuE	paired class	Stromal	50	GCLM	8	8	signal_scale	either sign	0.0276900429	1.12092924	0.0417658898	1.0971194	-1.06942936	1.07916335
+EcP	EuE	paired class	Stromal	50	GSS	8	8	detection	either sign	0.088803681	0.65473301	0.152694236	0.549320242	-0.460516561	0.502038774
+EcP	EuE	paired class	Stromal	50	GSS	8	8	signal_relaxed	either sign	0.0460588586	2.12479074	0	1.29829198	-1.25223312	2.12479074
+EcP	EuE	paired class	Stromal	50	GSS	8	8	signal_scale	either sign	0.0460588586	1.63552705	0.0454018237	1.13328182	-1.08722296	1.59012522
+EcP	EuE	paired class	Stromal	50	GSR	8	8	detection	either sign	0.0511758691	0.547506313	0.0758746949	0.432589286	-0.381413417	0.471631618
+EcP	EuE	paired class	Stromal	50	GSR	8	8	signal_relaxed	either sign	0.0269344587	1.24254248	0	0.6489767	-0.622042241	1.24254248
+EcP	EuE	paired class	Stromal	50	GSR	8	8	signal_scale	either sign	0.0269344587	1.08868663	0.00643770499	0.574283734	-0.547349275	1.08224893
+EcP	EuE	paired class	Stromal	50	GPX4	8	8	detection	either sign	0.579166667	0.97392638	0.645301624	0.960486168	-0.381319501	0.328624756
+EcP	EuE	paired class	Stromal	50	GPX4	8	8	signal_relaxed	either sign	0.51456356	23.737885	0	11.5587315	-11.044168	23.737885
+EcP	EuE	paired class	Stromal	50	GPX4	8	8	signal_scale	either sign	0.536753358	5.09519637	0.681101293	3.8767587	-3.34000534	4.41409508
+EcP	EuE	paired class	Epithelial	50	GCLC	6	6	detection	either sign	0.18699187	0.548515982	0	0.742138365	-0.555146495	0.548515982
+EcP	EuE	paired class	Epithelial	50	GCLC	6	6	signal_relaxed	either sign	0	0.393969209	0	0.793848214	-0.793848214	0.393969209
+EcP	EuE	paired class	Epithelial	50	GCLC	6	6	signal_scale	either sign	0.0489700598	0.358425555	0	0.718471933	-0.669501873	0.358425555
+EcP	EuE	paired class	Epithelial	50	GCLM	6	6	detection	either sign	0.280995935	0.654109589	0	0.7959285	-0.514932566	0.654109589
+EcP	EuE	paired class	Epithelial	50	GCLM	6	6	signal_relaxed	either sign	0	0.65682046	0	0.941905261	-0.941905261	0.65682046
+EcP	EuE	paired class	Epithelial	50	GCLM	6	6	signal_scale	either sign	0.101260984	0.600165926	0	0.852635642	-0.751374658	0.600165926
+EcP	EuE	paired class	Epithelial	50	GSS	6	6	detection	either sign	0.24898374	0.618150685	0	0.776398544	-0.527414804	0.618150685
+EcP	EuE	paired class	Epithelial	50	GSS	6	6	signal_relaxed	either sign	0	0.509392884	0	0.785348656	-0.785348656	0.509392884
+EcP	EuE	paired class	Epithelial	50	GSS	6	6	signal_scale	either sign	0.0724282071	0.45992746	0	0.701123387	-0.62869518	0.45992746
+EcP	EuE	paired class	Epithelial	50	GSR	6	6	detection	either sign	0.318089431	0.692581301	0.193809997	1	-0.681910569	0.498771304
+EcP	EuE	paired class	Epithelial	50	GSR	6	6	signal_relaxed	either sign	0	0.751617265	0	1.95439486	-1.95439486	0.751617265
+EcP	EuE	paired class	Epithelial	50	GSR	6	6	signal_scale	either sign	0.120196034	0.686361411	0.0164441067	1.72801781	-1.60782177	0.669917304
+EcP	EuE	paired class	Epithelial	50	GPX4	6	6	detection	either sign	0.790890269	0.956236324	0.775406504	1	-0.209109731	0.18082982
+EcP	EuE	paired class	Epithelial	50	GPX4	6	6	signal_relaxed	either sign	0	3.81814746	0	7.5957872	-7.5957872	3.81814746
+EcP	EuE	paired class	Epithelial	50	GPX4	6	6	signal_scale	either sign	0.725093819	2.71315776	0.0657905554	4.87124989	-4.14615607	2.6473672
+EcP	EuE	paired both classes	Stromal	50	GCLC	6	6	detection	either sign	0.0190865712	0.403198653	0	0.418571429	-0.399484857	0.403198653
+EcP	EuE	paired both classes	Stromal	50	GCLC	6	6	signal_relaxed	either sign	0	1.06084058	0	0.387372602	-0.387372602	1.06084058
+EcP	EuE	paired both classes	Stromal	50	GCLC	6	6	signal_scale	either sign	0.00161942944	0.920021253	0	0.361040468	-0.359421038	0.920021253
+EcP	EuE	paired both classes	Stromal	50	GCLM	6	6	detection	either sign	0.0435582822	0.478745791	0	0.551258812	-0.507700529	0.478745791
+EcP	EuE	paired both classes	Stromal	50	GCLM	6	6	signal_relaxed	either sign	0	1.70319887	0	0.726390467	-0.726390467	1.70319887
+EcP	EuE	paired both classes	Stromal	50	GCLM	6	6	signal_scale	either sign	0.00369576933	1.47300359	0	0.661697811	-0.658002042	1.47300359
+EcP	EuE	paired both classes	Stromal	50	GSS	6	6	detection	either sign	0.0927743695	0.600485437	0.0244778613	0.580765358	-0.487990988	0.576007576
+EcP	EuE	paired both classes	Stromal	50	GSS	6	6	signal_relaxed	either sign	0	2.83305432	0	0.758609821	-0.758609821	2.83305432
+EcP	EuE	paired both classes	Stromal	50	GSS	6	6	signal_scale	either sign	0.00787158382	1.72155532	0.00207686173	0.684234401	-0.676362818	1.71947846
+EcP	EuE	paired both classes	Stromal	50	GSR	6	6	detection	either sign	0.0426039536	0.475799663	0	0.427857143	-0.385253189	0.475799663
+EcP	EuE	paired both classes	Stromal	50	GSR	6	6	signal_relaxed	either sign	0	1.65672331	0	0.379205993	-0.379205993	1.65672331
+EcP	EuE	paired both classes	Stromal	50	GSR	6	6	signal_scale	either sign	0.00361479786	1.43001345	0	0.350417587	-0.34680279	1.43001345
+EcP	EuE	paired both classes	Stromal	50	GPX4	6	6	detection	either sign	0.627525253	0.990865712	0.657261905	1	-0.372474747	0.333603808
+EcP	EuE	paired both classes	Stromal	50	GPX4	6	6	signal_relaxed	either sign	0	31.6505133	0	6.75392548	-6.75392548	31.6505133
+EcP	EuE	paired both classes	Stromal	50	GPX4	6	6	signal_scale	either sign	0.472616638	4.47859102	0.0557663955	3.80424612	-3.33162948	4.42282463
+EcP	EuE	paired both classes	Epithelial	50	GCLC	6	6	detection	either sign	0.18699187	0.548515982	0	0.742138365	-0.555146495	0.548515982
+EcP	EuE	paired both classes	Epithelial	50	GCLC	6	6	signal_relaxed	either sign	0	0.393969209	0	0.793848214	-0.793848214	0.393969209
+EcP	EuE	paired both classes	Epithelial	50	GCLC	6	6	signal_scale	either sign	0.0489700598	0.358425555	0	0.718471933	-0.669501873	0.358425555
+EcP	EuE	paired both classes	Epithelial	50	GCLM	6	6	detection	either sign	0.280995935	0.654109589	0	0.7959285	-0.514932566	0.654109589
+EcP	EuE	paired both classes	Epithelial	50	GCLM	6	6	signal_relaxed	either sign	0	0.65682046	0	0.941905261	-0.941905261	0.65682046
+EcP	EuE	paired both classes	Epithelial	50	GCLM	6	6	signal_scale	either sign	0.101260984	0.600165926	0	0.852635642	-0.751374658	0.600165926
+EcP	EuE	paired both classes	Epithelial	50	GSS	6	6	detection	either sign	0.24898374	0.618150685	0	0.776398544	-0.527414804	0.618150685
+EcP	EuE	paired both classes	Epithelial	50	GSS	6	6	signal_relaxed	either sign	0	0.509392884	0	0.785348656	-0.785348656	0.509392884
+EcP	EuE	paired both classes	Epithelial	50	GSS	6	6	signal_scale	either sign	0.0724282071	0.45992746	0	0.701123387	-0.62869518	0.45992746
+EcP	EuE	paired both classes	Epithelial	50	GSR	6	6	detection	either sign	0.318089431	0.692581301	0.193809997	1	-0.681910569	0.498771304
+EcP	EuE	paired both classes	Epithelial	50	GSR	6	6	signal_relaxed	either sign	0	0.751617265	0	1.95439486	-1.95439486	0.751617265
+EcP	EuE	paired both classes	Epithelial	50	GSR	6	6	signal_scale	either sign	0.120196034	0.686361411	0.0164441067	1.72801781	-1.60782177	0.669917304
+EcP	EuE	paired both classes	Epithelial	50	GPX4	6	6	detection	either sign	0.790890269	0.956236324	0.775406504	1	-0.209109731	0.18082982
+EcP	EuE	paired both classes	Epithelial	50	GPX4	6	6	signal_relaxed	either sign	0	3.81814746	0	7.5957872	-7.5957872	3.81814746
+EcP	EuE	paired both classes	Epithelial	50	GPX4	6	6	signal_scale	either sign	0.725093819	2.71315776	0.0657905554	4.87124989	-4.14615607	2.6473672
+EcO	Ctrl	separate groups	Stromal	1	GCLC	4	3	detection	either sign	0.0220515903	0.15365575	0.0486714023	0.339591568	-0.317539978	0.104984348
+EcO	Ctrl	separate groups	Stromal	1	GCLC	4	3	signal_relaxed	either sign	0.0150651568	0.104974196	0.0398732143	0.304333509	-0.289268352	0.0651009818
+EcO	Ctrl	separate groups	Stromal	1	GCLC	4	3	signal_scale	either sign	0.0150651568	0.104974196	0.0398732143	0.301627382	-0.286562225	0.0651009818
+EcO	Ctrl	separate groups	Stromal	1	GCLM	4	3	detection	either sign	0.0571920428	0.363504075	0.0584056827	0.351778656	-0.294586613	0.305098392
+EcO	Ctrl	separate groups	Stromal	1	GCLM	4	3	signal_relaxed	either sign	0.0428952098	0.298894345	0.0428136285	0.326776309	-0.2838811	0.256080716
+EcO	Ctrl	separate groups	Stromal	1	GCLM	4	3	signal_scale	either sign	0.0428952098	0.295923802	0.0428136285	0.318800355	-0.275905145	0.253110173
+EcO	Ctrl	separate groups	Stromal	1	GSS	4	3	detection	either sign	0.0398677451	0.271245634	0.0623520126	0.356719368	-0.316851622	0.208893622
+EcO	Ctrl	separate groups	Stromal	1	GSS	4	3	signal_relaxed	either sign	0.0277787687	0.193562799	0.044498164	0.339633577	-0.311854809	0.149064634
+EcO	Ctrl	separate groups	Stromal	1	GSS	4	3	signal_scale	either sign	0.0277787687	0.193006774	0.044498164	0.329521207	-0.301742438	0.14850861
+EcO	Ctrl	separate groups	Stromal	1	GSR	4	3	detection	either sign	0.0687780085	0.425203725	0.0505130229	0.341897233	-0.273119225	0.374690702
+EcO	Ctrl	separate groups	Stromal	1	GSR	4	3	signal_relaxed	either sign	0.0539904923	0.376206409	0.0388971671	0.2968838	-0.242893307	0.337309241
+EcO	Ctrl	separate groups	Stromal	1	GSR	4	3	signal_scale	either sign	0.0539904923	0.371621109	0.0388971671	0.293180678	-0.239190186	0.332723942
+EcO	Ctrl	separate groups	Stromal	1	GPX4	4	3	detection	either sign	0.496943372	0.916138376	0.728915663	0.964483031	-0.467539659	0.187222713
+EcO	Ctrl	separate groups	Stromal	1	GPX4	4	3	signal_relaxed	either sign	0.474689664	3.30764336	1.21329757	9.26053023	-8.78584057	2.09434579
+EcO	Ctrl	separate groups	Stromal	1	GPX4	4	3	signal_scale	either sign	0.488524267	2.98541812	1.22357934	4.04531654	-3.55679227	1.76183877
+EcO	Ctrl	separate groups	Epithelial	1	GCLC	3	3	detection	either sign	0.3125	0.6875	0.232107023	0.422812193	-0.110312193	0.455392977
+EcO	Ctrl	separate groups	Epithelial	1	GCLC	3	3	signal_relaxed	either sign	0.112662063	0.901296505	0.118884279	0.231421872	-0.118759809	0.782412225
+EcO	Ctrl	separate groups	Epithelial	1	GCLC	3	3	signal_scale	either sign	0.112662063	0.747512159	0.118884279	0.228960412	-0.116298349	0.62862788
+EcO	Ctrl	separate groups	Epithelial	1	GCLM	3	3	detection	either sign	0.416666667	0.770833333	0.243143813	0.439036382	-0.0223697148	0.527689521
+EcO	Ctrl	separate groups	Epithelial	1	GCLM	3	3	signal_relaxed	either sign	0.216425724	1.73140579	0.116681184	0.227133294	-0.0107075702	1.6147246
+EcO	Ctrl	separate groups	Epithelial	1	GCLM	3	3	signal_scale	either sign	0.21819336	1.52812763	0.116681184	0.224225526	-0.00603216606	1.41144645
+EcO	Ctrl	separate groups	Epithelial	1	GSS	3	3	detection	either sign	0.3125	0.6875	0.242920847	0.43870862	-0.12620862	0.444579153
+EcO	Ctrl	separate groups	Epithelial	1	GSS	3	3	signal_relaxed	either sign	0.110626587	0.885012694	0.104153078	0.2027459	-0.0921193128	0.780859617
+EcO	Ctrl	separate groups	Epithelial	1	GSS	3	3	signal_scale	either sign	0.110626587	0.731228349	0.104153078	0.199847148	-0.0892205612	0.627075271
+EcO	Ctrl	separate groups	Epithelial	1	GSR	3	3	detection	either sign	0.361111111	0.729166667	0.332552954	0.570468699	-0.209357588	0.396613712
+EcO	Ctrl	separate groups	Epithelial	1	GSR	3	3	signal_relaxed	either sign	0.156095939	1.24876751	0.172752441	0.336282422	-0.180186482	1.07601507
+EcO	Ctrl	separate groups	Epithelial	1	GSR	3	3	signal_scale	either sign	0.156685151	1.07023626	0.172752441	0.329759103	-0.173073952	0.897483821
+EcO	Ctrl	separate groups	Epithelial	1	GPX4	3	3	detection	either sign	0.833333333	0.979166667	0.950086806	0.974358974	-0.141025641	0.0290798611
+EcO	Ctrl	separate groups	Epithelial	1	GPX4	3	3	signal_relaxed	either sign	0.930820647	7.44656518	1.19767745	2.33141639	-1.40059574	6.24888773
+EcO	Ctrl	separate groups	Epithelial	1	GPX4	3	3	signal_scale	either sign	0.950264645	3.7569367	1.21841404	2.29753387	-1.34726922	2.53852266
+EcO	Ctrl	separate groups	Stromal	10	GCLC	4	3	detection	either sign	0.0220515903	0.15365575	0.0486714023	0.339591568	-0.317539978	0.104984348
+EcO	Ctrl	separate groups	Stromal	10	GCLC	4	3	signal_relaxed	either sign	0.0150651568	0.104974196	0.0398732143	0.304333509	-0.289268352	0.0651009818
+EcO	Ctrl	separate groups	Stromal	10	GCLC	4	3	signal_scale	either sign	0.0150651568	0.104974196	0.0398732143	0.301627382	-0.286562225	0.0651009818
+EcO	Ctrl	separate groups	Stromal	10	GCLM	4	3	detection	either sign	0.0571920428	0.363504075	0.0584056827	0.351778656	-0.294586613	0.305098392
+EcO	Ctrl	separate groups	Stromal	10	GCLM	4	3	signal_relaxed	either sign	0.0428952098	0.298894345	0.0428136285	0.326776309	-0.2838811	0.256080716
+EcO	Ctrl	separate groups	Stromal	10	GCLM	4	3	signal_scale	either sign	0.0428952098	0.295923802	0.0428136285	0.318800355	-0.275905145	0.253110173
+EcO	Ctrl	separate groups	Stromal	10	GSS	4	3	detection	either sign	0.0398677451	0.271245634	0.0623520126	0.356719368	-0.316851622	0.208893622
+EcO	Ctrl	separate groups	Stromal	10	GSS	4	3	signal_relaxed	either sign	0.0277787687	0.193562799	0.044498164	0.339633577	-0.311854809	0.149064634
+EcO	Ctrl	separate groups	Stromal	10	GSS	4	3	signal_scale	either sign	0.0277787687	0.193006774	0.044498164	0.329521207	-0.301742438	0.14850861
+EcO	Ctrl	separate groups	Stromal	10	GSR	4	3	detection	either sign	0.0687780085	0.425203725	0.0505130229	0.341897233	-0.273119225	0.374690702
+EcO	Ctrl	separate groups	Stromal	10	GSR	4	3	signal_relaxed	either sign	0.0539904923	0.376206409	0.0388971671	0.2968838	-0.242893307	0.337309241
+EcO	Ctrl	separate groups	Stromal	10	GSR	4	3	signal_scale	either sign	0.0539904923	0.371621109	0.0388971671	0.293180678	-0.239190186	0.332723942
+EcO	Ctrl	separate groups	Stromal	10	GPX4	4	3	detection	either sign	0.496943372	0.916138376	0.728915663	0.964483031	-0.467539659	0.187222713
+EcO	Ctrl	separate groups	Stromal	10	GPX4	4	3	signal_relaxed	either sign	0.474689664	3.30764336	1.21329757	9.26053023	-8.78584057	2.09434579
+EcO	Ctrl	separate groups	Stromal	10	GPX4	4	3	signal_scale	either sign	0.488524267	2.98541812	1.22357934	4.04531654	-3.55679227	1.76183877
+EcO	Ctrl	separate groups	Epithelial	10	GCLC	2	3	detection	either sign	0.40625	0.59375	0.232107023	0.422812193	-0.0165621927	0.361642977
+EcO	Ctrl	separate groups	Epithelial	10	GCLC	2	3	signal_relaxed	either sign	0	0.225324126	0.118884279	0.231421872	-0.231421872	0.106439847
+EcO	Ctrl	separate groups	Epithelial	10	GCLC	2	3	signal_scale	either sign	0.034468905	0.222672672	0.118884279	0.228960412	-0.194491507	0.103788393
+EcO	Ctrl	separate groups	Epithelial	10	GCLM	2	3	detection	higher	0.541666667	0.71875	0.243143813	0.439036382	0.102630285	0.475606187
+EcO	Ctrl	separate groups	Epithelial	10	GCLM	2	3	signal_relaxed	either sign	0	0.432851447	0.116681184	0.227133294	-0.227133294	0.316170263
+EcO	Ctrl	separate groups	Epithelial	10	GCLM	2	3	signal_scale	either sign	0.04595854	0.426664721	0.116681184	0.224225526	-0.178266986	0.309983537
+EcO	Ctrl	separate groups	Epithelial	10	GSS	2	3	detection	either sign	0.40625	0.59375	0.242920847	0.43870862	-0.0324586201	0.350829153
+EcO	Ctrl	separate groups	Epithelial	10	GSS	2	3	signal_relaxed	either sign	0	0.221253174	0.104153078	0.2027459	-0.2027459	0.117100096
+EcO	Ctrl	separate groups	Epithelial	10	GSS	2	3	signal_scale	either sign	0.034468905	0.218601719	0.104153078	0.199847148	-0.165378243	0.114448642
+EcO	Ctrl	separate groups	Epithelial	10	GSR	2	3	detection	either sign	0.46875	0.65625	0.332552954	0.570468699	-0.101718699	0.323697046
+EcO	Ctrl	separate groups	Epithelial	10	GSR	2	3	signal_relaxed	either sign	0	0.312191878	0.172752441	0.336282422	-0.336282422	0.139439437
+EcO	Ctrl	separate groups	Epithelial	10	GSR	2	3	signal_scale	either sign	0.0397718135	0.307772788	0.172752441	0.329759103	-0.28998729	0.135020347
+EcO	Ctrl	separate groups	Epithelial	10	GPX4	2	3	detection	either sign	0.958333333	1	0.950086806	0.974358974	-0.016025641	0.0499131944
+EcO	Ctrl	separate groups	Epithelial	10	GPX4	2	3	signal_relaxed	either sign	0	1.86164129	1.19767745	2.33141639	-2.33141639	0.663963844
+EcO	Ctrl	separate groups	Epithelial	10	GPX4	2	3	signal_scale	either sign	0.837899815	1.84396493	1.21841404	2.29753387	-1.45963405	0.625550888
+EcO	Ctrl	separate groups	Stromal	50	GCLC	4	3	detection	either sign	0.0220515903	0.15365575	0.0486714023	0.339591568	-0.317539978	0.104984348
+EcO	Ctrl	separate groups	Stromal	50	GCLC	4	3	signal_relaxed	either sign	0.0150651568	0.104974196	0.0398732143	0.304333509	-0.289268352	0.0651009818
+EcO	Ctrl	separate groups	Stromal	50	GCLC	4	3	signal_scale	either sign	0.0150651568	0.104974196	0.0398732143	0.301627382	-0.286562225	0.0651009818
+EcO	Ctrl	separate groups	Stromal	50	GCLM	4	3	detection	either sign	0.0571920428	0.363504075	0.0584056827	0.351778656	-0.294586613	0.305098392
+EcO	Ctrl	separate groups	Stromal	50	GCLM	4	3	signal_relaxed	either sign	0.0428952098	0.298894345	0.0428136285	0.326776309	-0.2838811	0.256080716
+EcO	Ctrl	separate groups	Stromal	50	GCLM	4	3	signal_scale	either sign	0.0428952098	0.295923802	0.0428136285	0.318800355	-0.275905145	0.253110173
+EcO	Ctrl	separate groups	Stromal	50	GSS	4	3	detection	either sign	0.0398677451	0.271245634	0.0623520126	0.356719368	-0.316851622	0.208893622
+EcO	Ctrl	separate groups	Stromal	50	GSS	4	3	signal_relaxed	either sign	0.0277787687	0.193562799	0.044498164	0.339633577	-0.311854809	0.149064634
+EcO	Ctrl	separate groups	Stromal	50	GSS	4	3	signal_scale	either sign	0.0277787687	0.193006774	0.044498164	0.329521207	-0.301742438	0.14850861
+EcO	Ctrl	separate groups	Stromal	50	GSR	4	3	detection	either sign	0.0687780085	0.425203725	0.0505130229	0.341897233	-0.273119225	0.374690702
+EcO	Ctrl	separate groups	Stromal	50	GSR	4	3	signal_relaxed	either sign	0.0539904923	0.376206409	0.0388971671	0.2968838	-0.242893307	0.337309241
+EcO	Ctrl	separate groups	Stromal	50	GSR	4	3	signal_scale	either sign	0.0539904923	0.371621109	0.0388971671	0.293180678	-0.239190186	0.332723942
+EcO	Ctrl	separate groups	Stromal	50	GPX4	4	3	detection	either sign	0.496943372	0.916138376	0.728915663	0.964483031	-0.467539659	0.187222713
+EcO	Ctrl	separate groups	Stromal	50	GPX4	4	3	signal_relaxed	either sign	0.474689664	3.30764336	1.21329757	9.26053023	-8.78584057	2.09434579
+EcO	Ctrl	separate groups	Stromal	50	GPX4	4	3	signal_scale	either sign	0.488524267	2.98541812	1.22357934	4.04531654	-3.55679227	1.76183877
+EcO	Ctrl	separate groups	Epithelial	50	GCLC	0	3	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GCLC	0	3	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GCLC	0	3	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GCLM	0	3	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GCLM	0	3	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GCLM	0	3	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GSS	0	3	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GSS	0	3	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GSS	0	3	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GSR	0	3	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GSR	0	3	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GSR	0	3	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GPX4	0	3	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GPX4	0	3	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	Ctrl	separate groups	Epithelial	50	GPX4	0	3	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Stromal	1	GCLC	4	9	detection	either sign	0.0220515903	0.15365575	0.0672181539	0.483650794	-0.461599203	0.0864375963
+EcO	EuE	separate groups	Stromal	1	GCLC	4	9	signal_relaxed	either sign	0.0150651568	0.104974196	0.0357219107	1.20280077	-1.18773562	0.0692522854
+EcO	EuE	separate groups	Stromal	1	GCLC	4	9	signal_scale	either sign	0.0150651568	0.104974196	0.0357219107	1.04653767	-1.03147251	0.0692522854
+EcO	EuE	separate groups	Stromal	1	GCLM	4	9	detection	either sign	0.0571920428	0.363504075	0.123475355	0.574823766	-0.517631724	0.240028719
+EcO	EuE	separate groups	Stromal	1	GCLM	4	9	signal_relaxed	either sign	0.0428952098	0.298894345	0.0669847461	2.25545899	-2.21256378	0.231909599
+EcO	EuE	separate groups	Stromal	1	GCLM	4	9	signal_scale	either sign	0.0428952098	0.295923802	0.0671823524	1.49452284	-1.45162763	0.228741449
+EcO	EuE	separate groups	Stromal	1	GSS	4	9	detection	either sign	0.0398677451	0.271245634	0.139793929	0.594494797	-0.554627052	0.131451705
+EcO	EuE	separate groups	Stromal	1	GSS	4	9	signal_relaxed	either sign	0.0277787687	0.193562799	0.0699558826	2.35550081	-2.32772204	0.123606916
+EcO	EuE	separate groups	Stromal	1	GSS	4	9	signal_scale	either sign	0.0277787687	0.193006774	0.0704142936	1.52666721	-1.49888844	0.12259248
+EcO	EuE	separate groups	Stromal	1	GSR	4	9	detection	either sign	0.0687780085	0.425203725	0.0707440557	0.48984127	-0.421063261	0.35445967
+EcO	EuE	separate groups	Stromal	1	GSR	4	9	signal_relaxed	either sign	0.0539904923	0.376206409	0.0349688195	1.17744327	-1.12345277	0.341237589
+EcO	EuE	separate groups	Stromal	1	GSR	4	9	signal_scale	either sign	0.0539904923	0.371621109	0.0349688195	1.0168968	-0.962906304	0.336652289
+EcO	EuE	separate groups	Stromal	1	GPX4	4	9	detection	either sign	0.496943372	0.916138376	0.592420727	0.961576711	-0.464633339	0.323717649
+EcO	EuE	separate groups	Stromal	1	GPX4	4	9	signal_relaxed	either sign	0.474689664	3.30764336	0.622819274	20.9710928	-20.4964032	2.68482409
+EcO	EuE	separate groups	Stromal	1	GPX4	4	9	signal_scale	either sign	0.488524267	2.98541812	0.636732278	4.40343397	-3.9149097	2.34868584
+EcO	EuE	separate groups	Epithelial	1	GCLC	3	9	detection	either sign	0.3125	0.6875	0.0991089955	0.630621353	-0.318121353	0.588391005
+EcO	EuE	separate groups	Epithelial	1	GCLC	3	9	signal_relaxed	either sign	0.112662063	0.901296505	0.0482529489	0.570471011	-0.457808948	0.853043556
+EcO	EuE	separate groups	Epithelial	1	GCLC	3	9	signal_scale	either sign	0.112662063	0.747512159	0.0482529489	0.524560905	-0.411898842	0.69925921
+EcO	EuE	separate groups	Epithelial	1	GCLM	3	9	detection	either sign	0.416666667	0.770833333	0.114385505	0.667770054	-0.251103387	0.656447828
+EcO	EuE	separate groups	Epithelial	1	GCLM	3	9	signal_relaxed	either sign	0.216425724	1.73140579	0.0572523886	0.676866984	-0.460441261	1.6741534
+EcO	EuE	separate groups	Epithelial	1	GCLM	3	9	signal_scale	either sign	0.21819336	1.52812763	0.0574266499	0.62084517	-0.40265181	1.47070098
+EcO	EuE	separate groups	Epithelial	1	GSS	3	9	detection	either sign	0.3125	0.6875	0.107530819	0.654308273	-0.341808273	0.579969181
+EcO	EuE	separate groups	Epithelial	1	GSS	3	9	signal_relaxed	either sign	0.110626587	0.885012694	0.0477363152	0.564363103	-0.453736517	0.837276379
+EcO	EuE	separate groups	Epithelial	1	GSS	3	9	signal_scale	either sign	0.110626587	0.731228349	0.0477363152	0.512014828	-0.401388241	0.683492034
+EcO	EuE	separate groups	Epithelial	1	GSR	3	9	detection	either sign	0.361111111	0.729166667	0.325388944	0.878847413	-0.517736302	0.403777723
+EcO	EuE	separate groups	Epithelial	1	GSR	3	9	signal_relaxed	either sign	0.156095939	1.24876751	0.118795147	1.40445691	-1.24836097	1.12997237
+EcO	EuE	separate groups	Epithelial	1	GSR	3	9	signal_scale	either sign	0.156685151	1.07023626	0.130234137	1.27247739	-1.11579223	0.940002126
+EcO	EuE	separate groups	Epithelial	1	GPX4	3	9	detection	either sign	0.833333333	0.979166667	0.829986613	0.985231295	-0.151897962	0.149180054
+EcO	EuE	separate groups	Epithelial	1	GPX4	3	9	signal_relaxed	either sign	0.930820647	7.44656518	0.461699258	5.45844448	-4.52762383	6.98486592
+EcO	EuE	separate groups	Epithelial	1	GPX4	3	9	signal_scale	either sign	0.950264645	3.7569367	0.507459709	3.97657606	-3.02631142	3.24947699
+EcO	EuE	paired class	Stromal	1	GCLC	2	2	detection	either sign	0	0.3073115	0	0.904229607	-0.904229607	0.3073115
+EcO	EuE	paired class	Stromal	1	GCLC	2	2	signal_relaxed	either sign	0	0.209948392	0	2.65181244	-2.65181244	0.209948392
+EcO	EuE	paired class	Stromal	1	GCLC	2	2	signal_scale	either sign	0	0.209948392	0	2.30515467	-2.30515467	0.209948392
+EcO	EuE	paired class	Stromal	1	GCLM	2	2	detection	either sign	0	0.727008149	0	1	-1	0.727008149
+EcO	EuE	paired class	Stromal	1	GCLM	2	2	signal_relaxed	either sign	0	0.597788689	0	4.97260588	-4.97260588	0.597788689
+EcO	EuE	paired class	Stromal	1	GCLM	2	2	signal_scale	either sign	0	0.591847603	0	4.29440304	-4.29440304	0.591847603
+EcO	EuE	paired class	Stromal	1	GSS	2	2	detection	either sign	0	0.542491269	0	1	-1	0.542491269
+EcO	EuE	paired class	Stromal	1	GSS	2	2	signal_relaxed	either sign	0	0.387125597	0	5.1931679	-5.1931679	0.387125597
+EcO	EuE	paired class	Stromal	1	GSS	2	2	signal_scale	either sign	0	0.386013548	0	4.43154212	-4.43154212	0.386013548
+EcO	EuE	paired class	Stromal	1	GSR	2	2	detection	either sign	0	0.850407451	0	0.927794562	-0.927794562	0.850407451
+EcO	EuE	paired class	Stromal	1	GSR	2	2	signal_relaxed	either sign	0	0.752412817	0	2.5959068	-2.5959068	0.752412817
+EcO	EuE	paired class	Stromal	1	GSR	2	2	signal_scale	either sign	0	0.743242217	0	2.22904028	-2.22904028	0.743242217
+EcO	EuE	paired class	Stromal	1	GPX4	2	2	detection	either sign	0	1	0.288217523	1	-1	0.711782477
+EcO	EuE	paired class	Stromal	1	GPX4	2	2	signal_relaxed	either sign	0	6.61528672	0	46.2349261	-46.2349261	6.61528672
+EcO	EuE	paired class	Stromal	1	GPX4	2	2	signal_scale	either sign	0	5.90022043	0.0244542582	8.10111918	-8.10111918	5.87576618
+EcO	EuE	paired class	Epithelial	1	GCLC	2	2	detection	either sign	0.40625	0.59375	0	0.900402783	-0.494152783	0.59375
+EcO	EuE	paired class	Epithelial	1	GCLC	2	2	signal_relaxed	either sign	0	0.225324126	0	2.38154464	-2.38154464	0.225324126
+EcO	EuE	paired class	Epithelial	1	GCLC	2	2	signal_scale	either sign	0.034468905	0.222672672	0	2.04290825	-2.00843934	0.222672672
+EcO	EuE	paired class	Epithelial	1	GCLM	2	2	detection	either sign	0.541666667	0.71875	0	0.959904797	-0.41823813	0.71875
+EcO	EuE	paired class	Epithelial	1	GCLM	2	2	signal_relaxed	either sign	0	0.432851447	0	2.82571578	-2.82571578	0.432851447
+EcO	EuE	paired class	Epithelial	1	GCLM	2	2	signal_scale	either sign	0.04595854	0.426664721	0	2.4367562	-2.39079766	0.426664721
+EcO	EuE	paired class	Epithelial	1	GSS	2	2	detection	either sign	0.40625	0.59375	0	0.938300989	-0.532050989	0.59375
+EcO	EuE	paired class	Epithelial	1	GSS	2	2	signal_relaxed	either sign	0	0.221253174	0	2.35604597	-2.35604597	0.221253174
+EcO	EuE	paired class	Epithelial	1	GSS	2	2	signal_scale	either sign	0.034468905	0.218601719	0	1.98535757	-1.95088866	0.218601719
+EcO	EuE	paired class	Epithelial	1	GSR	2	2	detection	either sign	0.46875	0.65625	0.0287440498	1	-0.53125	0.62750595
+EcO	EuE	paired class	Epithelial	1	GSR	2	2	signal_relaxed	either sign	0	0.312191878	0	5.86318458	-5.86318458	0.312191878
+EcO	EuE	paired class	Epithelial	1	GSR	2	2	signal_scale	either sign	0.0397718135	0.307772788	0.00243883304	4.63819376	-4.59842194	0.305333955
+EcO	EuE	paired class	Epithelial	1	GPX4	2	2	detection	either sign	0.958333333	1	0.479128524	1	-0.0416666667	0.520871476
+EcO	EuE	paired class	Epithelial	1	GPX4	2	2	signal_relaxed	either sign	0	1.86164129	0	22.7873616	-22.7873616	1.86164129
+EcO	EuE	paired class	Epithelial	1	GPX4	2	2	signal_scale	either sign	0.837899815	1.84396493	0.0406523953	6.1430487	-5.30514888	1.80331254
+EcO	EuE	paired both classes	Stromal	1	GCLC	2	2	detection	either sign	0	0.3073115	0	0.904229607	-0.904229607	0.3073115
+EcO	EuE	paired both classes	Stromal	1	GCLC	2	2	signal_relaxed	either sign	0	0.209948392	0	2.65181244	-2.65181244	0.209948392
+EcO	EuE	paired both classes	Stromal	1	GCLC	2	2	signal_scale	either sign	0	0.209948392	0	2.30515467	-2.30515467	0.209948392
+EcO	EuE	paired both classes	Stromal	1	GCLM	2	2	detection	either sign	0	0.727008149	0	1	-1	0.727008149
+EcO	EuE	paired both classes	Stromal	1	GCLM	2	2	signal_relaxed	either sign	0	0.597788689	0	4.97260588	-4.97260588	0.597788689
+EcO	EuE	paired both classes	Stromal	1	GCLM	2	2	signal_scale	either sign	0	0.591847603	0	4.29440304	-4.29440304	0.591847603
+EcO	EuE	paired both classes	Stromal	1	GSS	2	2	detection	either sign	0	0.542491269	0	1	-1	0.542491269
+EcO	EuE	paired both classes	Stromal	1	GSS	2	2	signal_relaxed	either sign	0	0.387125597	0	5.1931679	-5.1931679	0.387125597
+EcO	EuE	paired both classes	Stromal	1	GSS	2	2	signal_scale	either sign	0	0.386013548	0	4.43154212	-4.43154212	0.386013548
+EcO	EuE	paired both classes	Stromal	1	GSR	2	2	detection	either sign	0	0.850407451	0	0.927794562	-0.927794562	0.850407451
+EcO	EuE	paired both classes	Stromal	1	GSR	2	2	signal_relaxed	either sign	0	0.752412817	0	2.5959068	-2.5959068	0.752412817
+EcO	EuE	paired both classes	Stromal	1	GSR	2	2	signal_scale	either sign	0	0.743242217	0	2.22904028	-2.22904028	0.743242217
+EcO	EuE	paired both classes	Stromal	1	GPX4	2	2	detection	either sign	0	1	0.288217523	1	-1	0.711782477
+EcO	EuE	paired both classes	Stromal	1	GPX4	2	2	signal_relaxed	either sign	0	6.61528672	0	46.2349261	-46.2349261	6.61528672
+EcO	EuE	paired both classes	Stromal	1	GPX4	2	2	signal_scale	either sign	0	5.90022043	0.0244542582	8.10111918	-8.10111918	5.87576618
+EcO	EuE	paired both classes	Epithelial	1	GCLC	2	2	detection	either sign	0.40625	0.59375	0	0.900402783	-0.494152783	0.59375
+EcO	EuE	paired both classes	Epithelial	1	GCLC	2	2	signal_relaxed	either sign	0	0.225324126	0	2.38154464	-2.38154464	0.225324126
+EcO	EuE	paired both classes	Epithelial	1	GCLC	2	2	signal_scale	either sign	0.034468905	0.222672672	0	2.04290825	-2.00843934	0.222672672
+EcO	EuE	paired both classes	Epithelial	1	GCLM	2	2	detection	either sign	0.541666667	0.71875	0	0.959904797	-0.41823813	0.71875
+EcO	EuE	paired both classes	Epithelial	1	GCLM	2	2	signal_relaxed	either sign	0	0.432851447	0	2.82571578	-2.82571578	0.432851447
+EcO	EuE	paired both classes	Epithelial	1	GCLM	2	2	signal_scale	either sign	0.04595854	0.426664721	0	2.4367562	-2.39079766	0.426664721
+EcO	EuE	paired both classes	Epithelial	1	GSS	2	2	detection	either sign	0.40625	0.59375	0	0.938300989	-0.532050989	0.59375
+EcO	EuE	paired both classes	Epithelial	1	GSS	2	2	signal_relaxed	either sign	0	0.221253174	0	2.35604597	-2.35604597	0.221253174
+EcO	EuE	paired both classes	Epithelial	1	GSS	2	2	signal_scale	either sign	0.034468905	0.218601719	0	1.98535757	-1.95088866	0.218601719
+EcO	EuE	paired both classes	Epithelial	1	GSR	2	2	detection	either sign	0.46875	0.65625	0.0287440498	1	-0.53125	0.62750595
+EcO	EuE	paired both classes	Epithelial	1	GSR	2	2	signal_relaxed	either sign	0	0.312191878	0	5.86318458	-5.86318458	0.312191878
+EcO	EuE	paired both classes	Epithelial	1	GSR	2	2	signal_scale	either sign	0.0397718135	0.307772788	0.00243883304	4.63819376	-4.59842194	0.305333955
+EcO	EuE	paired both classes	Epithelial	1	GPX4	2	2	detection	either sign	0.958333333	1	0.479128524	1	-0.0416666667	0.520871476
+EcO	EuE	paired both classes	Epithelial	1	GPX4	2	2	signal_relaxed	either sign	0	1.86164129	0	22.7873616	-22.7873616	1.86164129
+EcO	EuE	paired both classes	Epithelial	1	GPX4	2	2	signal_scale	either sign	0.837899815	1.84396493	0.0406523953	6.1430487	-5.30514888	1.80331254
+EcO	EuE	separate groups	Stromal	10	GCLC	4	9	detection	either sign	0.0220515903	0.15365575	0.0672181539	0.483650794	-0.461599203	0.0864375963
+EcO	EuE	separate groups	Stromal	10	GCLC	4	9	signal_relaxed	either sign	0.0150651568	0.104974196	0.0357219107	1.20280077	-1.18773562	0.0692522854
+EcO	EuE	separate groups	Stromal	10	GCLC	4	9	signal_scale	either sign	0.0150651568	0.104974196	0.0357219107	1.04653767	-1.03147251	0.0692522854
+EcO	EuE	separate groups	Stromal	10	GCLM	4	9	detection	either sign	0.0571920428	0.363504075	0.123475355	0.574823766	-0.517631724	0.240028719
+EcO	EuE	separate groups	Stromal	10	GCLM	4	9	signal_relaxed	either sign	0.0428952098	0.298894345	0.0669847461	2.25545899	-2.21256378	0.231909599
+EcO	EuE	separate groups	Stromal	10	GCLM	4	9	signal_scale	either sign	0.0428952098	0.295923802	0.0671823524	1.49452284	-1.45162763	0.228741449
+EcO	EuE	separate groups	Stromal	10	GSS	4	9	detection	either sign	0.0398677451	0.271245634	0.139793929	0.594494797	-0.554627052	0.131451705
+EcO	EuE	separate groups	Stromal	10	GSS	4	9	signal_relaxed	either sign	0.0277787687	0.193562799	0.0699558826	2.35550081	-2.32772204	0.123606916
+EcO	EuE	separate groups	Stromal	10	GSS	4	9	signal_scale	either sign	0.0277787687	0.193006774	0.0704142936	1.52666721	-1.49888844	0.12259248
+EcO	EuE	separate groups	Stromal	10	GSR	4	9	detection	either sign	0.0687780085	0.425203725	0.0707440557	0.48984127	-0.421063261	0.35445967
+EcO	EuE	separate groups	Stromal	10	GSR	4	9	signal_relaxed	either sign	0.0539904923	0.376206409	0.0349688195	1.17744327	-1.12345277	0.341237589
+EcO	EuE	separate groups	Stromal	10	GSR	4	9	signal_scale	either sign	0.0539904923	0.371621109	0.0349688195	1.0168968	-0.962906304	0.336652289
+EcO	EuE	separate groups	Stromal	10	GPX4	4	9	detection	either sign	0.496943372	0.916138376	0.592420727	0.961576711	-0.464633339	0.323717649
+EcO	EuE	separate groups	Stromal	10	GPX4	4	9	signal_relaxed	either sign	0.474689664	3.30764336	0.622819274	20.9710928	-20.4964032	2.68482409
+EcO	EuE	separate groups	Stromal	10	GPX4	4	9	signal_scale	either sign	0.488524267	2.98541812	0.636732278	4.40343397	-3.9149097	2.34868584
+EcO	EuE	separate groups	Epithelial	10	GCLC	2	9	detection	either sign	0.40625	0.59375	0.0991089955	0.630621353	-0.224371353	0.494641005
+EcO	EuE	separate groups	Epithelial	10	GCLC	2	9	signal_relaxed	either sign	0	0.225324126	0.0482529489	0.570471011	-0.570471011	0.177071177
+EcO	EuE	separate groups	Epithelial	10	GCLC	2	9	signal_scale	either sign	0.034468905	0.222672672	0.0482529489	0.524560905	-0.490092	0.174419723
+EcO	EuE	separate groups	Epithelial	10	GCLM	2	9	detection	either sign	0.541666667	0.71875	0.114385505	0.667770054	-0.126103387	0.604364495
+EcO	EuE	separate groups	Epithelial	10	GCLM	2	9	signal_relaxed	either sign	0	0.432851447	0.0572523886	0.676866984	-0.676866984	0.375599059
+EcO	EuE	separate groups	Epithelial	10	GCLM	2	9	signal_scale	either sign	0.04595854	0.426664721	0.0574266499	0.62084517	-0.57488663	0.369238071
+EcO	EuE	separate groups	Epithelial	10	GSS	2	9	detection	either sign	0.40625	0.59375	0.107530819	0.654308273	-0.248058273	0.486219181
+EcO	EuE	separate groups	Epithelial	10	GSS	2	9	signal_relaxed	either sign	0	0.221253174	0.0477363152	0.564363103	-0.564363103	0.173516858
+EcO	EuE	separate groups	Epithelial	10	GSS	2	9	signal_scale	either sign	0.034468905	0.218601719	0.0477363152	0.512014828	-0.477545923	0.170865404
+EcO	EuE	separate groups	Epithelial	10	GSR	2	9	detection	either sign	0.46875	0.65625	0.325388944	0.878847413	-0.410097413	0.330861056
+EcO	EuE	separate groups	Epithelial	10	GSR	2	9	signal_relaxed	either sign	0	0.312191878	0.118795147	1.40445691	-1.40445691	0.193396731
+EcO	EuE	separate groups	Epithelial	10	GSR	2	9	signal_scale	either sign	0.0397718135	0.307772788	0.130234137	1.27247739	-1.23270557	0.177538652
+EcO	EuE	separate groups	Epithelial	10	GPX4	2	9	detection	either sign	0.958333333	1	0.829986613	0.985231295	-0.0268979617	0.170013387
+EcO	EuE	separate groups	Epithelial	10	GPX4	2	9	signal_relaxed	either sign	0	1.86164129	0.461699258	5.45844448	-5.45844448	1.39994204
+EcO	EuE	separate groups	Epithelial	10	GPX4	2	9	signal_scale	either sign	0.837899815	1.84396493	0.507459709	3.97657606	-3.13867625	1.33650522
+EcO	EuE	paired class	Stromal	10	GCLC	2	2	detection	either sign	0	0.3073115	0	0.904229607	-0.904229607	0.3073115
+EcO	EuE	paired class	Stromal	10	GCLC	2	2	signal_relaxed	either sign	0	0.209948392	0	2.65181244	-2.65181244	0.209948392
+EcO	EuE	paired class	Stromal	10	GCLC	2	2	signal_scale	either sign	0	0.209948392	0	2.30515467	-2.30515467	0.209948392
+EcO	EuE	paired class	Stromal	10	GCLM	2	2	detection	either sign	0	0.727008149	0	1	-1	0.727008149
+EcO	EuE	paired class	Stromal	10	GCLM	2	2	signal_relaxed	either sign	0	0.597788689	0	4.97260588	-4.97260588	0.597788689
+EcO	EuE	paired class	Stromal	10	GCLM	2	2	signal_scale	either sign	0	0.591847603	0	4.29440304	-4.29440304	0.591847603
+EcO	EuE	paired class	Stromal	10	GSS	2	2	detection	either sign	0	0.542491269	0	1	-1	0.542491269
+EcO	EuE	paired class	Stromal	10	GSS	2	2	signal_relaxed	either sign	0	0.387125597	0	5.1931679	-5.1931679	0.387125597
+EcO	EuE	paired class	Stromal	10	GSS	2	2	signal_scale	either sign	0	0.386013548	0	4.43154212	-4.43154212	0.386013548
+EcO	EuE	paired class	Stromal	10	GSR	2	2	detection	either sign	0	0.850407451	0	0.927794562	-0.927794562	0.850407451
+EcO	EuE	paired class	Stromal	10	GSR	2	2	signal_relaxed	either sign	0	0.752412817	0	2.5959068	-2.5959068	0.752412817
+EcO	EuE	paired class	Stromal	10	GSR	2	2	signal_scale	either sign	0	0.743242217	0	2.22904028	-2.22904028	0.743242217
+EcO	EuE	paired class	Stromal	10	GPX4	2	2	detection	either sign	0	1	0.288217523	1	-1	0.711782477
+EcO	EuE	paired class	Stromal	10	GPX4	2	2	signal_relaxed	either sign	0	6.61528672	0	46.2349261	-46.2349261	6.61528672
+EcO	EuE	paired class	Stromal	10	GPX4	2	2	signal_scale	either sign	0	5.90022043	0.0244542582	8.10111918	-8.10111918	5.87576618
+EcO	EuE	paired class	Epithelial	10	GCLC	2	2	detection	either sign	0.40625	0.59375	0	0.900402783	-0.494152783	0.59375
+EcO	EuE	paired class	Epithelial	10	GCLC	2	2	signal_relaxed	either sign	0	0.225324126	0	2.38154464	-2.38154464	0.225324126
+EcO	EuE	paired class	Epithelial	10	GCLC	2	2	signal_scale	either sign	0.034468905	0.222672672	0	2.04290825	-2.00843934	0.222672672
+EcO	EuE	paired class	Epithelial	10	GCLM	2	2	detection	either sign	0.541666667	0.71875	0	0.959904797	-0.41823813	0.71875
+EcO	EuE	paired class	Epithelial	10	GCLM	2	2	signal_relaxed	either sign	0	0.432851447	0	2.82571578	-2.82571578	0.432851447
+EcO	EuE	paired class	Epithelial	10	GCLM	2	2	signal_scale	either sign	0.04595854	0.426664721	0	2.4367562	-2.39079766	0.426664721
+EcO	EuE	paired class	Epithelial	10	GSS	2	2	detection	either sign	0.40625	0.59375	0	0.938300989	-0.532050989	0.59375
+EcO	EuE	paired class	Epithelial	10	GSS	2	2	signal_relaxed	either sign	0	0.221253174	0	2.35604597	-2.35604597	0.221253174
+EcO	EuE	paired class	Epithelial	10	GSS	2	2	signal_scale	either sign	0.034468905	0.218601719	0	1.98535757	-1.95088866	0.218601719
+EcO	EuE	paired class	Epithelial	10	GSR	2	2	detection	either sign	0.46875	0.65625	0.0287440498	1	-0.53125	0.62750595
+EcO	EuE	paired class	Epithelial	10	GSR	2	2	signal_relaxed	either sign	0	0.312191878	0	5.86318458	-5.86318458	0.312191878
+EcO	EuE	paired class	Epithelial	10	GSR	2	2	signal_scale	either sign	0.0397718135	0.307772788	0.00243883304	4.63819376	-4.59842194	0.305333955
+EcO	EuE	paired class	Epithelial	10	GPX4	2	2	detection	either sign	0.958333333	1	0.479128524	1	-0.0416666667	0.520871476
+EcO	EuE	paired class	Epithelial	10	GPX4	2	2	signal_relaxed	either sign	0	1.86164129	0	22.7873616	-22.7873616	1.86164129
+EcO	EuE	paired class	Epithelial	10	GPX4	2	2	signal_scale	either sign	0.837899815	1.84396493	0.0406523953	6.1430487	-5.30514888	1.80331254
+EcO	EuE	paired both classes	Stromal	10	GCLC	2	2	detection	either sign	0	0.3073115	0	0.904229607	-0.904229607	0.3073115
+EcO	EuE	paired both classes	Stromal	10	GCLC	2	2	signal_relaxed	either sign	0	0.209948392	0	2.65181244	-2.65181244	0.209948392
+EcO	EuE	paired both classes	Stromal	10	GCLC	2	2	signal_scale	either sign	0	0.209948392	0	2.30515467	-2.30515467	0.209948392
+EcO	EuE	paired both classes	Stromal	10	GCLM	2	2	detection	either sign	0	0.727008149	0	1	-1	0.727008149
+EcO	EuE	paired both classes	Stromal	10	GCLM	2	2	signal_relaxed	either sign	0	0.597788689	0	4.97260588	-4.97260588	0.597788689
+EcO	EuE	paired both classes	Stromal	10	GCLM	2	2	signal_scale	either sign	0	0.591847603	0	4.29440304	-4.29440304	0.591847603
+EcO	EuE	paired both classes	Stromal	10	GSS	2	2	detection	either sign	0	0.542491269	0	1	-1	0.542491269
+EcO	EuE	paired both classes	Stromal	10	GSS	2	2	signal_relaxed	either sign	0	0.387125597	0	5.1931679	-5.1931679	0.387125597
+EcO	EuE	paired both classes	Stromal	10	GSS	2	2	signal_scale	either sign	0	0.386013548	0	4.43154212	-4.43154212	0.386013548
+EcO	EuE	paired both classes	Stromal	10	GSR	2	2	detection	either sign	0	0.850407451	0	0.927794562	-0.927794562	0.850407451
+EcO	EuE	paired both classes	Stromal	10	GSR	2	2	signal_relaxed	either sign	0	0.752412817	0	2.5959068	-2.5959068	0.752412817
+EcO	EuE	paired both classes	Stromal	10	GSR	2	2	signal_scale	either sign	0	0.743242217	0	2.22904028	-2.22904028	0.743242217
+EcO	EuE	paired both classes	Stromal	10	GPX4	2	2	detection	either sign	0	1	0.288217523	1	-1	0.711782477
+EcO	EuE	paired both classes	Stromal	10	GPX4	2	2	signal_relaxed	either sign	0	6.61528672	0	46.2349261	-46.2349261	6.61528672
+EcO	EuE	paired both classes	Stromal	10	GPX4	2	2	signal_scale	either sign	0	5.90022043	0.0244542582	8.10111918	-8.10111918	5.87576618
+EcO	EuE	paired both classes	Epithelial	10	GCLC	2	2	detection	either sign	0.40625	0.59375	0	0.900402783	-0.494152783	0.59375
+EcO	EuE	paired both classes	Epithelial	10	GCLC	2	2	signal_relaxed	either sign	0	0.225324126	0	2.38154464	-2.38154464	0.225324126
+EcO	EuE	paired both classes	Epithelial	10	GCLC	2	2	signal_scale	either sign	0.034468905	0.222672672	0	2.04290825	-2.00843934	0.222672672
+EcO	EuE	paired both classes	Epithelial	10	GCLM	2	2	detection	either sign	0.541666667	0.71875	0	0.959904797	-0.41823813	0.71875
+EcO	EuE	paired both classes	Epithelial	10	GCLM	2	2	signal_relaxed	either sign	0	0.432851447	0	2.82571578	-2.82571578	0.432851447
+EcO	EuE	paired both classes	Epithelial	10	GCLM	2	2	signal_scale	either sign	0.04595854	0.426664721	0	2.4367562	-2.39079766	0.426664721
+EcO	EuE	paired both classes	Epithelial	10	GSS	2	2	detection	either sign	0.40625	0.59375	0	0.938300989	-0.532050989	0.59375
+EcO	EuE	paired both classes	Epithelial	10	GSS	2	2	signal_relaxed	either sign	0	0.221253174	0	2.35604597	-2.35604597	0.221253174
+EcO	EuE	paired both classes	Epithelial	10	GSS	2	2	signal_scale	either sign	0.034468905	0.218601719	0	1.98535757	-1.95088866	0.218601719
+EcO	EuE	paired both classes	Epithelial	10	GSR	2	2	detection	either sign	0.46875	0.65625	0.0287440498	1	-0.53125	0.62750595
+EcO	EuE	paired both classes	Epithelial	10	GSR	2	2	signal_relaxed	either sign	0	0.312191878	0	5.86318458	-5.86318458	0.312191878
+EcO	EuE	paired both classes	Epithelial	10	GSR	2	2	signal_scale	either sign	0.0397718135	0.307772788	0.00243883304	4.63819376	-4.59842194	0.305333955
+EcO	EuE	paired both classes	Epithelial	10	GPX4	2	2	detection	either sign	0.958333333	1	0.479128524	1	-0.0416666667	0.520871476
+EcO	EuE	paired both classes	Epithelial	10	GPX4	2	2	signal_relaxed	either sign	0	1.86164129	0	22.7873616	-22.7873616	1.86164129
+EcO	EuE	paired both classes	Epithelial	10	GPX4	2	2	signal_scale	either sign	0.837899815	1.84396493	0.0406523953	6.1430487	-5.30514888	1.80331254
+EcO	EuE	separate groups	Stromal	50	GCLC	4	9	detection	either sign	0.0220515903	0.15365575	0.0672181539	0.483650794	-0.461599203	0.0864375963
+EcO	EuE	separate groups	Stromal	50	GCLC	4	9	signal_relaxed	either sign	0.0150651568	0.104974196	0.0357219107	1.20280077	-1.18773562	0.0692522854
+EcO	EuE	separate groups	Stromal	50	GCLC	4	9	signal_scale	either sign	0.0150651568	0.104974196	0.0357219107	1.04653767	-1.03147251	0.0692522854
+EcO	EuE	separate groups	Stromal	50	GCLM	4	9	detection	either sign	0.0571920428	0.363504075	0.123475355	0.574823766	-0.517631724	0.240028719
+EcO	EuE	separate groups	Stromal	50	GCLM	4	9	signal_relaxed	either sign	0.0428952098	0.298894345	0.0669847461	2.25545899	-2.21256378	0.231909599
+EcO	EuE	separate groups	Stromal	50	GCLM	4	9	signal_scale	either sign	0.0428952098	0.295923802	0.0671823524	1.49452284	-1.45162763	0.228741449
+EcO	EuE	separate groups	Stromal	50	GSS	4	9	detection	either sign	0.0398677451	0.271245634	0.139793929	0.594494797	-0.554627052	0.131451705
+EcO	EuE	separate groups	Stromal	50	GSS	4	9	signal_relaxed	either sign	0.0277787687	0.193562799	0.0699558826	2.35550081	-2.32772204	0.123606916
+EcO	EuE	separate groups	Stromal	50	GSS	4	9	signal_scale	either sign	0.0277787687	0.193006774	0.0704142936	1.52666721	-1.49888844	0.12259248
+EcO	EuE	separate groups	Stromal	50	GSR	4	9	detection	either sign	0.0687780085	0.425203725	0.0707440557	0.48984127	-0.421063261	0.35445967
+EcO	EuE	separate groups	Stromal	50	GSR	4	9	signal_relaxed	either sign	0.0539904923	0.376206409	0.0349688195	1.17744327	-1.12345277	0.341237589
+EcO	EuE	separate groups	Stromal	50	GSR	4	9	signal_scale	either sign	0.0539904923	0.371621109	0.0349688195	1.0168968	-0.962906304	0.336652289
+EcO	EuE	separate groups	Stromal	50	GPX4	4	9	detection	either sign	0.496943372	0.916138376	0.592420727	0.961576711	-0.464633339	0.323717649
+EcO	EuE	separate groups	Stromal	50	GPX4	4	9	signal_relaxed	either sign	0.474689664	3.30764336	0.622819274	20.9710928	-20.4964032	2.68482409
+EcO	EuE	separate groups	Stromal	50	GPX4	4	9	signal_scale	either sign	0.488524267	2.98541812	0.636732278	4.40343397	-3.9149097	2.34868584
+EcO	EuE	separate groups	Epithelial	50	GCLC	0	9	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GCLC	0	9	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GCLC	0	9	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GCLM	0	9	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GCLM	0	9	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GCLM	0	9	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GSS	0	9	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GSS	0	9	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GSS	0	9	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GSR	0	9	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GSR	0	9	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GSR	0	9	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GPX4	0	9	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GPX4	0	9	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	separate groups	Epithelial	50	GPX4	0	9	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Stromal	50	GCLC	2	2	detection	either sign	0	0.3073115	0	0.904229607	-0.904229607	0.3073115
+EcO	EuE	paired class	Stromal	50	GCLC	2	2	signal_relaxed	either sign	0	0.209948392	0	2.65181244	-2.65181244	0.209948392
+EcO	EuE	paired class	Stromal	50	GCLC	2	2	signal_scale	either sign	0	0.209948392	0	2.30515467	-2.30515467	0.209948392
+EcO	EuE	paired class	Stromal	50	GCLM	2	2	detection	either sign	0	0.727008149	0	1	-1	0.727008149
+EcO	EuE	paired class	Stromal	50	GCLM	2	2	signal_relaxed	either sign	0	0.597788689	0	4.97260588	-4.97260588	0.597788689
+EcO	EuE	paired class	Stromal	50	GCLM	2	2	signal_scale	either sign	0	0.591847603	0	4.29440304	-4.29440304	0.591847603
+EcO	EuE	paired class	Stromal	50	GSS	2	2	detection	either sign	0	0.542491269	0	1	-1	0.542491269
+EcO	EuE	paired class	Stromal	50	GSS	2	2	signal_relaxed	either sign	0	0.387125597	0	5.1931679	-5.1931679	0.387125597
+EcO	EuE	paired class	Stromal	50	GSS	2	2	signal_scale	either sign	0	0.386013548	0	4.43154212	-4.43154212	0.386013548
+EcO	EuE	paired class	Stromal	50	GSR	2	2	detection	either sign	0	0.850407451	0	0.927794562	-0.927794562	0.850407451
+EcO	EuE	paired class	Stromal	50	GSR	2	2	signal_relaxed	either sign	0	0.752412817	0	2.5959068	-2.5959068	0.752412817
+EcO	EuE	paired class	Stromal	50	GSR	2	2	signal_scale	either sign	0	0.743242217	0	2.22904028	-2.22904028	0.743242217
+EcO	EuE	paired class	Stromal	50	GPX4	2	2	detection	either sign	0	1	0.288217523	1	-1	0.711782477
+EcO	EuE	paired class	Stromal	50	GPX4	2	2	signal_relaxed	either sign	0	6.61528672	0	46.2349261	-46.2349261	6.61528672
+EcO	EuE	paired class	Stromal	50	GPX4	2	2	signal_scale	either sign	0	5.90022043	0.0244542582	8.10111918	-8.10111918	5.87576618
+EcO	EuE	paired class	Epithelial	50	GCLC	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GCLC	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GCLC	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GCLM	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GCLM	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GCLM	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GSS	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GSS	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GSS	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GSR	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GSR	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GSR	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GPX4	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GPX4	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired class	Epithelial	50	GPX4	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GCLC	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GCLC	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GCLC	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GCLM	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GCLM	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GCLM	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GSS	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GSS	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GSS	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GSR	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GSR	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GSR	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GPX4	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GPX4	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Stromal	50	GPX4	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GCLC	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GCLC	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GCLC	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GCLM	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GCLM	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GCLM	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GSS	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GSS	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GSS	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GSR	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GSR	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GSR	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GPX4	0	0	detection	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GPX4	0	0	signal_relaxed	insufficient coverage	NA	NA	NA	NA	NA	NA
+EcO	EuE	paired both classes	Epithelial	50	GPX4	0	0	signal_scale	insufficient coverage	NA	NA	NA	NA	NA	NA
