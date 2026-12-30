@@ -34,7 +34,7 @@
   </div>
 </header>
 <nav aria-label="In this report"><div class="frame">
-  <a href="#uterus">Uterine timing</a><a href="#lesions">Lesions</a><a href="#composition">Cell mix</a><a href="#donors">RNA detection</a><a href="#ovary">Ovarian fluid</a><a href="#pool">Protein check</a><a href="#model">Model</a><a href="#records">Evidence</a>
+  <a href="#uterus">Uterine timing</a><a href="#lesions">Lesions</a><a href="#composition">Cell mix</a><a href="#donors">RNA detection</a><a href="#profiles">Recycling</a><a href="#ovary">Ovarian fluid</a><a href="#pool">Protein check</a><a href="#model">Model</a><a href="#records">Evidence</a>
 </div></nav>
 <noscript><p class="frame">This report uses offline JavaScript for its controls and data tables. <a href="{{REPORT_BASE}}README.md">Read the full static summary on GitHub</a>.</p></noscript>
 <main class="frame" id="main">
@@ -157,6 +157,54 @@
     </div>
   </div>
 </section>
+<section class="spread follow" id="profiles">
+  <div class="intro">
+    <div class="eyebrow">GSE179640 &nbsp; / &nbsp; Peritoneal lesions</div>
+    <h2>Do the two cell types agree about recycling?</h2>
+    <p>GSR helps recycle oxidized glutathione. GCLC and GSS help make new glutathione. Compare GSR RNA with the geometric mean of their RNA levels. A value above 1 means GSR was relatively higher in lesions than in the reference.</p>
+    <p>Against the same person’s uterine lining, the estimate is higher in stromal cells and lower in glandular epithelial cells. The uncertainty in both groups is large. Changing how much weight we give GCLM, the modifier, keeps the paired estimates on opposite sides of 1.</p>
+    <p class="caution">This ratio can rise simply because the synthesis genes fell. It cannot tell us how fast either process runs or whether a cell recovers.</p>
+    <div class="sources"><a href="{{REPORT_BASE}}PROFILES.md">How the ratio works</a><a href="{{REPORT_BASE}}results/balance_means.tsv">Expression estimates</a></div>
+  </div>
+  <div class="panel">
+    <label class="stack">Compare peritoneal lesion cells with<select id="balance-ref"></select></label>
+    <fieldset>
+      <legend>Genes in the denominator · equal weight</legend>
+      <div class="pills"><button id="two-genes">GCLC and GSS</button><button id="three-genes">Include GCLM</button></div>
+    </fieldset>
+    <div id="balance-plot" class="chart"></div>
+    <div aria-live="polite">
+      <p class="fine" id="balance-kind"></p>
+      <table id="balance-table">
+        <caption>Relative GSR expression · lesion versus reference</caption>
+        <thead><tr><th>Cell type</th><th>Estimate</th><th id="balance-limit">Range</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="fine" id="balance-warning"></p>
+    </div>
+  </div>
+</section>
+<section class="spread follow" id="tissue-check">
+  <div class="intro">
+    <div class="eyebrow">GSE212787 &nbsp; / &nbsp; Ovarian lesions</div>
+    <h2>What if four more samples were available?</h2>
+    <p>A separate study’s protein annotation has 11 ovarian lesion labels. Seven match the RNA profiles. Suppose four more RNA values could be anywhere, with the original data and scaling fixed.</p>
+    <p>The middle value of 11 must lie between the second and sixth of the seven we have. Even then, the GCLC median in mixed tissue stays below the control median. Measuring GCLC relative to epithelial markers lets the range cross 1.</p>
+    <p class="caution">The four extra RNA profiles are hypothetical. A matching label does not prove a shared donor. Markers can reflect changes in both cell mix and cell state.</p>
+    <div class="sources"><a href="{{REPORT_BASE}}results/sdrf_overlap.tsv">Study labels</a><a href="{{REPORT_BASE}}results/label_bounds.tsv">All marker choices</a></div>
+  </div>
+  <div class="panel">
+    <label class="stack">RNA normalization<select id="bounds-scale"><option value="primary">Median ratio + 1</option><option value="cpm">Counts per million + 0.5</option></select></label>
+    <div class="legend"><span><i class="dot"></i>Observed median ratio · log scale</span><span><i class="stroke"></i>Possible with four more</span></div>
+    <div id="bounds-plot" class="chart"></div>
+    <table id="bounds-table" aria-live="polite">
+      <caption>Ovarian lesion versus control uterine lining</caption>
+      <thead><tr><th>GCLC</th><th>Observed</th><th>Possible</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="fine">Ratios use log-scale medians of seven lesion and six uterine profiles. The marker rows divide by the geometric mean of four or eight epithelial markers within each sample. Ranges only describe the effect of adding four values. They exclude sampling uncertainty.</p>
+  </div>
+</section>
 <section class="spread" id="ovary">
   <div class="intro">
     <div class="eyebrow">04 &nbsp; / &nbsp; Human IVF samples</div>
@@ -229,8 +277,10 @@
 <section id="records">
   <div class="eyebrow">07 &nbsp; / &nbsp; Study records</div>
   <h2>Look up the evidence</h2>
-  <p class="lead">Search the selected studies, reviews and close calls. The archive search was limited. An absent study could change the answer. Source links require internet access.</p>
+  <p class="lead">Search the main records or the wider screen. The 358 rows in the wider screen include 21 matches to identifiers on the main list. Some entries are only titles or topic labels. A study may have several identifiers. This search is limited. Source links require internet access.</p>
+  <div class="sources"><a href="{{REPORT_BASE}}ARCHIVES.md">What the wider search added</a><a href="{{REPORT_BASE}}results/search_counts.tsv">Archive counts</a></div>
   <div class="finder">
+    <label class="stack">Collection<select id="record-set"><option value="evidence">Main records · 43</option><option value="archives">Wider screen · 358</option></select></label>
     <label class="stack">Search study, cell type or result<input type="search" id="search" placeholder="Try GCLC, hormone, GSE212787 or fluid"></label>
     <button id="clear" type="button">Clear</button>
     <span id="count" role="status"></span>
@@ -246,7 +296,7 @@
   <div class="sources"><a href="{{REPORT_BASE}}README.md">Public analysis</a><a href="{{REPORT_BASE}}METHODS.md">Methods</a><a href="{{REPORT_BASE}}SOURCES.md">Sources and limits</a><a href="{{REPORT_BASE}}RESULTS.md">Data tables</a></div>
 </section>
 </main>
-<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision 7901b5c</div></footer>
+<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision 7a9ab63</div></footer>
 <script type="application/json" id="data">{{REPORT_DATA}}</script>
 <script>{{REPORT_SCRIPT}}</script>
 </body>

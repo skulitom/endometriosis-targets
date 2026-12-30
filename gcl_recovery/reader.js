@@ -287,11 +287,70 @@
       ["Gap closed at time 1",pct(1-Math.exp(-1)),pct(1-Math.exp(-k))]
     ]);
   }
+  const profiles=D.profiles;
+  let includeModifier=false;
+  options("balance-ref",Object.entries(profiles.comparisons).map(([key,d])=>[key,d.title]));
+  function ratioPlot(id,heading,items,power,ticks){
+    const {w,line,text,root}=chart(id,40+items.length*56,heading+". "+
+      items.map(v=>v.name+" "+fold(v.point)+(v.extent?", "+fixed(v.extent[0])+" to "+fixed(v.extent[1]):"")).join(". "));
+    const x=v=>22+(w-44)*(Math.log2(v)-power[0])/(power[1]-power[0]);
+    for(const [mark,label] of ticks){
+      line(x(mark),21,x(mark),32+items.length*56,mark===1?"base":"rule");
+      text(x(mark),13,label+"×");
+    }
+    const body=[];
+    items.forEach((v,i)=>{
+      const y=42+i*56;
+      svg("rect",{x:0,y:y-14,width:w,height:18,fill:"white"},root);
+      text(1,y,v.name,"label","start");
+      text(w-1,y,fold(v.point),"label","end");
+      const paint=v.tint||teal;
+      const range=v.extent;
+      if(range){
+        const lo=x(range[0]), hi=x(range[1]);
+        line(lo,y+22,hi,y+22,"",{stroke:paint,"stroke-width":2.6});
+        for(const end of [lo,hi])line(end,y+17,end,y+27,"",{stroke:paint,"stroke-width":1.6});
+      }
+      svg("circle",{cx:x(v.point),cy:y+22,r:5,fill:paint,stroke:"white","stroke-width":1.3},root);
+      body.push([v.name,fold(v.point),range?fixed(range[0])+"–"+fixed(range[1]):"Unavailable"]);
+    });
+    return body;
+  }
+  function balance(){
+    const group=by("balance-ref").value, paired=group==="paired";
+    const key=includeModifier?"relative_three":"relative_two";
+    highlight("two-genes",!includeModifier);highlight("three-genes",includeModifier);
+    const series=Object.entries(profiles.comparisons[group].values).map(([name,r],i)=>({
+      name,point:r[key],extent:paired?r.uncertainty[key]:null,tint:i?rust:teal
+    }));
+    by("balance-limit").textContent=paired?"Range":"Uncertainty";
+    rows("balance-table",ratioPlot("balance-plot","Relative GSR expression on a log scale",series,[-2.2,2.2],
+      [[.25,"0.25"],[.5,"0.5"],[1,"1"],[2,"2"],[4,"4"]]));
+    by("balance-kind").textContent=paired?
+      "Log scale. Lines show approximate conservative uncertainty ranges for eight stromal and seven epithelial pairs. Both include 1.":
+      "Log scale. Each captured cell contributes to its group mean. We lack the donor-level data required to show uncertainty here.";
+    by("balance-warning").textContent=({
+      paired:"The uterine cells came from the same people with endometriosis. These measurements do not establish a difference between cell types.",
+      control:"The uterine controls came from three other donors. Cell counts differ across donors, so the result can change with their contributions.",
+      affected:"These uterine cells came from people with endometriosis. Pooling across cells does not preserve the individual pairings.",
+      adjacent:"The reference is tissue near peritoneal lesions in people with endometriosis. Local disease may affect it too."
+    })[group];
+  }
+  function boundsPlot(){
+    const group=profiles.bounds[by("bounds-scale").value];
+    const series=group.map(v=>({
+      name:v.name,point:v.observed_median_fold,
+      extent:[v.extended_median_fold_low,v.extended_median_fold_high]
+    }));
+    rows("bounds-table",ratioPlot("bounds-plot","GCLC median ratios on a log scale",series,[-4.7,.54],
+      [[.05,"0.05"],[.1,"0.1"],[.25,"0.25"],[.5,"0.5"],[1,"1"]]));
+  }
   let limit=6;
   function evidence(){
     const words=by("search").value.toLowerCase().trim().split(/\s+/);
-    const entries=D.evidence.filter(r=>{
-      const s=[r.id,r.source,r.setting,r.withdrawal,r.observation,r.limit].join(" ").toLowerCase();
+    const source=by("record-set").value;
+    const entries=D[source].filter(r=>{
+      const s=[r.id,r.source,r.setting,r.withdrawal,r.observation,r.limit,r.kind].join(" ").toLowerCase();
       return words.every(q=>s.includes(q));
     });
     by("entries").replaceChildren();
@@ -302,9 +361,15 @@
       const left=el("div","",article),right=el("div","",article);
       el("h3",r.setting,left);
       el("a",r.id,left).href=r.link;
-      el("small","Withdrawal evidence · "+r.withdrawal,left);
-      el("p",r.observation,right);
-      el("p",r.limit,right);
+      if(source==="archives"){
+        el("small",r.source+" · "+r.kind,left);
+        el("p",r.observation==="Topic only"?"Topic only. Check the original record for measurements and timing.":r.observation,right);
+        if(r.ledger)el("p","This identifier is also in the main records.",right);
+      } else {
+        el("small","Withdrawal evidence · "+r.withdrawal,left);
+        el("p",r.observation,right);
+        el("p",r.limit,right);
+      }
     }
     by("more").hidden=entries.length<=limit;
   }
@@ -328,10 +393,15 @@
   bind("supply",simulate,"input");
   bind("turnover",simulate,"input");
   bind("restore",()=>{by("supply").value=".5";by("turnover").value="1";showFraction=true;simulate();});
+  bind("balance-ref",balance,"change");
+  bind("two-genes",()=>{includeModifier=false;balance();});
+  bind("three-genes",()=>{includeModifier=true;balance();});
+  bind("bounds-scale",boundsPlot,"change");
+  bind("record-set",()=>{limit=6;evidence();},"change");
   bind("search",()=>{limit=6;evidence();},"input");
   bind("clear",()=>{by("search").value="";limit=6;evidence();by("search").focus();});
   bind("more",()=>{limit+=10;evidence();});
-  function draw(){signals();timed();tissue();states();fluid();pool();simulate();}
+  function draw(){balance();boundsPlot();signals();timed();tissue();states();fluid();pool();simulate();}
   draw();mixing("reference");evidence();
   let frame=0;
   window.addEventListener("resize",()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);});

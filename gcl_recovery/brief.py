@@ -1,4 +1,4 @@
-"""Generate the seven-page brief from aggregate results with ReportLab and static fonts."""
+"""Generate the eight-page brief from aggregate results with ReportLab and static fonts."""
 
 import csv
 import math
@@ -135,7 +135,7 @@ class Report:
             SOFT,
         )
         self.links(765, [("Data and code", HOME + "README.md")], 424, 8.3)
-        self.text(END, 765, f"0{self.num}   /   07", 8.5, "bold", TEAL, "right")
+        self.text(END, 765, f"0{self.num}   /   08", 8.5, "bold", TEAL, "right")
 
     def circle(self, x, y, r, fill):
         self.page.setFillColor(color(fill))
@@ -816,6 +816,104 @@ class Report:
         )
         self.page.showPage()
 
+    def profiles(self):
+        self.begin("Synthesis and recycling")
+        self.heading(86, "Do the cells share an RNA pattern?", 21.3)
+        self.para(
+            113,
+            "GSR helps recycle glutathione. GCLC and GSS help make it. We compared GSR RNA with the geometric mean of GCLC and GSS in peritoneal lesions and each donor’s uterine lining. A ratio above 1 means GSR was relatively higher in lesions. Either side of the ratio can change.",
+            163,
+        )
+        profiles = self.data["profiles"]
+        paired = profiles["comparisons"]["paired"]["values"]
+        self.text(M, 184, "Relative GSR expression", 10.7, "bold", INK)
+        self.text(291, 184, "Lesion vs own lining", 9.2, "bold", SOFT, "center")
+        self.text(484, 184, "Estimate", 9.2, "bold", SOFT, "right")
+        self.text(END, 184, "Range", 9.2, "bold", SOFT, "right")
+        self.rule(M, 193, END)
+        points = []
+        for label, cell, tint in [
+            ("Stromal · 8 pairs", "Stromal", TEAL),
+            ("Epithelial · 7 pairs", "Epithelial", RUST),
+        ]:
+            v = paired[cell]
+            points.append(
+                (label, v["relative_two"], v["uncertainty"]["relative_two"], tint)
+            )
+        self.intervals(points, 215, 30, (161, 421))
+        self.para(
+            296,
+            "The points fall on opposite sides of 1, even when GCLM is included in the synthesis genes. Both conservative uncertainty ranges include 1. This does not establish a difference between cell types. The lining came from people with endometriosis. The axis is logarithmic.",
+            335,
+            size=10.1,
+            step=14.2,
+        )
+        self.rule(M, 349, END)
+        self.heading(381, "Could four more profiles change the result?", 17.6)
+        self.para(
+            406,
+            "In a separate ovarian lesion study, seven of 11 protein sample labels matched RNA profiles. Suppose four more RNA values could fall anywhere, with all original values and normalization fixed. The new median would lie between the second and sixth of the seven observed values.",
+            454,
+            size=10.5,
+            step=14.8,
+        )
+        self.rect(M, 458, TW, 116, SOFTGRAY)
+        for x, label in [
+            (M + 12, "GCLC in mixed tissue"),
+            (312, "Observed"),
+            (432, "Possible range"),
+            (END - 12, "CPM check"),
+        ]:
+            self.text(
+                x, 479, label, 9.1, "bold", SOFT, "left" if x == M + 12 else "right"
+            )
+        self.rule(M + 12, 488, END - 12)
+        limits = profiles["bounds"]
+
+        def interval(v):
+            return f"{v['extended_median_fold_low']:.3f}–{v['extended_median_fold_high']:.3f}"
+
+        for i, label in enumerate(
+            [
+                "Without markers",
+                "Relative to 4 epithelial markers",
+                "Relative to 8 epithelial markers",
+            ]
+        ):
+            row = limits["primary"][i]
+            y = 508 + 24 * i
+            self.text(M + 12, y, label, 9.7, "bold")
+            self.text(
+                312, y, f"{row['observed_median_fold']:.3f}×", 10, "reg", INK, "right"
+            )
+            self.text(432, y, interval(row), 10, "bold", RUST if i else TEAL, "right")
+            self.text(END - 12, y, interval(limits["cpm"][i]), 10, "reg", INK, "right")
+        self.para(
+            594,
+            "Ratios compare log-scale medians in lesions and six uterine controls. The first two columns of numbers use median-ratio normalization. The last repeats the range using counts per million. Ranges vary the four hypothetical profiles only. No extra RNA measurements were imputed.",
+            634,
+            size=10,
+            step=14.2,
+        )
+        self.point(
+            660,
+            "Markers change what the tissue result can tell us",
+            "GCLC stays low in mixed tissue. Relative to either epithelial panel the possible range includes 1. Cell mix and cell state can affect both the markers and GCLC. Neither analysis times the production or return of glutathione.",
+            711,
+            RUST,
+        )
+        self.links(
+            728,
+            [
+                ("Study design", HOME + "PROFILES.md"),
+                ("Expression ratios", HOME + "results/balance_means.tsv"),
+                ("Marker checks", HOME + "results/label_bounds.tsv"),
+                ("Sample labels", HOME + "results/sdrf_overlap.tsv"),
+                ("Wider search", HOME + "ARCHIVES.md"),
+            ],
+        )
+        self.page.showPage()
+
     def final(self):
         self.begin("Recovery model")
         self.heading(85, "Can a smaller pool refill just as quickly?")
@@ -941,6 +1039,7 @@ class Report:
         self.detection()
         self.ovary()
         self.validation()
+        self.profiles()
         self.final()
         if self.checks:
             raise ValueError(self.checks)

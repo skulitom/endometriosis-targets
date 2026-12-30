@@ -44,12 +44,12 @@ class ReadingCopies(unittest.TestCase):
                 r["parallel"][0] * r["change"], r["parallel"][2], places=6
             )
         self.assertIn("Unavailable", self.text[1])
-        self.assertIn("ARTIFICIAL EXAMPLE", self.text[6])
+        self.assertIn("ARTIFICIAL EXAMPLE", self.text[7])
         self.assertIn("Mathematical example only", self.html)
 
     def test_page_links(self):
-        self.assertEqual(len(self.text), 7)
-        self.assertEqual(len(self.pdf.outline), 7)
+        self.assertEqual(len(self.text), 8)
+        self.assertEqual(len(self.pdf.outline), 8)
         for i, p in enumerate(self.pdf.pages):
             self.assertIn("No independent human review", self.text[i])
             links = [a.get_object()["/A"]["/URI"] for a in p["/Annots"]]
@@ -134,11 +134,46 @@ class ReadingCopies(unittest.TestCase):
         self.assertIn("43.3 points", self.text[3])
         self.assertIn("neither pattern was directly observed", self.html.lower())
 
+    def test_followup_in_both_copies(self):
+        entries = self.data["archives"]
+        self.assertEqual(len(entries), 358)
+        self.assertEqual(sum(r["ledger"] for r in entries), 21)
+        self.assertTrue(all(urlsplit(r["link"]).scheme == "https" for r in entries))
+        self.assertTrue(
+            {"12860343", "GSE247695", "19895372", "31439975"}
+            <= {r["id"] for r in entries}
+        )
+        screen = self.data["profiles"]
+        self.assertEqual(len(screen["comparisons"]), 4)
+        self.assertIn("four hypothetical profiles", self.text[6])
+        for key, group in screen["comparisons"].items():
+            self.assertEqual(set(group["values"]), {"Stromal", "Epithelial"})
+            for r in group["values"].values():
+                for k in ["relative_two", "relative_three"]:
+                    self.assertLessEqual(r["three_min"], r[k])
+                    self.assertGreaterEqual(r["three_max"], r[k])
+                    if key != "paired":
+                        self.assertEqual(r["uncertainty"], {})
+                        continue
+                    lo, hi = r["uncertainty"][k]
+                    self.assertLess(lo, min(1, r[k]))
+                    self.assertGreater(hi, max(1, r[k]))
+                    if k == "relative_two":
+                        self.assertIn(f"{lo:.3f}–{hi:.3f}", self.text[6])
+                        self.assertIn(f"{r[k]:.3f}×", self.text[6])
+        for scale, rows in screen["bounds"].items():
+            self.assertEqual(len(rows), 3)
+            for r in rows:
+                lo, hi = r["extended_median_fold_low"], r["extended_median_fold_high"]
+                self.assertIn(f"{lo:.3f}–{hi:.3f}", self.text[6])
+                if scale == "primary":
+                    self.assertIn(f"{r['observed_median_fold']:.3f}×", self.text[6])
+
     def test_fluids_and_tissues_remain_distinct(self):
         self.assertIn("follicular fluid", self.text[4])
         self.assertIn("25 of 26", self.text[4])
         self.assertIn("28 of 28", self.text[4])
-        self.assertIn("hypothesis", self.text[6])
-        self.assertIn("no safe treatment or cure", self.text[6])
+        self.assertIn("hypothesis", self.text[7])
+        self.assertIn("no safe treatment or cure", self.text[7])
         self.assertIn("ferroptotic stress", self.text[1])
         self.assertIn("could not verify the original workbook", self.text[0])

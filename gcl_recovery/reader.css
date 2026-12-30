@@ -122,6 +122,9 @@ input[type=range]{display:block;width:100%;padding:0;margin:0 0 9px;accent-color
 .readout{max-width:825px;margin-top:26px}
 .readout p{margin-top:6px}
 .finder{justify-content:flex-start;align-items:flex-end;margin-bottom:12px}
+.finder{margin-top:22px}
+.finder label:first-child{width:min(235px,100%)}
+#balance-table td:last-child,#bounds-table td:last-child{white-space:nowrap}
 .finder label{width:min(510px,100%);min-width:0}
 #count{color:var(--sub);font-size:.89rem;line-height:42px}
 #entries{margin:21px 0}
@@ -163,7 +166,7 @@ footer{font-size:.79rem;color:var(--sub);padding:0 0 32px}
   .intro p{margin-top:13px}
   .panel{padding:21px}
   .conclusion{margin:30px 0}
-  .finder label{flex-basis:100%}
+  .finder label,.finder label:first-child{flex-basis:100%}
 }
 @media(max-width:540px){
   html{font-size:15px}

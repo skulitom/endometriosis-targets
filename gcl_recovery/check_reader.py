@@ -63,7 +63,7 @@ def check(p, width, d, shots):
 
     if shots:
         p.screenshot(path=str(shots / f"home-{width}.png"))
-    assert p.locator(".chart svg").count() == 7
+    assert p.locator(".chart svg").count() == 9
     assert p.locator("#study option").count() == len(d["studies"])
     assert p.locator("#entries article").count() == 6
     p.locator("details").evaluate_all("d=>d.forEach(e=>e.open=true)")
@@ -179,6 +179,35 @@ def check(p, width, d, shots):
     p.select_option("#signal-site", "EcP")
     p.select_option("#signal-ref", "Ctrl")
     p.select_option("#signal-gene", "GCLC")
+    for pool, vals in d["profiles"]["comparisons"].items():
+        p.select_option("#balance-ref", pool)
+        for key, k in [
+            ("two-genes", "relative_two"),
+            ("three-genes", "relative_three"),
+        ]:
+            click(key)
+            for cell, data in vals["values"].items():
+                assert cell + fold(data[k]) in text("balance-table")
+                if pool == "paired":
+                    lo, hi = data["uncertainty"][k]
+                    assert f"{lo:.3f}–{hi:.3f}" in text("balance-table")
+                else:
+                    assert "Unavailable" in text("balance-table")
+            assert p.locator("#balance-plot circle").count() == 2
+            bounds((pool, key))
+    p.select_option("#balance-ref", "paired")
+    click("two-genes")
+    for model, items in d["profiles"]["bounds"].items():
+        p.select_option("#bounds-scale", model)
+        for v in items:
+            lo = v["extended_median_fold_low"]
+            hi = v["extended_median_fold_high"]
+            assert v["name"] + fold(
+                v["observed_median_fold"]
+            ) + f"{lo:.3f}–{hi:.3f}" in text("bounds-table")
+        assert p.locator("#bounds-plot circle").count() == 3
+        bounds(model)
+    p.select_option("#bounds-scale", "primary")
     for row, source in zip(
         p.locator("#fluid-table tbody tr").all_text_contents(), d["fluid"], strict=True
     ):
@@ -212,6 +241,24 @@ def check(p, width, d, shots):
             bounds((v, k, flag))
     click("restore")
     assert text("rate") == "0.50" and text("loss") == "1.00"
+    p.select_option("#record-set", "archives")
+    assert text("count") == "6 of 358 matching records"
+    click("more")
+    assert text("count") == "16 of 358 matching records"
+    for identifier in [
+        "12860343",
+        "31439975",
+        "33378529",
+        "GSE247695",
+        "10.1016/j.yexcr.2023.113851",
+    ]:
+        p.fill("#search", identifier)
+        assert identifier in text("entries")
+        # The related study mentions 31439975 in its overlap caveat.
+        matches = [identifier, "33678318"] if identifier == "31439975" else [identifier]
+        assert p.locator("#entries article a").all_text_contents() == matches
+        bounds(identifier)
+    p.select_option("#record-set", "evidence")
     p.fill("#search", "mtbls8621")
     assert "MTBLS8621" in text("entries")
     p.fill("#search", "no-such-record")
@@ -234,6 +281,8 @@ def check(p, width, d, shots):
             "lesions",
             "composition",
             "donors",
+            "profiles",
+            "tissue-check",
             "ovary",
             "pool",
             "model",

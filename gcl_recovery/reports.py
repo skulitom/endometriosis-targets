@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
-REVISION = "7901b5c701225c7a8dc301c006186828ef2033fa"
+REVISION = "7a9ab63f84aad034d093cadcdd87c9dc61eb171b"
 HOME = (
     "https://github.com/skulitom/endometriosis-targets/blob/"
     + REVISION
@@ -115,6 +115,124 @@ def donor_data():
     ):
         limits[r["class"]] = numeric(r, "difference_low", "difference_high")
     return {"sites": values, "refs": refs, "genes": GENES, "limits": limits}
+
+
+def profile_data():
+    """Keep paired and pooled estimates separate throughout the reader."""
+    with (ROOT.parent / "glutathione/results/tissue_uncertainty.tsv").open(
+        encoding="utf-8", newline=""
+    ) as f:
+        earlier = [
+            r
+            for r in csv.DictReader(f, delimiter="\t")
+            if r["study"] == "GSE179640" and r["score"] in ("B", "B_with_GCLM")
+        ]
+    if len(earlier) != 4:
+        raise ValueError("Check the earlier paired range")
+    analyses = {}
+    for key, title, test, ref in [
+        ("paired", "Paired · own uterine lining", "EcP", "EuE"),
+        ("control", "Pooled · control uterine lining", "EcP", "Ctrl"),
+        ("affected", "Pooled · affected uterine lining", "EcP", "EuE"),
+        ("adjacent", "Pooled · adjacent tissue", "EcP", "EcPA"),
+    ]:
+        paired = key == "paired"
+        name = "GSE179640 EndoTarget paired" if paired else "GSE179640 pooled"
+        data = {}
+        for cell in ["Stromal", "Epithelial"]:
+            label = (
+                {"Stromal": "Stroma", "Epithelial": "Epithelium"}[cell]
+                if paired
+                else cell
+            )
+            selected = one(
+                "balance_means",
+                analysis=name,
+                test=test,
+                reference=ref,
+                **{"class": label},
+            )
+            record = numeric(
+                selected, "relative_two", "relative_three", "three_min", "three_max"
+            )
+            record["uncertainty"] = {}
+            if paired:
+                for measure, kind in [
+                    ("relative_two", "B"),
+                    ("relative_three", "B_with_GCLM"),
+                ]:
+                    [r] = [
+                        v for v in earlier if v["cell"] == label and v["score"] == kind
+                    ]
+                    if not math.isclose(
+                        record[measure], 2 ** float(r["log2_change"]), rel_tol=1e-7
+                    ):
+                        raise ValueError("Old and new estimates disagree")
+                    record["uncertainty"][measure] = [
+                        2 ** float(r[k]) for k in ("envelope_low", "envelope_high")
+                    ]
+            data[cell] = record
+        analyses[key] = {"title": title, "values": data}
+    limits = {}
+    for name, scale in [
+        ("primary", "log2(count / median ratio + 1)"),
+        ("cpm", "log2(CPM + 0.5)"),
+    ]:
+        items = []
+        for desc, panel in [
+            ("GCLC", "none"),
+            ("Per 4 markers", "epithelial four"),
+            ("Per 8 markers", "epithelial extended"),
+        ]:
+            q = one(
+                "label_bounds",
+                reference="NC",
+                suffix="all",
+                scale=scale,
+                marker_denominator=panel,
+                feature="GCLC",
+            )
+            if (
+                q["observed_test"],
+                q["observed_reference"],
+                q["hypothetical_extra"],
+            ) != ("7", "6", "4"):
+                raise ValueError("Recheck tissue groups")
+            items.append(
+                {
+                    "name": desc,
+                    **numeric(
+                        q,
+                        "observed_median_fold",
+                        "extended_median_fold_low",
+                        "extended_median_fold_high",
+                    ),
+                }
+            )
+        limits[name] = items
+    return {"comparisons": analyses, "bounds": limits}
+
+
+def extra_records():
+    """The follow-up archive screen is a separate list with overlap."""
+    listings = []
+    for key in ["search_reviewed", "search_omissions"]:
+        for r in rows(key):
+            if urlsplit(r["link"]).scheme != "https":
+                raise ValueError("Invalid archive source link")
+            item = {
+                "id": r["record"],
+                "link": r["link"],
+                "source": r["archive"],
+                "setting": r.get("setting") or r["topic"],
+                "kind": r.get("category") or "cell and redox terms",
+                "observation": r.get("reading") or r["comment"],
+                "ledger": r["in_main_ledger"] == "True",
+            }
+            listings.append(item)
+    if len(listings) != 358 or sum(r["ledger"] for r in listings) != 21:
+        raise ValueError("Check coverage of the additional terms")
+    return listings
 
 
 def make_data():
@@ -429,6 +547,8 @@ def make_data():
     return {
         "states": states,
         "donors": donor_data(),
+        "profiles": profile_data(),
+        "archives": extra_records(),
         "pool": {
             "matched": meta("pool_coverage")["matched_lines"],
             "groups": int(one("pool_checks", check="protein split")["lineages_used"]),
