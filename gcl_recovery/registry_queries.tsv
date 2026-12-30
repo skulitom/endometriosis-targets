@@ -1,0 +1,110 @@
+batch	row	method	query	limit	returned
+AJ	0	repo	"""endometriosis"" ""ClinicalTrials.gov"" in:readme"	70	53
+AJ	1	repo	"""endometriosis"" ""Clinical Trials"" datasets in:readme"	70	52
+AJ	2	repo	"""endometriosis"" ""AACT"" in:readme"	70	0
+AJ	3	repo	"""endometriosis"" ""trial registry"" in:readme"	70	9
+AJ	4	repo	"""endometriosis"" ""outcome measures"" in:readme"	70	5
+AJ	5	repo	"""endometriosis"" ""NCT"" ""interventional"" in:readme"	70	3
+AJ	6	repo	"""endometriosis"" ""trial data"" in:readme"	70	11
+AJ	7	repo	"""endometriosis"" ""trial"" studies in:description"	70	0
+AJ	8	repo	"""ClinicalTrials.gov"" ""outcome"" ""snapshot"" ""dataset"" in:readme"	70	70
+AJ	9	repo	"""clinicaltrials"" ""endometriosis"" ""glutathione"" in:readme"	70	0
+AJ	10	repo	"""clinicaltrials.gov"" ""glutathione"" ""ovarian"" in:readme"	70	0
+AJ	11	repo	"""endometriosis"" ""registry"" ""oxidative stress"" in:readme"	70	0
+AJ	12	repo	"""NCT"" ""ovarian"" ""follicular fluid"" ""glutathione"" in:readme"	70	0
+AK	0	code	"""endometriosis"" ""NCT"" repo:obeybasedata/fertility-trials-platform"	38	0
+AK	1	code	"""endometriosis"" repo:obeybasedata/fertility-trials-platform"	38	0
+AK	2	code	"""endometriosis"" repo:Nafiz43/STA-220-Project-Clinical-Trial-Analysis"	38	0
+AK	3	code	"""endometriosis"" repo:corydugan/clinical-trials-womens-health-radar"	38	0
+AK	4	code	"""endometriosis"" repo:sherrenjie/TrialBridge-Social-Impact-Challenge-Brandeis"	38	0
+AK	5	code	"""endometriosis"" ""primaryOutcomes"" ""nctId"""	38	23
+AK	6	code	"""endometriosis"" ""primary_outcome"" ""nct_id"""	38	38
+AK	7	code	"""endometriosis"" ""outcome_measures"" ""clinicaltrials.gov"""	38	1
+AK	8	code	"""endometriosis"" ""follicular fluid"" ""ClinicalTrials.gov"" ""glutathione"""	38	7
+AK	9	code	"""endometriosis"" ""glutathione"" ""NCT"" ""primary outcome"""	38	38
+AK	10	code	"""GSH"" ""nctId"" ""endometriosis"""	38	6
+AK	11	code	"""endometriosis"" ""glutathione"" ""outcomesModule"""	38	1
+AK	12	code	"""endometriosis"" ""oxidative stress"" ""nctid"""	38	13
+AK	13	code	"""NCT"" ""endometriosis"" ""primary outcome measures"" ""oxidative"""	38	21
+AK	14	code	"""glutathione"" ""ovarian"" ""primaryOutcomes"""	38	0
+AK	15	code	"""glutathione"" ""granulosa cells"" ""nctid"""	38	0
+AK	16	code	"""endometriosis"" ""NCT"" ""glutathione"" extension:csv"	38	38
+AK	17	code	"""endometriosis"" ""NCT"" ""glutathione"" extension:json"	38	38
+AK	18	code	"""endometriosis"" ""NCT"" ""glutathione"" extension:tsv"	38	38
+AL	0	repo	"""AACT"" ""design_outcomes"" ""data"" in:readme"	60	13
+AL	1	repo	"""design_outcomes.txt"" ""conditions.txt"" in:readme"	60	5
+AL	2	repo	"""AACT"" ""primary_outcomes"" ""parquet"" in:readme"	60	0
+AL	3	repo	"""AACT"" ""processed"" ""endometriosis"" in:readme"	60	0
+AL	4	repo	"""ClinicalTrials.gov"" ""XML"" ""dump"" clinical trials in:readme"	60	60
+AL	5	repo	"""ClinicalTrials.gov"" ""bulk download"" ""AACT"" in:readme"	60	13
+AL	6	repo	"""Clinical Trials"" ""ClinicalTrials.gov"" ""primary outcome"" ""csv"" data in:readme"	60	60
+AL	7	repo	"""clinicaltrials"" ""all trials"" ""parquet"" in:readme"	60	15
+AL	8	repo	"""clinical trials"" ""primary outcome"" ""outcomes"" ""dataset"" infertility in:readme"	60	0
+AL	9	repo	"""clinical trials"" infertility ""NCT"" in:readme"	60	3
+AL	10	repo	"""reproductive health"" ""clinicalTrials.gov"" ""clinical trials"" fertility in:readme"	60	6
+AL	11	repo	"""clinical trials"" ""primary outcome"" ""gynecology"" in:readme"	60	4
+AL	12	repo	"""infertility"" ""AACT"" in:readme"	60	0
+AL	13	repo	"""fertility"" ""AACT"" in:readme"	60	2
+AL	14	repo	"""follicular fluid"" ""clinicaltrials.gov"" in:readme"	60	0
+AL	15	repo	"""endometriosis"" ""clinicaltrials.gov"" ""dataset"" in:readme"	60	34
+AL	16	repo	"""endometriosis"" ""clinicaltrials.gov"" ""raw data"" in:readme"	60	3
+AL	17	repo	"""fertility"" ""clinicaltrials.gov"" ""trial registry"" in:readme"	60	8
+AL	18	repo	"""clinicaltrials.gov"" ""protocol"" ""endometriosis"" ""trials"" in:readme"	60	25
+AM	0	code	"""endometriosis"" ""glutathione"" ""primary_outcome"" ""<nct_id>"""	60	0
+AM	1	code	"""endometriosis"" ""GSH"" ""primary_outcome"" ""nct_id"""	60	6
+AM	2	code	"""follicular fluid"" ""glutathione"" ""primary_outcome"" ""nct_id"""	60	0
+AM	3	code	"""follicular fluid"" ""oxidative stress"" ""primary_outcome"" ""nct_id"""	60	3
+AM	4	code	"""granulosa cells"" ""glutathione"" ""primary_outcome"" ""nct_id"""	60	1
+AM	5	code	"""endometriosis"" ""oxidative stress"" ""primary_outcome"" ""nct_id"""	60	3
+AM	6	code	"""endometriosis"" ""reactive oxygen species"" ""primary_outcome"" ""nct_id"""	60	1
+AM	7	code	"""endometriosis"" ""antioxidant"" ""primary_outcome"" ""nct_id"""	60	1
+AM	8	code	"""endometriosis"" ""ferroptosis"" ""nct_id"""	60	5
+AM	9	code	"""endometriosis"" ""ferroptosis"" ""nctid"""	60	1
+AM	10	code	"""endometriosis"" ""GSH"" ""PrimaryOutcomeMeasure"""	60	1
+AM	11	code	"""endometriosis"" ""glutathione"" ""PrimaryOutcomeMeasure"""	60	0
+AM	12	code	"""endometriosis"" ""antioxidant"" ""PrimaryOutcomeMeasure"""	60	0
+AM	13	code	"""endometriosis"" ""oxidative stress"" ""PrimaryOutcomeMeasure"""	60	0
+AM	14	code	"""granulosa cells"" ""glutathione"" ""PrimaryOutcomeMeasure"""	60	0
+AM	15	code	"""ovarian"" ""glutathione"" ""follicular"" ""nct_id"" xml"	60	0
+AM	16	code	"""endometriosis"" ""glutathione peroxidase"" ""nct_id"""	60	0
+AM	17	code	"""endometriosis"" ""glutathione"" ""clinical_study"" ""nct_id"""	60	0
+AM	18	code	"""endometriosis"" ""primary outcome measures"" ""glutathione"" ""NCT"" results"	60	3
+AM	19	code	"""endometriosis"" ""NCT"" ""GSH"" ""time frame"""	60	60
+AM	20	code	"""endometriosis"" ""PrimaryOutcomeTimeFrame"" ""oxidative stress"""	60	0
+AM	21	code	"""endometriosis"" ""oxidative stress"" ""nctNumber"""	60	0
+AM	22	code	"""endometriosis"" ""oxidative stress"" ""nct_id"" ""primary_outcomes"""	60	1
+AM	23	code	"""endometriosis"" ""oxidative stress"" ""nct_id"" ""brief_title"""	60	3
+AN	0	code	"""IRCT20191226045899N1"""	38	0
+AN	1	code	"""IRCT20191226045899N1"" ""GCLC"""	38	0
+AN	2	code	"""NCT02606500"" ""GPX3"""	38	0
+AN	3	code	"""NCT02606500"" ""Cumulus"""	38	0
+AN	4	code	"""NCT04160611"" ""glutathione"""	38	0
+AN	5	code	"""NCT05393011"" ""glutathione"""	38	0
+AN	6	code	"""NCT05628766"" ""glutathione"""	38	1
+AN	7	code	"""NCT05308342"" ""GSH"""	38	4
+AN	8	code	"""Effect of Astaxanthin"" granulosa ""GCLC"""	38	0
+AN	9	code	"""endometriosis"" ""astaxanthin"" ""GCLC"" ""granulosa"""	38	2
+AN	10	code	"""endometriotic"" ""granulosa"" ""astaxanthin"" ""glutathione"""	38	4
+AN	11	code	"""GCLM"" ""GCLC"" ""PCOS"" ""IRCT"""	38	38
+AN	12	code	"""endometriosis"" ""IRCT"" ""glutathione"" ""follicular"""	38	10
+AN	13	code	"""granulosa cells"" ""glutathione"" ""IRCT"" ""PCOS"""	38	2
+AN	14	code	"""NCT02606500"""	38	3
+AN	15	code	"""NCT04160611"""	38	3
+AN	16	code	"""NCT05393011"""	38	1
+AN	17	code	"""GCLC"" ""GCLM"" ""granulosa"" ""ClinicalTrials.gov"""	38	0
+AO	0	code	NCT07471373	38	1
+AO	1	code	NCT07182643	38	0
+AO	2	code	NCT05496218	38	0
+AO	3	code	NCT05460858	38	1
+AO	4	code	NCT03978013	38	0
+AO	5	code	NCT02337816	38	9
+AO	6	code	NCT02058212	38	8
+AO	7	code	NCT00172588	38	1
+AO	8	code	NCT00173212	38	10
+AO	9	code	NCT00155051	38	5
+AO	10	code	NCT04672447	38	7
+AO	11	code	"""Effect on Oxidative Stress"" ""Pomegranate"" ""IVF"""	38	0
+AO	12	code	"""use of antioxidant in endometriotic women"""	38	0
+AO	13	code	"""Biomarkers in the Endometrial Fluid, Tissue"""	38	0
+AO	14	code	"""NAC Effect on Infertile Women"""	38	0
+AO	15	code	"""Endometrioma"" ""NAC"" ""glutathione"" ""ovarian reserve"" ""clinical trial"""	38	12

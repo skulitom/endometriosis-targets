@@ -1,0 +1,12 @@
+id	title_lesion	domain	title_GSH	title_redox	title_extra	matches_fertility_id	results_flag	selected	reading	source_link
+NCT07471373	True	True	False	True	False	False	False	True	Environmental exposure, oxidative stress and circulating DNA. The title names endometriosis.	https://clinicaltrials.gov/study/NCT07471373
+NCT07182643	True	True	False	False	True	False	False	True	Biomarkers in uterine tissue and fluids, including follicular fluid, in endometriosis. Analytes unresolved from title.	https://clinicaltrials.gov/study/NCT07182643
+NCT04672447	False	False	True	False	False	False	False	True	Glutathione supplementation and arterial outcomes. Outside the endometriosis search domain.	https://clinicaltrials.gov/study/NCT04672447
+NCT05496218	True	True	False	False	True	False	False	True	Metabolomic comparison by endometriosis status. Specimen, glutathione assays and timing unresolved from title.	https://clinicaltrials.gov/study/NCT05496218
+NCT05460858	True	True	False	False	True	True	False	True	Endometrioma and infertility. A separate protocol record describes plasma and fluid oxidative measures.	https://clinicaltrials.gov/study/NCT05460858
+NCT03978013	False	True	False	True	False	False	False	True	Oxidative stress in infertility during IVF. The title does not resolve endometriosis status.	https://clinicaltrials.gov/study/NCT03978013
+NCT02337816	True	True	False	False	True	False	False	True	Metabolomics for diagnosis. Analytes and timing unresolved from title.	https://clinicaltrials.gov/study/NCT02337816
+NCT02058212	True	True	False	True	False	False	False	True	Antioxidants and assisted reproduction in endometriosis. The title does not specify glutathione outcomes.	https://clinicaltrials.gov/study/NCT02058212
+NCT00172588	False	True	False	False	True	False	False	True	Adenomyosis stromal cell apoptosis. A domain match cannot establish a lesion cohort.	https://clinicaltrials.gov/study/NCT00172588
+NCT00173212	False	True	False	False	True	False	False	True	Adenomyosis stromal cell proliferation. A domain match cannot establish a lesion cohort.	https://clinicaltrials.gov/study/NCT00173212
+NCT00155051	False	True	False	False	True	False	False	True	Adenomyosis stromal cells. A domain match cannot establish a lesion cohort.	https://clinicaltrials.gov/study/NCT00155051

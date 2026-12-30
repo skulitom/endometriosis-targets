@@ -108,3 +108,13 @@ A flag means the words appeared in the same record. It does not place those meas
 | [Sample sheets](results/sdrf_coverage.tsv) · [Project descriptions](results/sdrf_projects.tsv) · [Audit](results/sdrf_audit.json) · [SILAC standard](results/sdrf_standard.tsv) | Check what a treatment label, technical replicate or heavy standard means before inferring a time course. |
 | [Tissue labels](results/sdrf_overlap.tsv) · [Median sensitivity](results/label_bounds.tsv) · [Joint directions](results/label_joint.tsv) | All 20 RNA column names matched unpooled labels. Four additional labels belonged to ovarian lesions. GCLC remained lower across arbitrary additions on fixed scales, but the direction became uncertain relative to epithelial markers. |
 | [Mean scores](results/balance_means.tsv) · [Fixed denominators](results/balance_fixed.tsv) · [Changing weights](results/balance_medians.tsv) | The paired stromal and epithelial point estimates for relative GSR expression go in opposite directions for all weights. No enzyme activity, compensation or speed is implied. |
+
+## Registry outcomes and availability
+
+[What the registered measurements mean](REGISTRIES.md) · [Selection and overlap](results/registry_audit.json)
+
+| Files | Interpretation |
+|---|---|
+| [Coverage by registry](results/registry_coverage.tsv) · [66 disease records](results/registry_named.tsv) · [Other follow-up endpoints](results/registry_timing.tsv) | Among the 1,843 fertility registrations, 66 named endometriosis or related lesion terms in title or condition. All 66 had outcome text. Three mentioned broader oxidative measures. None listed the glutathione or related enzyme terms. |
+| [Candidates](results/registry_candidates.tsv) · [Other titles](results/registry_titles.tsv) | Protocol summaries, eligibility, outcome text and posted results can give different answers. A keyword hit does not verify measurement. Dates and specialty coverage differ. |
+| [Cumulus cell expression](results/registry_cumulus.tsv) | Seventy people started the study. The result description refers to 109 samples. The assay concerns GPX3 RNA. No participant-level test or GSH recovery estimate follows. |

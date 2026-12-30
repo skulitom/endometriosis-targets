@@ -1,0 +1,7 @@
+source	registrations	records_present	records_lesion	records_GSH	records_redox	records_time	title_or_condition_present	title_or_condition_lesion	title_or_condition_GSH	title_or_condition_redox	title_or_condition_time	eligibility_present	eligibility_lesion	eligibility_GSH	eligibility_redox	eligibility_time	summary_present	summary_lesion	summary_GSH	summary_redox	summary_time	outcomes_present	outcomes_lesion	outcomes_GSH	outcomes_redox	outcomes_time	results_present	results_lesion	results_GSH	results_redox	results_time	eligibility_without_name	named_and_outcome_redox	named_and_outcome_GSH	named_and_record_GSH	any_lesion_and_record_GSH	selected
+ClinicalTrials.gov	1049	1049	355	6	64	260	1049	33	0	14	2	1049	331	0	11	36	1049	61	5	48	138	1049	5	2	16	116	56	1	1	2	10	306	1	0	0	1	7
+IRCT	612	612	225	13	80	215	612	23	0	8	0	612	224	0	33	11	612	40	5	48	67	612	1	10	47	159	0	0	0	0	0	201	2	0	0	2	18
+CTIS	61	61	22	0	1	8	61	4	0	0	0	61	22	0	0	2	61	3	0	1	4	61	0	0	1	3	0	0	0	0	0	18	0	0	0	0	0
+ISRCTN	9	9	3	0	0	4	9	0	0	0	0	9	3	0	0	0	9	0	0	0	2	9	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0
+EudraCT	112	112	41	0	5	25	112	6	0	1	1	112	40	0	2	5	112	2	0	2	10	110	0	0	2	13	0	0	0	0	0	35	0	0	0	0	0
+PACTR	1567	1567	14	5	18	91	1567	1	0	7	16	1566	13	0	7	25	0	0	0	0	0	1566	0	5	10	60	0	0	0	0	0	13	0	0	0	0	5

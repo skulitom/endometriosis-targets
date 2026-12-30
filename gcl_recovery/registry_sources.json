@@ -1,0 +1,608 @@
+{
+  "reg_AK10.json": {
+    "bytes": 8580,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "2461cf5b8cae00f62fa2f2d3e4787daac8fff470a182b7e790a8b4d3b497e7c9",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/src/data/therapeutics/fixtures/ctg/NCT04046081.json"
+  },
+  "reg_AK104.json": {
+    "bytes": 21009,
+    "found": [
+      "AK 10",
+      "AM 10"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "a00ce49fd58f056e826d1a219d0eab6455a161b68cbf4c83cdcbca147acefdc3",
+    "url": "https://raw.githubusercontent.com/jesnyder/mapClinical/9be4b641ed11ab91345fa6e847107bc183f46bd5/program_generated/trials_scraped/trialsJson/NCT05308342.json"
+  },
+  "reg_AK11.json": {
+    "bytes": 8256,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "5195186138f508419cf53a04142970a47767c853265243a542d90dc9d0f96918",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/src/data/therapeutics/fixtures/ctg/NCT03992846.json"
+  },
+  "reg_AK14.json": {
+    "bytes": 21562,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "c21e0d03768d3e36cce9e28c83036f86f25013b7806cbb9d1f9f4bc3e72cfdd2",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/src/data/therapeutics/fixtures/ctg/NCT03204331.json"
+  },
+  "reg_AK15.json": {
+    "bytes": 22003,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "4ad493a3529f48eb040dc482da1bbdbd72671694f053d2d626f224870ea868cf",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/src/data/therapeutics/fixtures/ctg/NCT03204318.json"
+  },
+  "reg_AK16.json": {
+    "bytes": 48920,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "a2f79284dd9ce7be6be777cb514b8781a2a0fd682e5b2012f1aaf48d6709786a",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/src/data/therapeutics/fixtures/ctg/NCT01620528.json"
+  },
+  "reg_AK17.json": {
+    "bytes": 57132,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "a813301f852dfb633c6faae1a56e1603160e981d9c0d24f73c0617afb04bb4e5",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/data/acquisition/fixtures/ctg-nct01620528-results.json"
+  },
+  "reg_AK18.json": {
+    "bytes": 325076,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "ef36beead05003ef25fd772596a47d523df69d4a0271f1acf8735611c9d806d6",
+    "url": "https://raw.githubusercontent.com/KryptonNii/YANZHENG_NI_HACKHARVARD2026/e4cdc4ee5b2d5153885e88f85b78ab01a01b6fa1/data/fixtures/peers/registry/NCT02138916.json"
+  },
+  "reg_AK22.json": {
+    "bytes": 213365,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "261fe4067d82fb0749eee1f93548654c036032fbe91c1a05fbae62b154be0954",
+    "url": "https://raw.githubusercontent.com/mahmood726-cyber/rapidmeta-finerenone/c3243130f95edbc09146c530a379632892ab0070/ssot/covid19-vaccines/sources/NCT04652102.ctgov.json"
+  },
+  "reg_AK24.xml": {
+    "bytes": 6017,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "b572f2419b97d4666bcafdbb9e5da1bd64fb5bb6fd727d747b316678673015d7",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05624567.xml"
+  },
+  "reg_AK25.xml": {
+    "bytes": 8795,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "f31f3136d0ebc1ba7e6950ba3bf7f8a365c7f049a35ca0e1d67ec1f5f2355e43",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05619757.xml"
+  },
+  "reg_AK26.xml": {
+    "bytes": 16622,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "cd82529cb34e84f096e2ea06b70137e5a2a72f4e57a568561f3b36b6f400b873",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05798624.xml"
+  },
+  "reg_AK27.xml": {
+    "bytes": 14439,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "cd119c582664d13d43fe1b49aa8b6b1e41ed4e6c30dc2be53f4552357c57c4c9",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05629611.xml"
+  },
+  "reg_AK28.xml": {
+    "bytes": 18389,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "369f809f82755ec39c5a9801ee32bf280177ae3b6a37c734d5784ba89205e940",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05623332.xml"
+  },
+  "reg_AK29.xml": {
+    "bytes": 13514,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "1245752f66fb8f3c90d1195c2b2e8d403da2eccf81f04bd490bd036641222dca",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05799924.xml"
+  },
+  "reg_AK30.xml": {
+    "bytes": 14077,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "32135309b23ccdc9fa1c8151bc0e8f858ef344f6bccc1b3bd6075fdbb979167f",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05623514.xml"
+  },
+  "reg_AK31.xml": {
+    "bytes": 12340,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "a5dbb9b9c4566058b1fb4e43aed812f2907c1e7c1b8079f9d809ddac37142126",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05076981.xml"
+  },
+  "reg_AK32.xml": {
+    "bytes": 8947,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "1e427d3f605695f75e11c2b14ec453ba17f04ec802e634e9c24b8732e7fe40e7",
+    "url": "https://raw.githubusercontent.com/HaymiG/clinical_trials_search_engine/b71a193e681155918b681ca71d99f4aa97c9782a/documents/NCT05003297.xml"
+  },
+  "reg_AK33.xml": {
+    "bytes": 16179,
+    "found": [
+      "AK 6",
+      "AM 1"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "4a79664d5816316eedf3c7320b9dbcb24a074ce7afdf7f89d23e66cbfa28dbee",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT03749109.xml"
+  },
+  "reg_AK34.xml": {
+    "bytes": 9599,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "e47cfa6d38a8b96530761846de6c4e961b8da72c510b599a86d7fac1265ce169",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT01961908.xml"
+  },
+  "reg_AK35.xml": {
+    "bytes": 27698,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "3e16500b524a4359bcd8eb670612e77a3f8d669bd9be387e1335ef1e30ff789a",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05622955.xml"
+  },
+  "reg_AK36.xml": {
+    "bytes": 9448,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "06bcb588389151c7aff2f8d7e5e5e607f9b367fe44553dcffb0c171187b643b9",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT02793908.xml"
+  },
+  "reg_AK37.xml": {
+    "bytes": 8899,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "3dc790dd8a6a31ef5cf055d135f98cfbb4f3dc37162c902500d3c35be48e44d6",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT03615352.xml"
+  },
+  "reg_AK38.xml": {
+    "bytes": 8015,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "24cf1ac707ca078917aad9838c7e51c3d7052299f0eead0160ed017edbd9c59b",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT00160446.xml"
+  },
+  "reg_AK39.xml": {
+    "bytes": 8502,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "3f942c5ca84da790f37f978e0c9ffdb89139d43f05a4df7f41b23a5ad1fd99ed",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT00115661.xml"
+  },
+  "reg_AK40.xml": {
+    "bytes": 7815,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "78e17cd1aad656f150aaa4bcbd09ff3bb03b5786f8389ff2aa690fb666feef9c",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query1/NCT01468441.xml"
+  },
+  "reg_AK41.xml": {
+    "bytes": 7815,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "78e17cd1aad656f150aaa4bcbd09ff3bb03b5786f8389ff2aa690fb666feef9c",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT01468441.xml"
+  },
+  "reg_AK42.xml": {
+    "bytes": 9576,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "48774b55448bfe483022663b599a0dc942e89f2a6605217256a487bc2e9ee5bd",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query8/NCT04406155.xml"
+  },
+  "reg_AK43.xml": {
+    "bytes": 21573,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "a124970c6500af319b7c2a30e9281855a4b9bc4c0d78e04ed48a84c48932207b",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT00318500.xml"
+  },
+  "reg_AK44.xml": {
+    "bytes": 12097,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "aa3217dec70ad03127dda881e898b7bbdf621a788b302ca5dc8d50bff2c9bd57",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query8/NCT03532074.xml"
+  },
+  "reg_AK45.xml": {
+    "bytes": 10927,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "0427206e29aceb2678eb786cfd0b71b533224015c6c878ae69314e45d5e1b897",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT00160433.xml"
+  },
+  "reg_AK46.json": {
+    "bytes": 4845,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "792e8837e8fb86968d2fe4f14ecc9ffc64de5e68a9c9f2ccc130f308bbe4e26e",
+    "url": "https://raw.githubusercontent.com/panaali/COVID-19-International-Clinical-Trials/fa88d082e47593065487768ad79f1314c6fcb856/data/ClinicalTrials.gov_COVID_19_full_json/NCT04337346.json"
+  },
+  "reg_AK47.xml": {
+    "bytes": 8026,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "71011096dea9db7ed0183b6b5b61ede91a442ada1118eee9843b7754fff9c2e4",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT01030393.xml"
+  },
+  "reg_AK48.xml": {
+    "bytes": 8803,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "b35c5d66d1c2a6009949d545cfe91ff4d58ada9f27fa20bb8e93ad52f0117cb2",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT01184144.xml"
+  },
+  "reg_AK49.xml": {
+    "bytes": 6198,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "833a0c3f33dbcd5989a20711d14d80c85d53ffd3ea35dffa013f72a2d2e8e0fb",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT01409902.xml"
+  },
+  "reg_AK50.xml": {
+    "bytes": 9405,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "c6a48d1907d7fe701de92c1849018719d66c17b0325f75c5760d66b3cd3ecc5a",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT00121953.xml"
+  },
+  "reg_AK51.xml": {
+    "bytes": 11661,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "2bd5c205265373a9216eb6b84124382b8e45a471061743c6c6976f391566dccf",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT04743167.xml"
+  },
+  "reg_AK52.xml": {
+    "bytes": 7655,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "19fab623b7c5b1e54504c54ece7ea96b950f5cf486b2b4c8c4d59c8883731174",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT02894151.xml"
+  },
+  "reg_AK53.xml": {
+    "bytes": 7655,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "19fab623b7c5b1e54504c54ece7ea96b950f5cf486b2b4c8c4d59c8883731174",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query4/NCT02894151.xml"
+  },
+  "reg_AK54.xml": {
+    "bytes": 7655,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "19fab623b7c5b1e54504c54ece7ea96b950f5cf486b2b4c8c4d59c8883731174",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query9/NCT02894151.xml"
+  },
+  "reg_AK55.xml": {
+    "bytes": 7481,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "94d03df07552b6df5bc4d41f780ccba689192bba921b7f2e82343ce50376a935",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT04539613.xml"
+  },
+  "reg_AK56.xml": {
+    "bytes": 20288,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "d19daa064397d327db86518aaa674b446d3a32677eb795e2e589d1e298dcea23",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT03142035.xml"
+  },
+  "reg_AK57.xml": {
+    "bytes": 6196,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "dcbfbae87e6ccf6805b2624738330c2993c6a8457260aed556fdde3ceb07f5f9",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT01357473.xml"
+  },
+  "reg_AK58.xml": {
+    "bytes": 6741,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "30132e75381005efc665838f0192caf9aeaf0f9ac34e14ab720b61892e795777",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT02787811.xml"
+  },
+  "reg_AK59.xml": {
+    "bytes": 8077,
+    "found": [
+      "AK 6"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "5ea7318fa74df1b4df34620810eb89908d30fe87966cf2db941595f3b1178e0e",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT04292886.xml"
+  },
+  "reg_AK6.json": {
+    "bytes": 4820,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "35da2b95546f190f0812d0b457bfc9802f40872d48dc1a1f81392409fab1e20b",
+    "url": "https://raw.githubusercontent.com/jiwoo-jus/clinical-trials-hub-evaluation/6c40eeb30874c978ee574e3bf91e8d9b88856bac/samples/CTG/protocolSection/1_100/13_NCT02542410.json"
+  },
+  "reg_AK7.json": {
+    "bytes": 7372,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "a75166f4fe97607546ebd3d00c2758bfe09068742809a6539607d7111a292a63",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/src/data/therapeutics/fixtures/ctg/NCT07260669.json"
+  },
+  "reg_AK8.json": {
+    "bytes": 9936,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "2b96a90190566ebceceb8835b8d13c809d7f53ccdd2a41a98aa322404e3bbcaa",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/src/data/therapeutics/fixtures/ctg/NCT05101317.json"
+  },
+  "reg_AK9.json": {
+    "bytes": 19474,
+    "found": [
+      "AK 5"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "44a352dccb85b408e5a329adf10008540b637cc8608a78ec6700fb3a20904535",
+    "url": "https://raw.githubusercontent.com/maekass/Lacuna/95d67d0d8db68000a521750135c99ccde6e2ca15/src/data/therapeutics/fixtures/ctg/NCT01931670.json"
+  },
+  "reg_AM0.xml": {
+    "bytes": 8295,
+    "found": [
+      "AM 1"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "125290bd1367f29888ef8f3e376bba9bed3a4206c627e70b38cc94ae12a8bb39",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT03222830.xml"
+  },
+  "reg_AM1.xml": {
+    "bytes": 8434,
+    "found": [
+      "AM 1"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "c697b4950f6506d1900a4d3aecfe71546696a1653cd4188aac4838c95e1e9bcb",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT03222882.xml"
+  },
+  "reg_AM2.xml": {
+    "bytes": 8797,
+    "found": [
+      "AM 1"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "63be115d85975a26f1585be9c1fe9d2fc0f0272faf34e7360c4127f7b9925657",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT03312309.xml"
+  },
+  "reg_AM4.xml": {
+    "bytes": 15982,
+    "found": [
+      "AM 1"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "4d598b4a9d32ef00c53a6b55fd1dd9bb3b4c9e3b55b26d1c9b584865dd4cc96a",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT02746562.xml"
+  },
+  "reg_AM5.xml": {
+    "bytes": 121810,
+    "found": [
+      "AM 1"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "2be5c1596cb2d909f041762164bfc98180857ffdde76993cbf3ead2a3d50eb71",
+    "url": "https://raw.githubusercontent.com/HadiKhansaa/Clinical-Trials-IR-System/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query2/NCT00884221.xml"
+  },
+  "reg_AM6.xml": {
+    "bytes": 16078,
+    "found": [
+      "AM 3",
+      "AM 5",
+      "AM 23"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "28af6364456dac3fcc41ff004a3263e79832748139a966849dc8356aff349e8b",
+    "url": "https://raw.githubusercontent.com/kimgusan/s_AI-LLM-ML-/79da39619cad71f8ad855202f084a60d5542c568/medical_ML/dataset/COVID-19%20CLinical%20trials%20studies/COVID-19%20CLinical%20trials%20studies/NCT04748172.xml"
+  },
+  "reg_AM7.xml": {
+    "bytes": 15881,
+    "found": [
+      "AM 3",
+      "AM 5",
+      "AM 23"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "4723496570ac003d4d60109fce0fce75ad1d3acfee1d89a505ce2bf25965ab22",
+    "url": "https://raw.githubusercontent.com/sh-riyad/ML-path/74309aa189c74ceaba54f70d1c8961d4f4d9dab1/Deep%20Learing%20basics/COVID-19%20Clinical%20Trials%20dataset/COVID-19%20CLinical%20trials%20studies/NCT04748172.xml"
+  },
+  "reg_AM9.xml": {
+    "bytes": 11286,
+    "found": [
+      "AM 4"
+    ],
+    "group": "registry",
+    "role": "Single study archive search hit",
+    "sha256": "d16d1884d0ec46fe56a8677e5ade9f62729ab29d6caa0dd0b10d3a066c28ebe4",
+    "url": "https://raw.githubusercontent.com/Capechusami/ir_search_engine/2f88978ea1d41fd11b50f28a4f804e7360d78dab/documents/NCT05628766.xml"
+  },
+  "reg_fertility.json": {
+    "bytes": 25455180,
+    "found": [
+      "AJ25"
+    ],
+    "group": "registry",
+    "role": "Fertility collection with structured study fields",
+    "sha256": "d30537a5719393ddbf9c317f03c1720c4f4c45a132a2bdcc3558df2df71d8594",
+    "url": "https://raw.githubusercontent.com/obeybasedata/fertility-trials-platform/2e2317de05551747a74e8c05626fec8da8869eef/frontend/public/data/trials.json"
+  },
+  "reg_pactr.jsonl": {
+    "bytes": 5990132,
+    "found": [
+      "AL168"
+    ],
+    "group": "registry",
+    "role": "Pan African Clinical Trials Registry fields",
+    "sha256": "6e96af0ba57718f47b1b94ba70ed333f6b1c453fe63681a90041c3e7e25e7939",
+    "url": "https://raw.githubusercontent.com/samyama-ai/clinicaltrials-etl/253288793fbe60e5b014e3d9225f1292ddf310a3/batch/pactr/newXML.json"
+  },
+  "reg_titles.json": {
+    "bytes": 3148446,
+    "found": [
+      "AJ10"
+    ],
+    "group": "registry",
+    "role": "Selected trial titles and search domains",
+    "sha256": "f0f6d858f372327943909b16a8536dbb56dc30ecda9d5cb068ec3ce8cabe4c35",
+    "url": "https://raw.githubusercontent.com/corydugan/clinical-trials-womens-health-radar/afc04f26f29b8c7b135df43d93d4e00903603cb6/snapshot/radar_verified_snapshot.json"
+  }
+}

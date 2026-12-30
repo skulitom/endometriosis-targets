@@ -108,6 +108,10 @@ The [second archive screen](ARCHIVES.md) uses [rescreen.py](rescreen.py) with th
 
 The [study design checks](sdrf.py) use 36 additional files, together with prior RNA data, the donor estimates and the earlier [tissue scores](../glutathione/results/tissue_scores.tsv). This command also computes the [sensitivity of the tissue and cell findings](PROFILES.md) to hypothetical additional profiles, marker denominators and relative expression weights. [Integer arithmetic](exact_ranks.py) checks the full range of median ratios. The [new tests](test_extensions.py) also compare small examples against exhaustive enumeration and verify a case where the optimum lies inside the weight triangle.
 
+## Registered outcomes
+
+The [registration analysis](REGISTRIES.md) checks outcome descriptions separately from full-record mentions, eligibility and the available posted results. It uses [60 archived input files](registry_sources.json) and [field-specific extraction](registry.py). The [registration tests](test_registry.py) check protocol and results separation, counts, links, alternative descriptions of the cumulus-cell denominator and overlapping records. The study IDs are public. No contact details or participant rows are in the release.
+
 ## Reproduction and audit
 
 Run in a clean copy of the repository. Tested on Linux with Python 3.12.14 and curl. The core run with text screening caches about 500 MiB under `data/upstream`, including shared inputs. Check [rights and access](SOURCES.md) first. The command line never fetches live search results. It reads archived files at fixed revisions.
@@ -124,13 +128,14 @@ python -m gcl_recovery.donor_check --fetch
 python -m gcl_recovery.verify_donors
 python -m gcl_recovery.rescreen --fetch
 python -m gcl_recovery.sdrf --fetch
+python -m gcl_recovery.registry --fetch
 python -m unittest discover -s gcl_recovery -t .
 (cd gcl_recovery && sha256sum -c CHECKSUMS.sha256)
 ```
 
 The core build verifies 358 core inputs, plus 494 text files and 352 metabolite table headers if `--texts` is selected. Omitting `--texts` skips regeneration of the two `supplement_*.tsv` files and the three `metabolite_*` files. Remove `--fetch` for a cached rerun. Files are checked for length and SHA-256. Missing, changed or unexpected data trigger errors. Input scripts are inspected as text. Never run a retrieved study script. The metabolite catalog connection is read-only with external access and extension autoloading disabled. The specialized HPA 25.1 reader accepts only the pinned object. To independently verify the 76,086 endometrium and ovary rows before category filtering, install `rdata==1.1.0` and run `python -m gcl_recovery.verify_staining` with several GiB of free memory.
 
-TSV output uses nine significant digits unless the source reading is rounded more coarsely. Digest comparisons can be sensitive to numerical libraries and platform. Any discrepancy merits review. Running the seven analyses in a clean environment with 1,482 downloaded input files (about 851 MiB on disk) reproduced all 120 result files byte for byte on the tested system. The first command produced 62 of those outputs. This checks implementation and reproducibility, leaving evidence quality and biological interpretation open for independent review.
+TSV output uses nine significant digits unless the source reading is rounded more coarsely. Digest comparisons can be sensitive to numerical libraries and platform. Any discrepancy merits review. Running the eight analyses in a clean environment with 1,542 downloaded input files (about 886 MiB on disk) reproduced all 127 result files byte for byte on the tested system. The first command produced 62 of those outputs. This checks implementation and reproducibility, leaving evidence quality and biological interpretation open for independent review.
 
 ## Reading copies
 

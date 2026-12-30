@@ -1,0 +1,82 @@
+{
+  "at_limit": 10,
+  "clinicaltrials_gov_has_results": 56,
+  "clinicaltrials_gov_outcome_module": 56,
+  "compatible_kinetic_comparisons_verified": 0,
+  "fertility_counts": {
+    "any_lesion_and_record_GSH": 3,
+    "eligibility_GSH": 0,
+    "eligibility_lesion": 620,
+    "eligibility_present": 1843,
+    "eligibility_redox": 46,
+    "eligibility_time": 54,
+    "eligibility_without_name": 563,
+    "named_and_outcome_GSH": 0,
+    "named_and_outcome_redox": 3,
+    "named_and_record_GSH": 0,
+    "outcomes_GSH": 12,
+    "outcomes_lesion": 6,
+    "outcomes_present": 1841,
+    "outcomes_redox": 66,
+    "outcomes_time": 291,
+    "records_GSH": 19,
+    "records_lesion": 646,
+    "records_present": 1843,
+    "records_redox": 150,
+    "records_time": 512,
+    "results_GSH": 1,
+    "results_lesion": 1,
+    "results_present": 56,
+    "results_redox": 2,
+    "results_time": 10,
+    "selected": 25,
+    "summary_GSH": 10,
+    "summary_lesion": 106,
+    "summary_present": 1843,
+    "summary_redox": 99,
+    "summary_time": 221,
+    "title_or_condition_GSH": 0,
+    "title_or_condition_lesion": 66,
+    "title_or_condition_present": 1843,
+    "title_or_condition_redox": 23,
+    "title_or_condition_time": 3
+  },
+  "fertility_named_denominator": 66,
+  "fertility_named_outcome_text": 66,
+  "fertility_records": 1843,
+  "limits": "Archived registration fields and available results only. Protocol timing can be ambiguous. Missing terms cannot exclude measurements or different versions.",
+  "possible_overlap": {
+    "all_cross_registry_pairs_with_identical_sorted_outcome_names_min_two_distinct": 17,
+    "interpretation": "Overlap possible. Keep the records separate and do not assume independent evidence.",
+    "normalized_text": "lowercase, normalized spacing, dashes and Unicode compatibility",
+    "registrations": [
+      "IRCT20210619051619N1",
+      "NCT05460858"
+    ],
+    "shared_name_and_role": 9,
+    "shared_name_role_time": 6,
+    "shared_outcome_names": 9,
+    "target_size_in_each": 140,
+    "verified_same_trial": false
+  },
+  "searches": 109,
+  "standalone_files": {
+    "direct_text_hits": [
+      "NCT05628766"
+    ],
+    "distinct_NCT_numbers": 52,
+    "hits_matching_target_outcome": 0,
+    "pinned_paths": 57
+  },
+  "title_check": {
+    "domain": 975,
+    "in_fertility": 201,
+    "rows": 6198,
+    "same_ID_and_domain": 34,
+    "same_ID_and_title": 25,
+    "selected": 11,
+    "selected_has_results_flag": 0,
+    "specific_title": 775,
+    "union": 975
+  }
+}

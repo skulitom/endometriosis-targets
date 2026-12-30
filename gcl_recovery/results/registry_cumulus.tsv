@@ -1,0 +1,3 @@
+id	reported_group	enrollment_in_group	samples_in_description	source_denominator_label	material	gene	unit	mean	sd
+NCT02606500	Study Group	35	53	Participants	cumulus cells	GPX3	relative expression, arbitrary units	0.66	1.31
+NCT02606500	Control Group	35	56	Participants	cumulus cells	GPX3	relative expression, arbitrary units	0.33	0.25
