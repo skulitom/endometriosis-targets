@@ -8,11 +8,16 @@ from . import (
     controls,
     evidence,
     examples,
+    follicular,
     lesions,
+    metabolites,
     mixing,
     observations,
+    phase,
     screen,
+    specificity,
     staining,
+    withdrawal,
 )
 from .io import verify
 
@@ -25,7 +30,7 @@ def main():
     parser.add_argument(
         "--texts",
         action="store_true",
-        help="Also reproduce the optional text-file triage",
+        help="Also reproduce the optional article and metabolite study triage",
     )
     args = parser.parse_args()
     count = verify(args.fetch)
@@ -36,6 +41,10 @@ def main():
         mixing,
         staining,
         controls,
+        specificity,
+        phase,
+        withdrawal,
+        follicular,
         observations,
         capacity,
         examples,
@@ -46,8 +55,10 @@ def main():
     pools = screen.main()
     evidence.main(pools)
     if args.texts:
-        print("Screening additional text snapshots", flush=True)
+        print("Screening additional text snapshots and study headers", flush=True)
         screen.extra(args.fetch)
+        print("Screening metabolomics catalogs", flush=True)
+        metabolites.main(args.fetch)
     print("Completed. The two human lesion recovery rates remain unresolved.")
 
 

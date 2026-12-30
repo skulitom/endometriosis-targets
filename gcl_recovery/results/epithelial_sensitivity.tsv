@@ -1,0 +1,17 @@
+study	reference	verified_paired	test_n	reference_n	scale	panel	used	missing	gene	gene_difference	marker_difference	relative_difference	relative_omit_min	relative_omit_max	within_pair_spearman	decreases_raw	decreases_relative
+GSE11691	affected uterine lining	True	9	9	log2(1 + MAS5)	epithelial four	EPCAM,KRT8,KRT18,KRT19	none	GCLC	0.18690722	-1.49567322	1.68258044	1.42071289	2.0154816	0.2	3	1
+GSE11691	affected uterine lining	True	9	9	log2(1 + MAS5)	epithelial four	EPCAM,KRT8,KRT18,KRT19	none	GCLM	-0.186933499	-1.49567322	1.30873972	1.07691399	1.75667978	0.1	8	1
+GSE11691	affected uterine lining	True	9	9	log2(1 + MAS5)	epithelial extended	EPCAM,KRT8,KRT18,KRT19,CDH1,KRT7,MUC1,PAX8	none	GCLC	0.18690722	-1.43321375	1.62012097	1.40505705	1.9894965	0.333333333	3	1
+GSE11691	affected uterine lining	True	9	9	log2(1 + MAS5)	epithelial extended	EPCAM,KRT8,KRT18,KRT19,CDH1,KRT7,MUC1,PAX8	none	GCLM	-0.186933499	-1.43321375	1.24628025	1.02411684	1.73069468	0.333333333	8	1
+GSE37837	affected uterine lining	True	18	18	processed array	epithelial four	EPCAM,KRT8,KRT18,KRT19	none	GCLC	-0.470013889	0.0918604167	-0.561874306	-0.753205882	-0.448515441	0.28998968	11	13
+GSE37837	affected uterine lining	True	18	18	processed array	epithelial four	EPCAM,KRT8,KRT18,KRT19	none	GCLM	-0.286988889	0.0918604167	-0.378849306	-0.571518382	-0.142116912	-0.15376677	11	13
+GSE37837	affected uterine lining	True	18	18	processed array	epithelial extended	EPCAM,KRT8,KRT18,KRT19,CDH1,KRT7,MUC1,PAX8	none	GCLC	-0.470013889	-0.212485069	-0.257528819	-0.385616544	-0.106689706	0.564499484	11	10
+GSE37837	affected uterine lining	True	18	18	processed array	epithelial extended	EPCAM,KRT8,KRT18,KRT19,CDH1,KRT7,MUC1,PAX8	none	GCLM	-0.286988889	-0.212485069	-0.0745038194	-0.252420956	0.0936305147	0.00103199174	11	10
+GSE212787 EC vs NC	control lining	False	7	6	log2(normalized + 1)	epithelial four	EPCAM,KRT8,KRT18,KRT19	none	GCLC	-3.82344383	-2.77929046	-1.04415337	-1.24698728	-0.780625727	NA	NA	NA
+GSE212787 EC vs NC	control lining	False	7	6	log2(normalized + 1)	epithelial four	EPCAM,KRT8,KRT18,KRT19	none	GCLM	0.907108565	-2.77929046	3.68639903	3.36707779	4.16734605	NA	NA	NA
+GSE212787 EC vs NC	control lining	False	7	6	log2(normalized + 1)	epithelial extended	EPCAM,KRT8,KRT18,KRT19,CDH1,KRT7,MUC1,PAX8	none	GCLC	-3.82344383	-2.63584749	-1.18759633	-1.41736792	-0.897817502	NA	NA	NA
+GSE212787 EC vs NC	control lining	False	7	6	log2(normalized + 1)	epithelial extended	EPCAM,KRT8,KRT18,KRT19,CDH1,KRT7,MUC1,PAX8	none	GCLM	0.907108565	-2.63584749	3.54295606	3.26976581	4.01180229	NA	NA	NA
+GSE212787 EC vs EU	affected uterine lining	False	7	7	log2(normalized + 1)	epithelial four	EPCAM,KRT8,KRT18,KRT19	none	GCLC	-2.17853325	-2.23660666	0.0580734144	-0.392367328	0.427875646	NA	NA	NA
+GSE212787 EC vs EU	affected uterine lining	False	7	7	log2(normalized + 1)	epithelial four	EPCAM,KRT8,KRT18,KRT19	none	GCLM	0.116279541	-2.23660666	2.35288621	2.09181353	3.18508546	NA	NA	NA
+GSE212787 EC vs EU	affected uterine lining	False	7	7	log2(normalized + 1)	epithelial extended	EPCAM,KRT8,KRT18,KRT19,CDH1,KRT7,MUC1,PAX8	none	GCLC	-2.17853325	-2.63239984	0.453866594	0.0629021907	0.85386642	NA	NA	NA
+GSE212787 EC vs EU	affected uterine lining	False	7	7	log2(normalized + 1)	epithelial extended	EPCAM,KRT8,KRT18,KRT19,CDH1,KRT7,MUC1,PAX8	none	GCLM	0.116279541	-2.63239984	2.74867938	2.47548914	3.61933408	NA	NA	NA

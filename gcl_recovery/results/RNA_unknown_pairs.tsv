@@ -1,0 +1,177 @@
+study	method	subset	criterion	EC_profiles	EU_profiles	assumed_pairs	minimum_pairs	maximum_pairs
+GSE212787	log2(normalized + 1)	all	C decreases	7	7	1	0	1
+GSE212787	log2(normalized + 1)	all	C decreases	7	7	2	1	2
+GSE212787	log2(normalized + 1)	all	C decreases	7	7	3	2	3
+GSE212787	log2(normalized + 1)	all	C decreases	7	7	4	3	4
+GSE212787	log2(normalized + 1)	all	C decreases	7	7	5	4	5
+GSE212787	log2(normalized + 1)	all	C decreases	7	7	6	5	6
+GSE212787	log2(normalized + 1)	all	C decreases	7	7	7	6	7
+GSE212787	log2(normalized + 1)	all	M increases	7	7	1	0	1
+GSE212787	log2(normalized + 1)	all	M increases	7	7	2	0	2
+GSE212787	log2(normalized + 1)	all	M increases	7	7	3	0	3
+GSE212787	log2(normalized + 1)	all	M increases	7	7	4	1	4
+GSE212787	log2(normalized + 1)	all	M increases	7	7	5	2	5
+GSE212787	log2(normalized + 1)	all	M increases	7	7	6	3	5
+GSE212787	log2(normalized + 1)	all	M increases	7	7	7	4	5
+GSE212787	log2(normalized + 1)	all	both directions	7	7	1	0	1
+GSE212787	log2(normalized + 1)	all	both directions	7	7	2	0	2
+GSE212787	log2(normalized + 1)	all	both directions	7	7	3	0	3
+GSE212787	log2(normalized + 1)	all	both directions	7	7	4	1	4
+GSE212787	log2(normalized + 1)	all	both directions	7	7	5	2	5
+GSE212787	log2(normalized + 1)	all	both directions	7	7	6	3	5
+GSE212787	log2(normalized + 1)	all	both directions	7	7	7	4	5
+GSE212787	log2(normalized + 1)	all	M relative to C increases	7	7	1	0	1
+GSE212787	log2(normalized + 1)	all	M relative to C increases	7	7	2	0	2
+GSE212787	log2(normalized + 1)	all	M relative to C increases	7	7	3	1	3
+GSE212787	log2(normalized + 1)	all	M relative to C increases	7	7	4	2	4
+GSE212787	log2(normalized + 1)	all	M relative to C increases	7	7	5	3	5
+GSE212787	log2(normalized + 1)	all	M relative to C increases	7	7	6	4	6
+GSE212787	log2(normalized + 1)	all	M relative to C increases	7	7	7	5	6
+GSE212787	log2(normalized + 1)	P suffix	C decreases	6	4	1	0	1
+GSE212787	log2(normalized + 1)	P suffix	C decreases	6	4	2	1	2
+GSE212787	log2(normalized + 1)	P suffix	C decreases	6	4	3	2	3
+GSE212787	log2(normalized + 1)	P suffix	C decreases	6	4	4	3	4
+GSE212787	log2(normalized + 1)	P suffix	M increases	6	4	1	0	1
+GSE212787	log2(normalized + 1)	P suffix	M increases	6	4	2	1	2
+GSE212787	log2(normalized + 1)	P suffix	M increases	6	4	3	2	3
+GSE212787	log2(normalized + 1)	P suffix	M increases	6	4	4	3	3
+GSE212787	log2(normalized + 1)	P suffix	both directions	6	4	1	0	1
+GSE212787	log2(normalized + 1)	P suffix	both directions	6	4	2	1	2
+GSE212787	log2(normalized + 1)	P suffix	both directions	6	4	3	2	3
+GSE212787	log2(normalized + 1)	P suffix	both directions	6	4	4	3	3
+GSE212787	log2(normalized + 1)	P suffix	M relative to C increases	6	4	1	0	1
+GSE212787	log2(normalized + 1)	P suffix	M relative to C increases	6	4	2	1	2
+GSE212787	log2(normalized + 1)	P suffix	M relative to C increases	6	4	3	2	3
+GSE212787	log2(normalized + 1)	P suffix	M relative to C increases	6	4	4	3	3
+GSE212787	log2(CPM + 0.5)	all	C decreases	7	7	1	0	1
+GSE212787	log2(CPM + 0.5)	all	C decreases	7	7	2	1	2
+GSE212787	log2(CPM + 0.5)	all	C decreases	7	7	3	2	3
+GSE212787	log2(CPM + 0.5)	all	C decreases	7	7	4	3	4
+GSE212787	log2(CPM + 0.5)	all	C decreases	7	7	5	4	5
+GSE212787	log2(CPM + 0.5)	all	C decreases	7	7	6	5	6
+GSE212787	log2(CPM + 0.5)	all	C decreases	7	7	7	6	7
+GSE212787	log2(CPM + 0.5)	all	M increases	7	7	1	0	1
+GSE212787	log2(CPM + 0.5)	all	M increases	7	7	2	0	2
+GSE212787	log2(CPM + 0.5)	all	M increases	7	7	3	0	3
+GSE212787	log2(CPM + 0.5)	all	M increases	7	7	4	0	4
+GSE212787	log2(CPM + 0.5)	all	M increases	7	7	5	1	5
+GSE212787	log2(CPM + 0.5)	all	M increases	7	7	6	2	5
+GSE212787	log2(CPM + 0.5)	all	M increases	7	7	7	3	5
+GSE212787	log2(CPM + 0.5)	all	both directions	7	7	1	0	1
+GSE212787	log2(CPM + 0.5)	all	both directions	7	7	2	0	2
+GSE212787	log2(CPM + 0.5)	all	both directions	7	7	3	0	3
+GSE212787	log2(CPM + 0.5)	all	both directions	7	7	4	0	4
+GSE212787	log2(CPM + 0.5)	all	both directions	7	7	5	1	5
+GSE212787	log2(CPM + 0.5)	all	both directions	7	7	6	2	5
+GSE212787	log2(CPM + 0.5)	all	both directions	7	7	7	3	5
+GSE212787	log2(CPM + 0.5)	all	M relative to C increases	7	7	1	0	1
+GSE212787	log2(CPM + 0.5)	all	M relative to C increases	7	7	2	0	2
+GSE212787	log2(CPM + 0.5)	all	M relative to C increases	7	7	3	1	3
+GSE212787	log2(CPM + 0.5)	all	M relative to C increases	7	7	4	2	4
+GSE212787	log2(CPM + 0.5)	all	M relative to C increases	7	7	5	3	5
+GSE212787	log2(CPM + 0.5)	all	M relative to C increases	7	7	6	4	6
+GSE212787	log2(CPM + 0.5)	all	M relative to C increases	7	7	7	5	6
+GSE212787	log2(CPM + 0.5)	P suffix	C decreases	6	4	1	0	1
+GSE212787	log2(CPM + 0.5)	P suffix	C decreases	6	4	2	1	2
+GSE212787	log2(CPM + 0.5)	P suffix	C decreases	6	4	3	2	3
+GSE212787	log2(CPM + 0.5)	P suffix	C decreases	6	4	4	3	4
+GSE212787	log2(CPM + 0.5)	P suffix	M increases	6	4	1	0	1
+GSE212787	log2(CPM + 0.5)	P suffix	M increases	6	4	2	0	2
+GSE212787	log2(CPM + 0.5)	P suffix	M increases	6	4	3	1	3
+GSE212787	log2(CPM + 0.5)	P suffix	M increases	6	4	4	2	3
+GSE212787	log2(CPM + 0.5)	P suffix	both directions	6	4	1	0	1
+GSE212787	log2(CPM + 0.5)	P suffix	both directions	6	4	2	0	2
+GSE212787	log2(CPM + 0.5)	P suffix	both directions	6	4	3	1	3
+GSE212787	log2(CPM + 0.5)	P suffix	both directions	6	4	4	2	3
+GSE212787	log2(CPM + 0.5)	P suffix	M relative to C increases	6	4	1	0	1
+GSE212787	log2(CPM + 0.5)	P suffix	M relative to C increases	6	4	2	1	2
+GSE212787	log2(CPM + 0.5)	P suffix	M relative to C increases	6	4	3	2	3
+GSE212787	log2(CPM + 0.5)	P suffix	M relative to C increases	6	4	4	3	3
+GSE212787	log2(normalized)	all	C decreases	7	7	1	0	1
+GSE212787	log2(normalized)	all	C decreases	7	7	2	1	2
+GSE212787	log2(normalized)	all	C decreases	7	7	3	2	3
+GSE212787	log2(normalized)	all	C decreases	7	7	4	3	4
+GSE212787	log2(normalized)	all	C decreases	7	7	5	4	5
+GSE212787	log2(normalized)	all	C decreases	7	7	6	5	6
+GSE212787	log2(normalized)	all	C decreases	7	7	7	6	7
+GSE212787	log2(normalized)	all	M increases	7	7	1	0	1
+GSE212787	log2(normalized)	all	M increases	7	7	2	0	2
+GSE212787	log2(normalized)	all	M increases	7	7	3	0	3
+GSE212787	log2(normalized)	all	M increases	7	7	4	1	4
+GSE212787	log2(normalized)	all	M increases	7	7	5	2	5
+GSE212787	log2(normalized)	all	M increases	7	7	6	3	5
+GSE212787	log2(normalized)	all	M increases	7	7	7	4	5
+GSE212787	log2(normalized)	all	both directions	7	7	1	0	1
+GSE212787	log2(normalized)	all	both directions	7	7	2	0	2
+GSE212787	log2(normalized)	all	both directions	7	7	3	0	3
+GSE212787	log2(normalized)	all	both directions	7	7	4	1	4
+GSE212787	log2(normalized)	all	both directions	7	7	5	2	5
+GSE212787	log2(normalized)	all	both directions	7	7	6	3	5
+GSE212787	log2(normalized)	all	both directions	7	7	7	4	5
+GSE212787	log2(normalized)	all	M relative to C increases	7	7	1	0	1
+GSE212787	log2(normalized)	all	M relative to C increases	7	7	2	0	2
+GSE212787	log2(normalized)	all	M relative to C increases	7	7	3	1	3
+GSE212787	log2(normalized)	all	M relative to C increases	7	7	4	2	4
+GSE212787	log2(normalized)	all	M relative to C increases	7	7	5	3	5
+GSE212787	log2(normalized)	all	M relative to C increases	7	7	6	4	6
+GSE212787	log2(normalized)	all	M relative to C increases	7	7	7	5	6
+GSE212787	log2(normalized)	P suffix	C decreases	6	4	1	0	1
+GSE212787	log2(normalized)	P suffix	C decreases	6	4	2	1	2
+GSE212787	log2(normalized)	P suffix	C decreases	6	4	3	2	3
+GSE212787	log2(normalized)	P suffix	C decreases	6	4	4	3	4
+GSE212787	log2(normalized)	P suffix	M increases	6	4	1	0	1
+GSE212787	log2(normalized)	P suffix	M increases	6	4	2	1	2
+GSE212787	log2(normalized)	P suffix	M increases	6	4	3	2	3
+GSE212787	log2(normalized)	P suffix	M increases	6	4	4	3	3
+GSE212787	log2(normalized)	P suffix	both directions	6	4	1	0	1
+GSE212787	log2(normalized)	P suffix	both directions	6	4	2	1	2
+GSE212787	log2(normalized)	P suffix	both directions	6	4	3	2	3
+GSE212787	log2(normalized)	P suffix	both directions	6	4	4	3	3
+GSE212787	log2(normalized)	P suffix	M relative to C increases	6	4	1	0	1
+GSE212787	log2(normalized)	P suffix	M relative to C increases	6	4	2	1	2
+GSE212787	log2(normalized)	P suffix	M relative to C increases	6	4	3	2	3
+GSE212787	log2(normalized)	P suffix	M relative to C increases	6	4	4	3	3
+GSE212787	log2(CPM)	all	C decreases	7	7	1	0	1
+GSE212787	log2(CPM)	all	C decreases	7	7	2	1	2
+GSE212787	log2(CPM)	all	C decreases	7	7	3	2	3
+GSE212787	log2(CPM)	all	C decreases	7	7	4	3	4
+GSE212787	log2(CPM)	all	C decreases	7	7	5	4	5
+GSE212787	log2(CPM)	all	C decreases	7	7	6	5	6
+GSE212787	log2(CPM)	all	C decreases	7	7	7	6	7
+GSE212787	log2(CPM)	all	M increases	7	7	1	0	1
+GSE212787	log2(CPM)	all	M increases	7	7	2	0	2
+GSE212787	log2(CPM)	all	M increases	7	7	3	0	3
+GSE212787	log2(CPM)	all	M increases	7	7	4	0	4
+GSE212787	log2(CPM)	all	M increases	7	7	5	1	5
+GSE212787	log2(CPM)	all	M increases	7	7	6	2	5
+GSE212787	log2(CPM)	all	M increases	7	7	7	3	5
+GSE212787	log2(CPM)	all	both directions	7	7	1	0	1
+GSE212787	log2(CPM)	all	both directions	7	7	2	0	2
+GSE212787	log2(CPM)	all	both directions	7	7	3	0	3
+GSE212787	log2(CPM)	all	both directions	7	7	4	0	4
+GSE212787	log2(CPM)	all	both directions	7	7	5	1	5
+GSE212787	log2(CPM)	all	both directions	7	7	6	2	5
+GSE212787	log2(CPM)	all	both directions	7	7	7	3	5
+GSE212787	log2(CPM)	all	M relative to C increases	7	7	1	0	1
+GSE212787	log2(CPM)	all	M relative to C increases	7	7	2	0	2
+GSE212787	log2(CPM)	all	M relative to C increases	7	7	3	1	3
+GSE212787	log2(CPM)	all	M relative to C increases	7	7	4	2	4
+GSE212787	log2(CPM)	all	M relative to C increases	7	7	5	3	5
+GSE212787	log2(CPM)	all	M relative to C increases	7	7	6	4	6
+GSE212787	log2(CPM)	all	M relative to C increases	7	7	7	5	6
+GSE212787	log2(CPM)	P suffix	C decreases	6	4	1	0	1
+GSE212787	log2(CPM)	P suffix	C decreases	6	4	2	1	2
+GSE212787	log2(CPM)	P suffix	C decreases	6	4	3	2	3
+GSE212787	log2(CPM)	P suffix	C decreases	6	4	4	3	4
+GSE212787	log2(CPM)	P suffix	M increases	6	4	1	0	1
+GSE212787	log2(CPM)	P suffix	M increases	6	4	2	0	2
+GSE212787	log2(CPM)	P suffix	M increases	6	4	3	1	3
+GSE212787	log2(CPM)	P suffix	M increases	6	4	4	2	3
+GSE212787	log2(CPM)	P suffix	both directions	6	4	1	0	1
+GSE212787	log2(CPM)	P suffix	both directions	6	4	2	0	2
+GSE212787	log2(CPM)	P suffix	both directions	6	4	3	1	3
+GSE212787	log2(CPM)	P suffix	both directions	6	4	4	2	3
+GSE212787	log2(CPM)	P suffix	M relative to C increases	6	4	1	0	1
+GSE212787	log2(CPM)	P suffix	M relative to C increases	6	4	2	1	2
+GSE212787	log2(CPM)	P suffix	M relative to C increases	6	4	3	2	3
+GSE212787	log2(CPM)	P suffix	M relative to C increases	6	4	4	3	3

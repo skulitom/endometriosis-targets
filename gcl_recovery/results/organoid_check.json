@@ -1,0 +1,22 @@
+{
+  "confirmed_healthy_control": false,
+  "doi": "10.1016/j.stem.2026.04.005",
+  "extrapolate_to_lesions": false,
+  "full_model_genes": 17438,
+  "full_model_profiles": 114,
+  "glutathione_concentration_measured": false,
+  "maximum_BH_difference": 7.317063621670172e-15,
+  "maximum_absolute_contrast_sum": 2.4868995751603507e-14,
+  "maximum_reconstruction_error": 5.329070518200751e-15,
+  "method": "Time estimates use six-sevenths of differences in time-versus-rest coefficients. The full model adjusts for the parallel no-hormone change to 48 h.",
+  "note": "Source 3A prose and code differ. Use the explicit NB_H vs NB_NH coding. Figure labels also require absolute log2 fold greater than 2.",
+  "organoid_lines": 6,
+  "per_line_estimates_available": false,
+  "post_ferroptosis_GSH_recovery": null,
+  "production_rate": null,
+  "setting": "Human endometrial epithelial organoids under a hormone schedule",
+  "study": "Nikolakopoulou et al., 2026",
+  "time_model_genes": 16451,
+  "time_model_profiles": 42,
+  "withdrawal": "Hormonal only. Study timing does not establish a ferroptotic exposure or biochemical washout."
+}

@@ -4,9 +4,15 @@
 
 **30 December 2026 · Exploratory analysis by Codex (OpenAI) · No independent human review**
 
-[Results and data tables](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Sources and coverage](SOURCES.md) · [Earlier work on synthesis and recycling](../glutathione/README.md)
+[Timed uterine study and ovarian fluid](REPRODUCTIVE.md) · [Results and data tables](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Sources and coverage](SOURCES.md) · [Earlier work on synthesis and recycling](../glutathione/README.md)
 
-## What changed
+## What a real withdrawal experiment showed
+
+In [six human uterine epithelial organoid lines](https://doi.org/10.1016/j.stem.2026.04.005), estimated GCLC RNA fell to **49% at 24 hours and 47% at 48 hours** relative to the stage just before hormone withdrawal. Yet the parallel comparison put it at **126% of the no-hormone cultures at 48 hours**, down from 281%. A fall from an elevated starting point can be mistaken for a deficit. The study measured a response to hormones. These data cannot establish recovery after ferroptotic stress or the amount of glutathione produced.
+
+In an [IVF study](https://www.ebi.ac.uk/metabolights/MTBLS8621), a signal tentatively attributed to the immediate product of GCL had a geometric mean ratio of **0.97×** in ovarian endometriosis versus infertility controls. The 95% interval spanned **0.35 to 2.69**. This is fluid around the egg. No intracellular rate, equivalent response or fertility protection can be inferred. [See the time points, chemical checks and control comparisons](REPRODUCTIVE.md).
+
+## What changed in lesion tissue
 
 An [earlier human study](https://doi.org/10.1016/j.freeradbiomed.2017.04.362) reported lower GCL protein in both purified lesion cell types. The study compared stromal support cells and gland-lining epithelial cells separately with uterine cells from controls. Its accessible abstract leaves open which part of the enzyme changed.
 
@@ -36,7 +42,7 @@ Each row is relative to its own reference. A value of 1 means no estimated chang
 
 **The reference changes the answer.** Both peritoneal cell classes had lower average GCLC and higher GCLM RNA in a cell-weighted comparison with unrelated uterine controls. The proportion of cells with detectable GCLC actually rose in both. The paired RNA estimates above gave no consistent subunit pattern. Their uncertainty intervals include 1. Different weighting, processing and comparison groups all matter. [Cell-weighted estimates](results/pooled_split.tsv) · [Within-person estimates](results/cell_split.tsv)
 
-**The pattern occurs elsewhere.** Only 4 of 18 and 0 of 9 people in two paired tissue studies showed both lower GCLC and higher GCLM in lesions than in their own uterine lining. In four uterine biopsy series, all four showed both directions at 9 and 12 hours during differentiation. In the pathology-negative uterine comparison, the relative subunit RNA ratio changed about 5.2-fold with cycle phase. Those observations do not involve a ferroptosis treatment ending. [Paired tissue](results/paired_tissue.tsv) · [Uterine series](results/uterine_series.tsv)
+**The pattern occurs elsewhere.** With median probes, only 4 of 18 and 0 of 9 people in two paired tissue studies showed both lower GCLC and higher GCLM in lesions than in their own uterine lining. In four uterine biopsy series, all four showed both directions at 9 and 12 hours during differentiation. In the pathology-negative uterine comparison, the relative subunit RNA ratio changed about 5.2-fold with cycle phase. Those observations do not involve a ferroptosis treatment ending. Only 2 of the 18 and none of the 9 had both directions under every probe choice. [Paired tissue](results/paired_tissue.tsv) · [Probe checks](results/paired_consistency.tsv) · [Uterine series](results/uterine_series.tsv)
 
 **Ovarian safety is unresolved.** Both genes had positive average expression in all six granulosa and nine stromal donor codes in the selected normal ovary atlas. The protein atlas had no GCLC result for follicle cells in the selected categories. A missing value, a stain below detection and absent enzyme activity have different meanings. None shows that oocytes, ovarian reserve or fertility would be spared. [Ovarian coverage](results/ovarian_coverage.tsv) · [Staining](results/staining.tsv)
 
@@ -59,9 +65,9 @@ From the repository root with Python 3.12 and curl, run
 ```bash
 python -m pip install -r gcl_recovery/requirements.txt
 python -m gcl_recovery --fetch --texts
-python -m unittest gcl_recovery.test_methods gcl_recovery.test_results
+python -m unittest discover -s gcl_recovery -t .
 ```
 
-Omit `--texts` to skip the optional manuscript search. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
+Omit `--texts` to skip the optional manuscript and metabolomics catalog searches. Omit `--fetch` for an offline rerun with cached data. The package depends on shared code and selected input pins from the sibling `glutathione` folder. The [methods](METHODS.md) explain assumptions, units, uncertainty and validation. GitHub holds code, manifests and aggregate results. Source records stay outside the release.
 
-[Study note](PLAN.md) · [Follow-up decisions](FOLLOWUP.md) · [Mixing checks](MIXING.md) · [Code licence](../LICENSE) · [Original reports and results](../LICENSE-docs.md)
+[Study note](PLAN.md) · [Follow-up decisions](FOLLOWUP.md) · [Mixing checks](MIXING.md) · [Reproductive evidence](TIMED.md) · [Reference checks](CONTEXT.md) · [Code licence](../LICENSE) · [Original reports and results](../LICENSE-docs.md)

@@ -12,6 +12,14 @@ from .screen import clean
 # Study, evidence cue, setting, removal, endpoint and reason. Summaries are original.
 ARCHIVE = [
     (
+        "GSE205494",
+        "RNA-seq data for follicular fluid",
+        "endometriosis and infertility",
+        "no verified stop",
+        "The GEO design identifies follicular fluid RNA sequencing.",
+        "The deposit alone does not establish glutathione production in granulosa cells.",
+    ),
+    (
         "28457937",
         "immunoblotting",
         "purified human lesion stroma and epithelium",
@@ -224,6 +232,62 @@ ARTICLES = [
 ]
 EXTERNAL = [
     (
+        "10.1016/j.stem.2026.04.005",
+        "IVMC published tables",
+        "human endometrial epithelial organoids",
+        "hormone withdrawal",
+        "RNA at 24 and 48 hours, with a parallel comparison of changes to 48 hours.",
+        "No lesion or ovarian comparison and no post-ferroptosis glutathione measurement.",
+    ),
+    (
+        "MTBLS8621",
+        "MetaboLights, converted table",
+        "ovarian endometriosis and infertility controls",
+        "no",
+        "A feature assigned to the GCL product in follicular fluid at egg retrieval.",
+        "Tentative identification in extracellular fluid. No rate or recovery series.",
+    ),
+    (
+        "MTBLS2040",
+        "MetaboLights description",
+        "serum in fertile women",
+        "no verified stop",
+        "Cross-sectional metabolic profiling.",
+        "Serum does not isolate a lesion or reproductive cell class.",
+    ),
+    (
+        "ST000585",
+        "Workbench title and design",
+        "deep endometriosis, infertility comparison",
+        "no verified stop",
+        "IVF follicular fluid profiles.",
+        "An extracellular comparison with no verified recovery series.",
+    ),
+    (
+        "ST003463",
+        "Workbench title",
+        "stool, endometriosis",
+        "not established",
+        "Metabolite identification.",
+        "Different material. No verified lesion or healthy cell trajectory.",
+    ),
+    (
+        "ST003579",
+        "Workbench title",
+        "ovarian endometriosis",
+        "not established",
+        "Diagnostic fingerprinting.",
+        "Title does not establish targeted cells or post-withdrawal kinetics.",
+    ),
+    (
+        "ST003984",
+        "Workbench title and name set",
+        "endometriosis biomarker study",
+        "not established",
+        "Selected annotation set lacks exact names for glutathione, oxidized glutathione and gamma-glutamylcysteine.",
+        "Title and incomplete annotation coverage cannot resolve kinetics or exclude other measurements.",
+    ),
+    (
         "21657237",
         "biochemistry",
         "purified human enzyme",
@@ -299,6 +363,13 @@ EXTERNAL = [
 
 
 def url(k):
+    if k.startswith("MTBLS"):
+        return "https://www.ebi.ac.uk/metabolights/" + k
+    if k.startswith("ST"):
+        return (
+            "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID="
+            + k
+        )
     if k.startswith("GSE"):
         return "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=" + k
     if k.isdigit():

@@ -2,7 +2,7 @@
 
 [Summary](README.md) · [Results guide](RESULTS.md) · [Sources](SOURCES.md) · [Prior analysis methods](../glutathione/METHODS.md)
 
-The unit of evidence is a human donor when the identifiers and design allow it. We distinguish an individual, a labeled sample, a cell, a gene, a stored series and an annotation. The analysis is exploratory. [PLAN](PLAN.md), [FOLLOWUP](FOLLOWUP.md) and [MIXING](MIXING.md) record which results were visible when decisions were made. The hashes check file integrity only. There was no external registration or blinded validation.
+The unit of evidence is a human donor when the identifiers and design allow it. We distinguish an individual, a labeled sample, a cell, a gene, a stored series and an annotation. The analysis is exploratory. [PLAN](PLAN.md), [FOLLOWUP](FOLLOWUP.md), [MIXING](MIXING.md), [CONTEXT](CONTEXT.md) and [TIMED](TIMED.md) record which results were visible when decisions were made. The hashes check file integrity only. There was no external registration or blinded validation.
 
 ## Endpoints
 
@@ -84,19 +84,23 @@ The uterine time series subtract their own hour-zero log2 TPM with offsets 0, 0.
 
 For Ovary Atlas Explorer, use source normal categories in age bands 12–39 and 40–49 with at least 10 profiles per study, donor code and class. Repeat at 50 and 100. Distinguish cells and nuclei. Health metadata are incomplete, with some default normal labels. For each rounded detection code $q$ and sample size $n$, retain feasible integer counts between $n(q-0.5)/254$ and $n(q+0.5)/254$ inclusive, clipped to $[0,n]$. If the marginal intervals are $[l_C,u_C]$ and $[l_M,u_M]$, the overlap lies between $\max(0,l_C+l_M-n)$ and $\min(u_C,u_M)$. Positive averages for two genes need not indicate co-detection.
 
+## Additional reproductive analyses
+
+The [follow-up report](REPRODUCTIVE.md) contains the equations, design checks, assumptions and results for the organoid contrasts, follicular-fluid signal, tissue matching bounds, cycle matching and same-phase uterine comparisons. These checks were added after the first release. The [catalog notes](SOURCES.md#additional-reproductive-sources) specify annotation coverage and the limits of the supplemental search.
+
 ## Reproduction and audit
 
-Run in a clean copy of the repository. Tested on Linux with Python 3.12.14 and curl. The full run caches about 400 MiB under `data/upstream`, including shared inputs. Check [rights and access](SOURCES.md) first. The command line never fetches live search results. It reads archived files at fixed revisions.
+Run in a clean copy of the repository. Tested on Linux with Python 3.12.14 and curl. The full run caches about 500 MiB under `data/upstream`, including shared inputs. Check [rights and access](SOURCES.md) first. The command line never fetches live search results. It reads archived files at fixed revisions.
 
 ```bash
 python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r gcl_recovery/requirements.txt
 python -m gcl_recovery --fetch --texts
-python -m unittest gcl_recovery.test_methods gcl_recovery.test_results
+python -m unittest discover -s gcl_recovery -t .
 (cd gcl_recovery && sha256sum -c CHECKSUMS.sha256)
 ```
 
-The full build verifies 327 core inputs, plus 494 text files if `--texts` is selected. Omitting `--texts` skips regeneration of the two `supplement_*.tsv` files. Remove `--fetch` for a cached rerun. Files are checked for length and SHA-256. Missing, changed or unexpected data trigger errors. Input scripts are inspected as text. Never run a retrieved study script. The specialized HPA 25.1 reader accepts only the pinned object. To independently verify the 76,086 endometrium and ovary rows before category filtering, install `rdata==1.1.0` and run `python -m gcl_recovery.verify_staining` with several GiB of free memory.
+The full build verifies 358 core inputs, plus 494 text files and 352 metabolite table headers if `--texts` is selected. Omitting `--texts` skips regeneration of the two `supplement_*.tsv` files and the three `metabolite_*` files. Remove `--fetch` for a cached rerun. Files are checked for length and SHA-256. Missing, changed or unexpected data trigger errors. Input scripts are inspected as text. Never run a retrieved study script. The metabolite catalog connection is read-only with external access and extension autoloading disabled. The specialized HPA 25.1 reader accepts only the pinned object. To independently verify the 76,086 endometrium and ovary rows before category filtering, install `rdata==1.1.0` and run `python -m gcl_recovery.verify_staining` with several GiB of free memory.
 
-TSV output uses nine significant digits unless the source reading is rounded more coarsely. Digest comparisons can be sensitive to numerical libraries and platform. Any discrepancy merits review. A clean rerun with fresh input downloads reproduced all 46 core and optional result files byte for byte on the tested system. This checks implementation and reproducibility, leaving evidence quality and biological interpretation open for independent review.
+TSV output uses nine significant digits unless the source reading is rounded more coarsely. Digest comparisons can be sensitive to numerical libraries and platform. Any discrepancy merits review. A clean rerun with fresh input downloads reproduced all 62 core and optional result files byte for byte on the tested system. This checks implementation and reproducibility, leaving evidence quality and biological interpretation open for independent review.

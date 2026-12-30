@@ -1,0 +1,31 @@
+gene	organoid_lines	source	contrast	additional_conditions	log2	fold	source_p	source_BH	source_plot_filter_pass
+GCLC	6	3A	P4 stage vs parallel no-hormone	False	1.48939282	2.80770783	4.90948591e-13	3.58207595e-11	False
+GCLM	6	3A	P4 stage vs parallel no-hormone	False	1.82829767	3.55117797	8.55483963e-08	1.03841702e-06	False
+GSS	6	3A	P4 stage vs parallel no-hormone	False	-0.0808778735	0.94548215	0.436140193	0.530513958	False
+GSR	6	3A	P4 stage vs parallel no-hormone	False	0.418786953	1.33680307	0.00296257367	0.00800578951	False
+GPX4	6	3A	P4 stage vs parallel no-hormone	False	1.12657646	2.1834	3.21236844e-11	1.2673593e-09	False
+GCLC	6	3C	change to 48 h vs parallel change	False	-1.15482296	0.449121296	1.21179038e-05	0.00249297898	False
+GCLM	6	3C	change to 48 h vs parallel change	False	-0.962172807	0.513283288	0.0314874309	0.225527137	False
+GSS	6	3C	change to 48 h vs parallel change	False	0.0014056663	1.00097481	0.992339999	0.997979187	False
+GSR	6	3C	change to 48 h vs parallel change	False	-0.247519749	0.84234331	0.204985494	0.552288976	False
+GPX4	6	3C	change to 48 h vs parallel change	False	-0.369547725	0.77402511	0.0810878985	0.356803122	False
+GCLC	6	derived	48 h vs parallel no-hormone	False	0.334569856	1.26100138	NA	NA	NA
+GCLM	6	derived	48 h vs parallel no-hormone	False	0.866124859	1.82276031	NA	NA	NA
+GSS	6	derived	48 h vs parallel no-hormone	False	-0.0794722073	0.946403814	NA	NA	NA
+GSR	6	derived	48 h vs parallel no-hormone	False	0.171267204	1.12604712	NA	NA	NA
+GPX4	6	derived	48 h vs parallel no-hormone	False	0.757028732	1.69000643	NA	NA	NA
+GCLC	6	1F	additional breakdown vs no breakdown	True	0.87054102	1.82834841	3.0435353e-06	9.03373081e-06	False
+GCLM	6	1F	additional breakdown vs no breakdown	True	1.03189019	2.04470142	0.00117685924	0.00224040081	False
+GSS	6	1F	additional breakdown vs no breakdown	True	-0.364763232	0.776596316	0.000660026174	0.00131642873	False
+GSR	6	1F	additional breakdown vs no breakdown	True	0.652637575	1.57203962	7.19045915e-06	2.0039512e-05	False
+GPX4	6	1F	additional breakdown vs no breakdown	True	-0.693743763	0.618247427	1.05480618e-05	2.85395036e-05	False
+GCLC	6	3F	after breakdown vs parallel no-hormone	True	-0.0649054067	0.956007998	0.705267513	0.900090087	False
+GCLM	6	3F	after breakdown vs parallel no-hormone	True	0.421431757	1.339256	0.164126569	0.476847569	False
+GSS	6	3F	after breakdown vs parallel no-hormone	True	0.0418449423	1.02942944	0.686408222	0.890970044	False
+GSR	6	3F	after breakdown vs parallel no-hormone	True	0.0440797281	1.0310253	0.747145285	0.917127938	False
+GPX4	6	3F	after breakdown vs parallel no-hormone	True	0.319832616	1.24818572	0.0336636299	0.201401392	False
+GCLC	6	3I	E2 48 h vs parallel no-hormone after breakdown	True	0.169520062	1.12468428	0.327806367	0.69891718	False
+GCLM	6	3I	E2 48 h vs parallel no-hormone after breakdown	True	0.67668937	1.59846745	0.0285965588	0.183738685	False
+GSS	6	3I	E2 48 h vs parallel no-hormone after breakdown	True	-0.0523666049	0.964353101	0.613625899	0.874502159	False
+GSR	6	3I	E2 48 h vs parallel no-hormone after breakdown	True	0.0908462387	1.06499469	0.507131895	0.827720515	False
+GPX4	6	3I	E2 48 h vs parallel no-hormone after breakdown	True	0.0647570747	1.04590881	0.663038345	0.896937884	False

@@ -1,0 +1,9 @@
+{
+  "at_result_limit": 12,
+  "description_may_be_truncated": 0,
+  "scope": "Two overlapping resources. The first 8192 bytes of one mzTab-M per additional MetaboLights accession. Many Workbench name sets and all metabolite intensities are absent from its catalog. Missing annotations do not preclude a measurement.",
+  "searches_after_initial_release": 89,
+  "supplemental_MetaboLights_headers": 352,
+  "titles_only_workbench": 1890,
+  "with_refmet_name_sets": 734
+}

@@ -1,0 +1,17 @@
+study	phase	criterion	pairs	combinations	median_probe_pairs	pairs_in_all_combinations	pairs_in_any_combination	smallest_count	largest_count
+GSE11691	all	C decreases	9	2	3	3	5	4	4
+GSE11691	all	M increases	9	2	1	1	1	1	1
+GSE11691	all	both directions	9	2	0	0	0	0	0
+GSE11691	all	M minus C increases	9	2	3	1	4	2	3
+GSE37837	all	C decreases	18	4	11	8	13	8	13
+GSE37837	all	M increases	18	4	7	5	12	7	10
+GSE37837	all	both directions	18	4	4	2	7	3	6
+GSE37837	all	M minus C increases	18	4	6	4	14	7	10
+GSE37837	Proliferative	C decreases	13	4	8	6	9	6	9
+GSE37837	Proliferative	M increases	13	4	3	3	8	5	6
+GSE37837	Proliferative	both directions	13	4	2	1	4	2	3
+GSE37837	Proliferative	M minus C increases	13	4	3	3	10	4	8
+GSE37837	Secretory	C decreases	5	4	3	2	4	2	4
+GSE37837	Secretory	M increases	5	4	4	2	4	2	4
+GSE37837	Secretory	both directions	5	4	2	1	3	1	3
+GSE37837	Secretory	M minus C increases	5	4	3	1	4	1	3

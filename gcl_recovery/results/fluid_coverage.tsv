@@ -1,0 +1,3 @@
+mode	rows	clinical_profiles	QC_profiles	positive_all_clinical	positive_all_QC	candidate_formula	GSH_formula	GSSG_formula	source_reliability_empty
+positive	398	42	10	367	397	1	0	0	398
+negative	228	42	10	204	226	0	0	0	228

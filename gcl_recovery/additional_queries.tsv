@@ -1,0 +1,90 @@
+batch	index	method	query	limit	returned
+Q	0	repo	"""endometrium"" ""proteomics"" ""secretory"" in:readme"	50	2
+Q	1	repo	"""endometrial"" ""proteomics"" ""proliferative"" in:readme"	50	7
+Q	2	repo	"""endometrium"" ""Proteome"" ""menstrual cycle"" in:readme"	50	2
+Q	3	repo	"""endometrial"" ""proteomics"" ""menstruation"" in:readme"	50	2
+Q	4	repo	"""decidualization"" ""proteomics"" endometrial in:readme"	50	1
+Q	5	repo	"""decidualization"" ""metabolomics"" in:readme"	50	0
+Q	6	repo	"""endometrial"" ""metabolomics"" ""secretory"" in:readme"	50	6
+Q	7	repo	"""endometrial stromal cells"" in:readme metabolome"	50	0
+Q	8	repo	"""human endometrium"" ""metabolites"" in:readme"	50	1
+Q	9	repo	"""human endometrium"" ""proteome"" in:readme"	50	0
+Q	10	repo	"""human endometrium"" ""organoids"" in:readme"	50	5
+Q	11	repo	"""endometrial organoids"" ""withdrawal"" in:readme"	50	0
+Q	12	repo	"""endometriosis"" ""glutathione"" in:readme"	50	5
+Q	13	repo	"""oocyte"" ""glutathione"" ""human"" in:readme"	50	6
+Q	14	repo	"""ovary"" ""recovery"" ""glutathione"" in:readme"	50	4
+Q	15	repo	"expression ""decidualization"" ""withdrawal"" in:readme"	50	0
+Q	16	repo	"""endometrial"" ""oxidative stress"" in:readme"	50	19
+Q	17	repo	"""human"" ""granulosa"" metabolomics glutathione in:readme"	50	0
+Q	18	repo	"""human"" ""redox"" endometrial metabolism in:readme"	50	50
+Q	19	repo	"""endometrioma"" proteome in:readme"	50	1
+Q	20	repo	"""endometriosis"" ""multi-omics"" ""proteins"" in:readme"	50	30
+Q	21	repo	"""endometrial"" ""progesterone withdrawal"" in:readme"	50	0
+Q	22	repo	"""endometrial"" ""time course"" glutathione in:readme"	50	0
+Q	23	repo	"""uterine"" proteome endometriosis in:readme"	50	5
+R	0	repo	"""Metabolomics Workbench"" ""metadata"" studies in:readme"	60	60
+R	1	repo	"""MetaboLights"" ""metadata"" ""studies"" in:readme"	60	60
+R	2	repo	"""MetaboLights"" ""Metabolomics Workbench"" ""catalog"" in:readme"	60	60
+R	3	repo	"""Metabolomics Workbench"" studies database metadata"	60	0
+R	4	repo	"""MetaboLights"" ""curated"" ""metadata"" in:readme"	60	60
+R	5	repo	"""MetaboLights"" ""endometriosis"" in:readme"	60	0
+R	6	repo	"""Metabolomics Workbench"" ""endometriosis"" in:readme"	60	0
+R	7	repo	"""Metabolomics Workbench"" ""study metadata"" in:readme"	60	33
+R	8	repo	"""Metabolomics Workbench"" ""studies"" in:readme ""dataset"" human curated"	60	60
+R	9	repo	"""MetabolomeXchange"" in:readme"	60	14
+R	10	repo	"""Metabolome Express"" ""studies"" in:readme"	60	0
+R	11	repo	"""endometriosis"" metabolome in:readme"	60	3
+R	12	repo	"""human metabolomics"" ""metadata"" repository in:readme"	60	6
+R	13	repo	"""public metabolomics"" ""metadata"" studies in:readme"	60	23
+R	14	repo	"""metabolomics"" ""all studies"" Metabolights in:readme"	60	4
+R	15	repo	"""PRIDE"" ""endometriosis"" ""proteomics"" in:readme"	60	0
+R	16	repo	"""microsampling"" glutathione time metabolomics human in:readme"	60	0
+R	17	repo	"""endometrial fluid"" metabolomics in:readme"	60	2
+R	18	repo	"""Human Protein Atlas"" ""menstrual cycle"" proteomics in:readme"	60	0
+R	19	repo	"""menstrual cycle"" ""metabolomics"" in:readme"	60	12
+S	0	code	"""IVMC.raw_counts.20250403.tab"""	50	3
+S	1	code	"""IVMC.raw_counts"""	50	3
+S	2	code	"""MTBLS8621"""	50	5
+S	3	code	"""ST003579"" endometriosis"	50	3
+S	4	code	"""ST003984"" endometriosis"	50	3
+S	5	code	"""ST000585"" metabolomics"	50	7
+S	6	code	"""ST003463"" endometriosis"	50	1
+S	7	code	"""ST001113"" endometrial"	50	2
+S	8	code	"""follicular fluid"" ""glutathione"" ""endometriosis"" metabolomics"	50	25
+S	9	code	"""endometriosis"" ""gamma-glutamylcysteine"""	50	50
+S	10	code	"""endometriosis"" ""glutamylcysteine"" follicular fluid"	50	50
+S	11	code	"""glutathione"" ""endometriosis"" ""metabolome"" cells"	50	50
+S	12	code	"""glutathione"" ""lesions"" ""endometriosis"" ""endometrial epithelial"""	50	12
+S	13	code	"""Progesterone withdrawal"" ""endometrial"" ""GCLC"""	50	0
+S	14	code	"""Nikolakopoulou"" ""withdrawal"" ""endometrium"""	50	1
+S	15	code	"""in vitro menstrual cycle"" ""IVMC"" hormones"	50	0
+S	16	code	"""glutathione"" ""GCLC"" ""progesterone withdrawal"""	50	0
+S	17	code	"""GCLC"" ""decidualized"" glutathione"	50	1
+S	18	code	"""follicular fluid"" ""endometriosis"" ""gamma-glutamyl"""	50	16
+S	19	code	"""endometriosis"" ""glutathione"" extension:mztab"	50	0
+S	20	code	"""endometriosis"" extension:mztab"	50	0
+S	21	code	"""follicular fluid"" extension:mztab"	50	0
+S	22	code	"""endometrial"" ""glutathione"" ""wash-out"""	50	36
+S	23	code	"""GCLM"" ""endometrial organoids"""	50	1
+S	24	code	"""glutathione"" ""endometrium"" ""hormone withdrawal"""	50	3
+T	0	code	"""MTBLS16239"""	50	1
+T	1	code	"""MTBLS8621"" ""MTBLS2040"""	50	4
+T	2	code	"""MTBLS8621"" ""title"""	50	1
+T	3	code	"""MTBLS15102"" ""MTBLS16239"""	50	0
+T	4	code	"""MTBLS14001"" ""title"""	50	0
+T	5	code	"""MTBLS13600"" ""Title"""	50	0
+T	6	code	"""ST003579"" ""ST003984"""	50	50
+T	7	code	"""ST003579"" ""landscape of metabolic"""	50	1
+T	8	code	"""ST000585_AN000900.txt"""	50	1
+T	9	code	"""ST003579"" ""metabolomics"""	50	8
+T	10	code	"""AN000900"" ""endometriosis"""	50	1
+T	11	code	"""ST003984"" ""endometriosis"" ""ST"""	50	3
+T	12	code	"""ST003984"" ""ST003985"""	50	50
+T	13	code	"""ST000585"" ""ST000586"""	50	50
+T	14	code	"""MTBLS8621"" repo:chemkg/metabolights-enriched"	50	1
+T	15	code	"""endometriosis"" repo:integMET/mtbls-mztab-files"	50	0
+T	16	code	"""follicular fluid"" repo:integMET/mtbls-mztab-files"	50	0
+T	17	code	"""endometrial"" repo:integMET/mtbls-mztab-files"	50	0
+T	18	code	"""withdrawal"" ""glutathione"" repo:integMET/mtbls-mztab-files"	50	0
+T	19	code	"""glutathione"" ""replenishment"" repo:integMET/mtbls-mztab-files"	50	0

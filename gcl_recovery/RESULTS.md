@@ -9,9 +9,21 @@ Every number below describes a specific comparison. A study that measured only e
 | Files | Interpretation |
 |---|---|
 | [Decision](results/decision.json) · [Required comparisons](results/estimability.tsv) | Both cell types have missing recovery and production estimates across like-for-like uterine controls and ovarian cell groups. A 0 in the study count is a statement about the screen. A missing rate remains unknown. |
-| [Evidence ledger](results/evidence.tsv) | 35 manually assessed leads and contextual studies with the exposure status, cell type, measurement, limitation and link. |
+| [Evidence ledger](results/evidence.tsv) | 43 manually assessed leads and contextual studies with the exposure status, cell type, measurement, limitation and link. |
 | [Human example at removal](results/human_removal.tsv) · [Figure audit](results/human_removal_design.json) | HepG2 cells illustrate why one later observation of total glutathione cannot give an individual recovery time or new production. |
 | [Six-time storage example](results/storage.tsv) · [Direction counts](results/storage_directions.tsv) | In six stored red-cell series, the median within-series change from day 7 to 41 was 1.33× for the GCL product and 0.69× for glutathione. Five series showed opposite directions. Neither signal measures flow through a reaction. |
+
+## Timed uterine evidence and ovarian fluid
+
+The [follow-up report](REPRODUCTIVE.md) explains the source contrasts and their reconstruction. These results are different parts of the question. They cannot be joined to infer a time course.
+
+| Files | Interpretation |
+|---|---|
+| [Organoid stages](results/organoid_stages.tsv) · [Parallel conditions](results/organoid_control.tsv) · [Validation](results/organoid_check.json) | Human uterine epithelium at 24 and 48 hours of hormone withdrawal. Each source test has its own reference. |
+| [Fluid signals](results/fluid_product.tsv) · [Coverage](results/fluid_coverage.tsv) · [Chemical audit](results/fluid_check.json) | The candidate precursor in 19 ovarian endometriosis and 23 control profiles has a highly skewed distribution. |
+| [Three references](results/RNA_references.tsv) · [Unknown links](results/RNA_unknown_pairs.tsv) · [Probe robustness](results/paired_consistency.tsv) | The difference in lining from affected versus control groups contributes to the total tissue contrast. The possible pairing counts are conditional bounds. |
+| [Marker sensitivity](results/epithelial_sensitivity.tsv) · [Diagnosis in uterine lining](results/uterine_diagnosis.tsv) · [Cycle-matched background](results/cycle_matched.tsv) · [Matching audit](results/cycle_match_check.json) | Strict matching by menstrual phase and scan date leaves sparse strata. Few genes resemble GCLC in both phase response and normal tissue staining. |
+| [Metabolite catalogs](results/metabolite_catalogs.tsv) · [Flags](results/metabolite_flags.tsv) · [Coverage](results/metabolite_search.json) · [Further searches](additional_queries.tsv) | Six endometriosis matches in the selected public metabolite resources. Workbench annotation sets were available for only 734 of 1,890 human titles. |
 
 ## Whole tissue versus a cell type
 

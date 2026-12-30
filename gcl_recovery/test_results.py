@@ -21,7 +21,7 @@ def meta(stem):
 
 class Evidence(unittest.TestCase):
     def test_analysis_log(self):
-        for f in ["PLAN", "FOLLOWUP", "MIXING"]:
+        for f in ["PLAN", "FOLLOWUP", "MIXING", "CONTEXT", "TIMED"]:
             verify_note(f)
 
     def test_archive_limits(self):

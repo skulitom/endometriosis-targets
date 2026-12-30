@@ -1,4 +1,137 @@
 {
+  "IVMC.txt": {
+    "bytes": 780,
+    "group": "main",
+    "role": "Context for human uterine cultures",
+    "sha256": "44a5632262f602f4e11e68ef730f30d020baeeb10a24ea2a006672494576b20e",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/README.md"
+  },
+  "IVMC_1F.tsv": {
+    "bytes": 1863667,
+    "group": "main",
+    "role": "Separate contrast after additional conditions, not withdrawal alone",
+    "sha256": "dda1035553316774fd93f052d021b0521d586c43e029293fa8826f8bc225fd31",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/Figure_1_F.DEG.tab"
+  },
+  "IVMC_3A.tsv": {
+    "bytes": 1851967,
+    "group": "main",
+    "role": "Time-controlled uterine comparison",
+    "sha256": "a2018327220dfbb1a019e392597d2f07841b87a9ffa0895752e66d6f586fd890",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_3_A.DEG.tab"
+  },
+  "IVMC_3C.tsv": {
+    "bytes": 1830365,
+    "group": "main",
+    "role": "Time-controlled uterine comparison",
+    "sha256": "0243ca8acbb0cb20cc1ab320211430be99ad9786992009ce91c64fd6ead50413",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_3_C.DEG.tab"
+  },
+  "IVMC_3F.tsv": {
+    "bytes": 1833469,
+    "group": "main",
+    "role": "Separate contrast after additional conditions, not withdrawal alone",
+    "sha256": "2bb7c9a8d404d365c32bf1781dde48f0b095f7c00a9313d78b3cc2ddc3cf8008",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_3_F.DEG.tab"
+  },
+  "IVMC_3I.tsv": {
+    "bytes": 1833911,
+    "group": "main",
+    "role": "Separate contrast after additional conditions, not withdrawal alone",
+    "sha256": "dd9e5a71bf5e5a3e9b3b77995b35736f863e209889a4664746b516d67f1dc65f",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_3_I.DEG.tab"
+  },
+  "IVMC_design.txt": {
+    "bytes": 6151688,
+    "group": "main",
+    "role": "IVMC rendered study design read only as text",
+    "sha256": "843ddbdc3f5ba205e4cbf84863ffe5bdb0a38276b9ca0fcdfdf4fb209a89b1e0",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/IVMC_analysis_and_plots_for_paper.html"
+  },
+  "IVMC_method.txt": {
+    "bytes": 61582,
+    "group": "main",
+    "role": "Uterine time course processing",
+    "sha256": "0c979869c9b50a4fee9ee5624b49ca51ebda3107cdb7847437c8aed7d972e3f9",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/IVMC_analysis_and_plots_for_paper.qmd"
+  },
+  "IVMC_params.txt": {
+    "bytes": 13918,
+    "group": "main",
+    "role": "Plot labels for human model",
+    "sha256": "7b59fad706d1de9541695014f4da815c16db066e7ffb3604ce1a7d59a4e4712e",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/params.R"
+  },
+  "IVMC_tp0.tsv": {
+    "bytes": 1635214,
+    "group": "main",
+    "role": "One time versus the other six, S Fig 1E",
+    "sha256": "fbfcf4040e7d10dd82275a58117877fc9cde4723c1f3d617040e8f05f2b6650c",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_1_E.tp0_TopTable.tab"
+  },
+  "IVMC_tp1.tsv": {
+    "bytes": 1627872,
+    "group": "main",
+    "role": "One time versus the other six, S Fig 1E",
+    "sha256": "e9a94f36e274e2192cf1aad4ece5937f37c8c2b1cc6cdf551c9c23ba0a188070",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_1_E.tp1_TopTable.tab"
+  },
+  "IVMC_tp2.tsv": {
+    "bytes": 1627338,
+    "group": "main",
+    "role": "One time versus the other six, S Fig 1E",
+    "sha256": "90a71ad95f504e3457f8d95a707aeadd7af77f7c4aa61e374faef799427897ca",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_1_E.tp2_TopTable.tab"
+  },
+  "IVMC_tp3.tsv": {
+    "bytes": 1630302,
+    "group": "main",
+    "role": "One time versus the other six, S Fig 1E",
+    "sha256": "80919ade0e9ef991ff389563b57525b9cf7299d286b9f68def63955f2faa2ec9",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_1_E.tp3_TopTable.tab"
+  },
+  "IVMC_tp4.tsv": {
+    "bytes": 1622966,
+    "group": "main",
+    "role": "One time versus the other six, S Fig 1E",
+    "sha256": "8d9c5783385c53ae0e5dbece35cbce85356d6323a0fad56674358c0a27d73d93",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_1_E.tp4_TopTable.tab"
+  },
+  "IVMC_tp5.tsv": {
+    "bytes": 1617094,
+    "group": "main",
+    "role": "One time versus the other six, S Fig 1E",
+    "sha256": "475f120093588397c5247b0cd829f15d88910e4f4cbf2ca79d9d6a61298a1dbd",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_1_E.tp5_TopTable.tab"
+  },
+  "IVMC_tp6.tsv": {
+    "bytes": 1614054,
+    "group": "main",
+    "role": "One time versus the other six, S Fig 1E",
+    "sha256": "4df589c0b3d9ac603b4a9da9868fe016c77e0a13f973d665fc99f0a6674d38b1",
+    "url": "https://raw.githubusercontent.com/fmicompbio/IVMC-protocol/829e5176db42b718facd709bb82d5362a74a4b01/bulkRNAseq_timecourse/paper_tables_IVMC/S_Figure_1_E.tp6_TopTable.tab"
+  },
+  "chemkg.txt": {
+    "bytes": 508,
+    "group": "main",
+    "role": "MAF context",
+    "sha256": "cb0e4dad04ffa303ab936801c0fbcf6154f24c3570e833b5adc0a79b7b1bfd35",
+    "url": "https://raw.githubusercontent.com/chemkg/metabolights-enriched/9c4a9c5e08e35c0da39baa68856a23d33b123bab/README.md"
+  },
+  "convert_mztabm.txt": {
+    "bytes": 43064,
+    "group": "main",
+    "role": "Interpretation of mzTab-M fields, read only as text",
+    "sha256": "e3f0747751a091ed16300a5a227083ffff2858a528e270d467d8ca115ea0c457",
+    "url": "https://raw.githubusercontent.com/integMET/mtbls2mztabm/9f358bea0ef784fbfc5376ce9bbf5bd84f5ec216/R/mztabm.R"
+  },
+  "convert_version.txt": {
+    "bytes": 1281,
+    "group": "main",
+    "role": "Converter version",
+    "sha256": "50961344aa10f767aa5814d303940983f7c86ca479338dd348b4b956a009b2a0",
+    "url": "https://raw.githubusercontent.com/integMET/mtbls2mztabm/9f358bea0ef784fbfc5376ce9bbf5bd84f5ec216/DESCRIPTION"
+  },
   "group_note.txt": {
     "bytes": 240,
     "group": "main",
@@ -40,6 +173,83 @@
     "role": "Normal tissue immunostaining used by the earlier lesion project",
     "sha256": "1fa9111070f23290d29a32eaa30695689599b5231e7d0bc935b60a777ad3a1cc",
     "url": "https://raw.githubusercontent.com/abeot/Adverse-effect-prediction/9d94ab1d262af45c140b3e78d56c587e201a0f2b/data/normal_tissue.tsv"
+  },
+  "mtbls8621_negative.json": {
+    "bytes": 152191,
+    "group": "main",
+    "role": "Separate source representation of MetaboLights MAF",
+    "sha256": "6f758c1482f8a01b911217069f2a37e3f8d7be0ba210fb81e4514a27692a6360",
+    "url": "https://raw.githubusercontent.com/chemkg/metabolights-enriched/9c4a9c5e08e35c0da39baa68856a23d33b123bab/data/MTBLS8621/m_MTBLS8621_LC-MS_negative_hilic_metabolite_profiling_v2_maf.tsv.json"
+  },
+  "mtbls8621_negative.txt": {
+    "bytes": 251732,
+    "group": "main",
+    "role": "Extracellular follicular fluid study",
+    "sha256": "320d4b1349b09e765ba22847e55bc200ecbe6e5c1ddbf82966ab879d487d2795",
+    "url": "https://raw.githubusercontent.com/integMET/mtbls-mztab-files/10d1adc9fcb03c183c2666e29917f638556da4cc/mztabm/MTBLS8621/MTBLS8621_LC-MS_negative_hilic_metabolite_profiling.mztab"
+  },
+  "mtbls8621_notes.json": {
+    "bytes": 36301,
+    "group": "main",
+    "role": "Study coverage",
+    "sha256": "8465e7bd91bcac67fcf623dab166fbde34e7a741db6670d341b52b355d4a7321",
+    "url": "https://raw.githubusercontent.com/chemkg/metabolights-enriched/9c4a9c5e08e35c0da39baa68856a23d33b123bab/data/MTBLS8621/MTBLS8621.study.json"
+  },
+  "mtbls8621_positive.json": {
+    "bytes": 289835,
+    "group": "main",
+    "role": "Separate source representation of MetaboLights MAF",
+    "sha256": "5f2cbc5baf25f3463637f9a20c0769c2e9deb807cb44540ad82897ab83b19aa9",
+    "url": "https://raw.githubusercontent.com/chemkg/metabolights-enriched/9c4a9c5e08e35c0da39baa68856a23d33b123bab/data/MTBLS8621/m_MTBLS8621_LC-MS_positive_hilic_metabolite_profiling_v2_maf.tsv.json"
+  },
+  "mtbls8621_positive.txt": {
+    "bytes": 435039,
+    "group": "main",
+    "role": "Extracellular follicular fluid study",
+    "sha256": "14bf878df525dbf1be068fc6924288ddde2a462bba822545b11373ab5aeb989f",
+    "url": "https://raw.githubusercontent.com/integMET/mtbls-mztab-files/10d1adc9fcb03c183c2666e29917f638556da4cc/mztabm/MTBLS8621/MTBLS8621_LC-MS_positive_hilic_metabolite_profiling.mztab"
+  },
+  "mtbls_metadata.xlsx": {
+    "bytes": 1985161,
+    "group": "main",
+    "role": "Study titles",
+    "sha256": "d98c5ec436ab28a8e9dd74728ac64c4adbe6cb3009241560847ad0efc0a0be26",
+    "url": "https://raw.githubusercontent.com/EBI-Metabolights/metabolights-data-reuse/17ad6e94ffe35d1883d1c8c67ee62518edfeff20/data/mtbls_study_metadata_original.xlsx"
+  },
+  "mtbls_notes.txt": {
+    "bytes": 15166,
+    "group": "main",
+    "role": "Provenance",
+    "sha256": "7d3742f3002ab3c5348f7f6970f9dec3860bb588cd4b4f92fd4b90942f5b3181",
+    "url": "https://raw.githubusercontent.com/EBI-Metabolights/metabolights-data-reuse/17ad6e94ffe35d1883d1c8c67ee62518edfeff20/README.md"
+  },
+  "mtbls_tables.txt": {
+    "bytes": 6330,
+    "group": "main",
+    "role": "Metabolomics file notes",
+    "sha256": "5a07868e023fd4c0d5b562f6b971c0d229e1b5c2f049e7b35446396f237799c1",
+    "url": "https://raw.githubusercontent.com/integMET/mtbls-mztab-files/10d1adc9fcb03c183c2666e29917f638556da4cc/README.md"
+  },
+  "mw_catalog.duckdb": {
+    "bytes": 71577600,
+    "group": "main",
+    "role": "Aggregated study metadata and annotation audit",
+    "sha256": "85d95dcdaf1c5a16eec0d927c8902078a37bf3396448dd43afed9c2866d34d8e",
+    "url": "https://raw.githubusercontent.com/bmds-tue/metabo-search-research/296296cd65f577141bff37798ee0703f6b66386d/reproductions/workbench-refmet-overlap/workbench_refmet_only.duckdb"
+  },
+  "mw_method.txt": {
+    "bytes": 26912,
+    "group": "main",
+    "role": "Study table definition",
+    "sha256": "ef1114c9f6e5d086f5bd61ed54e19f00b65ae26f3a2afdc15a0c70a4454c0b61",
+    "url": "https://raw.githubusercontent.com/bmds-tue/metabo-search-research/296296cd65f577141bff37798ee0703f6b66386d/reproductions/workbench-refmet-overlap/run_refmet_only.py"
+  },
+  "mw_notes.txt": {
+    "bytes": 6168,
+    "group": "main",
+    "role": "Provenance",
+    "sha256": "6c8f4dfce6bf67288528b2f0c6ccbbc07a88207c2e14d68f38cf309a19e59542",
+    "url": "https://raw.githubusercontent.com/bmds-tue/metabo-search-research/296296cd65f577141bff37798ee0703f6b66386d/reproductions/workbench-refmet-overlap/README.md"
   },
   "pmid21657237.txt": {
     "bytes": 40820,
@@ -89,6 +299,13 @@
     "role": "Secondary transcription of the restricted Table S8 comparison",
     "sha256": "d43f1d29370807f5d12542b3d686027dcd81f1f26dc1e81bf8b23e61bc0032c0",
     "url": "https://raw.githubusercontent.com/rinaden/endometriosis-ECM/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/results/protein/EC_vs_EU_DEPs.csv"
+  },
+  "st585.txt": {
+    "bytes": 32346,
+    "group": "main",
+    "role": "Study coverage",
+    "sha256": "55b366f8b8c2fab88023f46aa9ad5193a6f5ac27a5f1cf6262b37a638fc5022e",
+    "url": "https://raw.githubusercontent.com/GnosisDA/JADBIO-evaluation/1589f589bf64511c1d50739d31fefcbced5a5e05/code_preprocessing/metabolomics/MS/ST000585.txt"
   },
   "storage.csv": {
     "bytes": 460317,

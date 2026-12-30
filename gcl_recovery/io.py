@@ -85,6 +85,7 @@ def fetch(key):
                     "240",
                     "--max-filesize",
                     str(d["bytes"]),
+                    *(["--range", "0-8191"] if d.get("group") == "header" else []),
                     "--output",
                     str(tmp),
                     d["url"],
@@ -97,7 +98,7 @@ def fetch(key):
 
 
 def verify(download=False):
-    for f in ("PLAN", "FOLLOWUP", "MIXING"):
+    for f in ("PLAN", "FOLLOWUP", "MIXING", "CONTEXT", "TIMED"):
         verify_note(f)
     for key, digest in REUSE.items():
         require(

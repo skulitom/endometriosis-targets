@@ -1,0 +1,8 @@
+{
+  "RNA_mapped_S4": 7252,
+  "core_genes_removed": 5,
+  "cycle_RNA_vs_lesion_protein_spearman_outside_core": 0.20567439860317938,
+  "matched_by": "exact annotated symbol after the shared probe mapping",
+  "meaning": "Descriptive ranks with variable support. Different studies and analytes. No adjustment of protein values for a participant's phase.",
+  "phase_model": "secretory minus proliferative in pathology-negative lining, two scan years"
+}

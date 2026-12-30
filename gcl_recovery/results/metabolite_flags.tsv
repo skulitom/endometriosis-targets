@@ -1,0 +1,18 @@
+archive	accession	lesion	reproductive	glutathione_or_product	stop_or_return	metabolite_and_stop	reproductive_and_stop	reproductive_and_metabolite	reproductive_metabolite_and_stop	has_name_set	named_GSH	named_GSSG	named_GCL_product	named_all_three
+MetaboLights inventory	MTBLS1014	False	True	True	False	False	False	True	False	NA	NA	NA	NA	NA
+MetaboLights inventory	MTBLS10318	False	True	False	True	False	True	False	False	NA	NA	NA	NA	NA
+MetaboLights inventory	MTBLS12325	False	True	True	False	False	False	True	False	NA	NA	NA	NA	NA
+MetaboLights inventory	MTBLS156	False	True	True	False	False	False	True	False	NA	NA	NA	NA	NA
+MetaboLights inventory	MTBLS2040	True	True	False	False	False	False	False	False	NA	NA	NA	NA	NA
+MetaboLights inventory	MTBLS321	False	True	False	True	False	True	False	False	NA	NA	NA	NA	NA
+MetaboLights inventory	MTBLS7424	False	True	True	False	False	False	True	False	NA	NA	NA	NA	NA
+MetaboLights inventory	MTBLS8621	True	True	False	False	False	False	False	False	NA	NA	NA	NA	NA
+Workbench human titles	ST000585	True	True	False	False	False	False	False	False	False	False	False	False	False
+Workbench human titles	ST001983	False	True	False	False	False	False	True	False	True	True	True	True	True
+Workbench human titles	ST002010	False	True	False	False	False	False	True	False	True	True	True	False	False
+Workbench human titles	ST002555	False	True	False	False	False	False	True	False	True	True	True	True	True
+Workbench human titles	ST003267	False	True	False	False	False	False	True	False	True	True	True	True	True
+Workbench human titles	ST003463	True	True	False	False	False	False	False	False	False	False	False	False	False
+Workbench human titles	ST003579	True	True	False	False	False	False	False	False	False	False	False	False	False
+Workbench human titles	ST003984	True	True	False	False	False	False	False	False	True	False	False	False	False
+Workbench human titles	ST004174	False	True	False	False	False	False	True	False	True	False	True	False	False
