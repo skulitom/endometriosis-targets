@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Human GCL evidence in endometriosis, covering lesion tissue, withdrawal in uterine organoids, and the missing measurements of glutathione recovery.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Can lesion cells rebuild glutathione? · Endometriosis research</title>
+<style>{{REPORT_STYLE}}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to findings</a>
+<header>
+  <div class="frame">
+    <div class="masthead">
+      <span><svg aria-hidden="true" width="38" height="24" viewBox="0 0 38 24"><circle cx="7" cy="12" r="6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M14 12h8l5-7m-5 7 5 7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="5" r="4" fill="currentColor"/><circle cx="30" cy="19" r="4" fill="currentColor"/></svg>Endometriosis research</span>
+      <span>30 December 2026</span>
+    </div>
+    <div class="hero">
+      <div class="hero-text">
+        <div class="eyebrow">Human evidence &nbsp; / &nbsp; Glutathione</div>
+        <h1>Do lesion cells take longer to rebuild glutathione?</h1>
+        <p><strong>We still can’t tell for either cell type.</strong> The studies we could verify do not track new production and replenishment after the same temporary treatment in lesion cells and healthy uterine and ovarian cells.</p>
+        <p class="fine">Exploratory analysis by Codex (OpenAI). No independent human review.</p>
+      </div>
+      <aside aria-label="What the evidence establishes">
+        <h2>What we can say</h2>
+        <p><b>Lesions</b>One whole-tissue study shows less of the catalytic part of GCL and more of its modifier. Cell-specific findings vary.</p>
+        <p><b>Uterine lining</b>Both components’ RNA levels fell after hormone withdrawal in a human organoid model.</p>
+        <p><b>Ovaries</b>Fluid measurements do not establish ovarian cell recovery or fertility protection.</p>
+      </aside>
+    </div>
+  </div>
+</header>
+<nav aria-label="In this report"><div class="frame">
+  <a href="#uterus">Uterine timing</a><a href="#lesions">Lesions</a><a href="#composition">Cell mix</a><a href="#ovary">Ovarian fluid</a><a href="#model">Model</a><a href="#records">Evidence</a>
+</div></nav>
+<noscript><p class="frame">This report uses offline JavaScript for its controls and data tables. <a href="{{REPORT_BASE}}README.md">Read the full static summary on GitHub</a>.</p></noscript>
+<main class="frame" id="main">
+<section class="spread" id="uterus">
+  <div class="intro">
+    <div class="eyebrow">01 &nbsp; / &nbsp; Timed human RNA</div>
+    <h2>What changed after the hormones stopped?</h2>
+    <p>Glutamate–cysteine ligase (GCL) starts the process of making glutathione. Its catalytic part, <strong>GCLC</strong>, carries out the reaction. Its modifier, <strong>GCLM</strong>, can increase activity.</p>
+    <p>In six human uterine epithelial organoid lines, both transcripts fell after hormone withdrawal. They started high relative to parallel cultures.</p>
+    <p class="caution">The study modeled menstruation and tissue regeneration. We could not confirm that donors were free of endometriosis. It does not measure recovery of glutathione after ferroptotic stress.</p>
+    <div class="sources"><a href="{{HORMONE_DOI}}">Nikolakopoulou et al.</a><a href="{{REPORT_BASE}}REPRODUCTIVE.md">Calculation</a></div>
+  </div>
+  <div class="panel">
+    <div class="line"><h3>Uterine organoid RNA</h3><label>Gene <select id="timed-gene" aria-label="Organoid gene"></select></label></div>
+    <fieldset class="pills"><legend>Compare each time with</legend>
+      <button id="prior" aria-pressed="true">Pre-withdrawal stage</button><button id="parallel" aria-pressed="false">Parallel cultures</button>
+    </fieldset>
+    <div class="chart" id="stage-plot"></div>
+    <div id="timed-facts" aria-live="polite"></div>
+    <p class="fine" id="timed-foot"></p>
+    <details><summary>Read the values for all five genes</summary>
+      <div class="scroll"><table id="time-table"><caption>Stage-specific ratios for the selected comparison</caption>
+      <thead><tr><th>Gene</th><th>Before</th><th>24 h</th><th>48 h</th></tr></thead><tbody></tbody></table></div>
+      <p class="fine">The preceding stage was progesterone differentiation. Parallel cultures had no added hormones. Times after further interventions are excluded. The published tables lack a parallel change contrast at 24 h. We have no test of the derived 48 h ratio to parallel cultures against 1.</p>
+    </details>
+  </div>
+</section>
+<section class="spread" id="lesions">
+  <div class="intro">
+    <div class="eyebrow">02 &nbsp; / &nbsp; Baseline comparisons</div>
+    <h2>Do both lesion cell types show the same change?</h2>
+    <p>An earlier study reported lower GCL protein in both lesion cell types, the supporting stromal cells and the epithelial cells that line glands. Its accessible abstract does not identify the subunit.</p>
+    <p>A second study separated the subunits in <strong>whole tissue</strong>. The reported ratios to control uterine tissue were 0.288 for GCLC and 1.915 for GCLM. It is unclear how much of either difference arises inside each cell type.</p>
+    <p>Switch studies to see how the reference changes the result. A ratio of 1 means the same estimated level.</p>
+    <div class="sources"><a href="{{CELLS_DOI}}">Purified cells</a><a href="{{BULK_SOURCE}}">Transcribed protein table</a></div>
+  </div>
+  <div class="panel">
+    <label class="stack">Study and measurement<select id="study"></select></label>
+    <p class="fine" id="study-desc"></p>
+    <div class="legend"><span><i class="dot"></i>GCLC</span><span><i class="square"></i>GCLM</span><span>Fold change · log scale</span></div>
+    <div class="chart" id="forest"></div>
+    <div id="study-rows" aria-live="polite"></div>
+    <p id="study-note" class="fine"></p>
+    <a class="link" id="study-link" href="{{REPORT_BASE}}RESULTS.md">Open the source table</a>
+  </div>
+</section>
+<section id="composition">
+  <div class="eyebrow">03 &nbsp; / &nbsp; GSE179640</div>
+  <h2>How much does the mix of cells matter?</h2>
+  <p class="lead">Consider the stromal and epithelial cells captured in a single-cell study. A sample with fewer gland cells can have a lower average even when the individual classes change little. Give both groups the same proportions to see how the RNA ratio moves.</p>
+  <div class="panel">
+    <div class="controls">
+      <label>Lesion site <select id="site"><option value="EcP">Peritoneal</option><option value="EcO">Ovarian</option></select></label>
+      <label>Gene <select id="mix-gene"><option>GCLC</option><option>GCLM</option></select></label>
+    </div>
+    <div class="split">
+      <div>
+        <div id="composition-bars"></div>
+        <div class="legend"><span><i class="square"></i>Epithelium</span><span><i class="dot"></i>Stroma</span></div>
+        <p class="fine" id="cell-count"></p>
+      </div>
+      <div>
+        <div class="metrics" aria-live="polite">
+          <div><span>As captured</span><b id="as-is"></b></div><div><span>Same mix</span><b id="as-if"></b></div>
+        </div>
+        <label class="range">Epithelial share in both groups <output id="percent" for="ep-share"></output></label>
+        <input type="range" min="0" max="100" step="0.001" id="ep-share" aria-label="Epithelial percentage in both groups">
+        <div class="switches"><button id="mix-reset">Use control proportions</button><button id="mix-test">Use lesion proportions</button></div>
+      </div>
+    </div>
+    <p class="fine">Both ratios compare mean RNA in the lesion with unrelated control lining. Captured cells do not measure tissue proportions. This exercise cannot correct the separate protein study. <a href="{{REPORT_BASE}}results/mixing.tsv">All estimates and six-class check</a></p>
+  </div>
+</section>
+<section class="spread" id="ovary">
+  <div class="intro">
+    <div class="eyebrow">04 &nbsp; / &nbsp; Human IVF samples</div>
+    <h2>What does the fluid around the egg tell us?</h2>
+    <p>One signal was tentatively assigned to γ-glutamylcysteine, the product of GCL. Its identity remains uncertain. The analysis compares 19 ovarian endometriosis profiles with 23 profiles from people in fertility care for other reasons.</p>
+    <p>In each group, the two largest readings account for nearly half the total. The data allow a large decrease or increase.</p>
+    <p class="caution">Fluid sampled at egg retrieval cannot tell us which cells produced the signal or whether ovarian function would be preserved.</p>
+    <div class="sources"><a href="{{FLUID_LINK}}">MTBLS8621</a><a href="{{REPORT_BASE}}results/fluid_check.json">Chemical checks</a></div>
+  </div>
+  <div class="panel">
+    <h3>Relative signal in follicular fluid</h3>
+    <p class="fine">Geometric means and approximate 95% intervals. Three ways of scaling the same 42 profiles.</p>
+    <div class="chart" id="fluid-plot"></div>
+    <table id="fluid-table"><caption>Endometriosis / clinical controls</caption><thead><tr><th>Scaling</th><th>Ratio</th><th>Interval</th></tr></thead><tbody></tbody></table>
+    <p class="fine">Welch intervals on log signals assume independent profiles. Matched characteristics and laboratory effects may matter. A range including 1 does not show equal response.</p>
+  </div>
+</section>
+<section id="model">
+  <div class="eyebrow amber">05 &nbsp; / &nbsp; Mathematical example only</div>
+  <h2>Can a smaller pool fill at the same pace?</h2>
+  <p class="lead">This example has a constant supply and a loss proportional to the pool. Both start with 60% of their own baseline missing. Change the supply and turnover and compare the amount restored with the fraction of the gap closed.</p>
+  <div class="panel example">
+    <div class="line"><h3>Artificial pools</h3><button id="restore">Reset example</button></div>
+    <div class="split model-grid">
+      <div>
+        <label class="range" for="supply">Supply <output id="rate" for="supply"></output></label>
+        <input type="range" min="0.25" max="1.5" step="0.05" value="0.5" id="supply">
+        <label class="range" for="turnover">Turnover <output id="loss" for="turnover"></output></label>
+        <input type="range" min="0.25" max="2" step="0.05" value="1" id="turnover">
+        <p class="fine">The reference has supply and turnover both set to 1. Units are arbitrary. No patient measurements enter this model.</p>
+        <div class="legend"><span><i class="dash"></i>Reference</span><span><i class="stroke"></i>Example</span></div>
+      </div>
+      <div>
+        <div class="pills"><button id="fraction" aria-pressed="true">Gap closed</button><button id="amount" aria-pressed="false">Pool amount</button></div>
+        <div class="chart" id="simulation"></div>
+      </div>
+    </div>
+    <p id="sim-note" aria-live="polite"></p>
+    <details><summary>Values and assumptions</summary>
+      <div class="scroll"><table id="simulation-table"><caption>Mathematical values in arbitrary units</caption><thead><tr><th>Quantity</th><th>Reference</th><th>Example</th></tr></thead><tbody></tbody></table></div>
+      <p class="fine">The prior steady level equals supply divided by turnover. The initial net gain equals 60% of supply. The half-return time equals ln(2) divided by turnover. This result depends on those assumptions. <a href="{{REPORT_BASE}}METHODS.md#what-the-model-can-identify">Equations and limitations</a></p>
+    </details>
+  </div>
+  <div class="readout">
+    <h3>Even a perfect recovery curve can hide new production.</h3>
+    <p>If one system makes 3 units and loses 1, while another makes 7 and loses 5, each gains 2. Glutathione can also change between reduced and oxidized forms. Separating new supply, recycling and loss needs independent evidence for each process.</p>
+  </div>
+</section>
+<section id="records">
+  <div class="eyebrow">06 &nbsp; / &nbsp; Study records</div>
+  <h2>Look up the evidence</h2>
+  <p class="lead">Search the selected studies, reviews and close calls. The archive search was limited. An absent study could change the answer. Source links require internet access.</p>
+  <div class="finder">
+    <label class="stack">Search study, cell type or result<input type="search" id="search" placeholder="Try GCLC, hormone, GSE212787 or fluid"></label>
+    <button id="clear" type="button">Clear</button>
+    <span id="count" role="status"></span>
+  </div>
+  <div id="entries"></div>
+  <button id="more">Show more records</button>
+</section>
+<section class="conclusion">
+  <div class="eyebrow">Research decision</div>
+  <h2>Keep GCL as a hypothesis.</h2>
+  <p>We need comparisons with the same exposure and verified withdrawal in both lesion cell types, unaffected uterine cells and appropriate ovarian cells. We need separate measurements over time for new synthesis, recycling, losses, reduced and oxidized pools and viable cell numbers.</p>
+  <p>Cell loss, regrowth, scarring, ovarian reserve and fertility each require direct evidence. These findings establish no safe treatment or cure.</p>
+  <div class="sources"><a href="{{REPORT_BASE}}README.md">Public analysis</a><a href="{{REPORT_BASE}}METHODS.md">Methods</a><a href="{{REPORT_BASE}}SOURCES.md">Sources and limits</a><a href="{{REPORT_BASE}}RESULTS.md">Data tables</a></div>
+</section>
+</main>
+<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision 3293554</div></footer>
+<script type="application/json" id="data">{{REPORT_DATA}}</script>
+<script>{{REPORT_SCRIPT}}</script>
+</body>
+</html>

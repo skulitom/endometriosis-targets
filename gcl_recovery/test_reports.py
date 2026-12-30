@@ -1,0 +1,93 @@
+"""Offline checks of both reader formats against the aggregate files."""
+
+import json
+import re
+import unittest
+from urllib.parse import urlsplit
+
+from pypdf import PdfReader
+
+from .reports import HOME, ROOT, make_data, render
+
+
+class ReadingCopies(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = make_data()
+        cls.html = (ROOT / "gcl-recovery.html").read_text(encoding="utf8")
+        cls.pdf = PdfReader(ROOT / "gcl-recovery.pdf")
+        cls.text = [" ".join(p.extract_text().split()) for p in cls.pdf.pages]
+
+    def test_offline_data(self):
+        self.assertEqual(render(), self.html)
+        payload = self.html.split('<script type="application/json" id="data">', 1)[
+            1
+        ].split("</script>", 1)[0]
+        self.assertEqual(json.loads(payload), self.data)
+        self.assertNotIn("<", payload)
+        self.assertNotRegex(
+            self.html, r"<(?:script|img|iframe|link)\b[^>]*\b(?:src|href)="
+        )
+        self.assertIn("connect-src 'none'", self.html)
+        self.assertEqual(len(self.data["evidence"]), 43)
+
+    def test_cardinality_and_clock(self):
+        self.assertEqual(len(self.data["studies"]), 8)
+        self.assertEqual(len(self.data["organoid"]), 5)
+        self.assertEqual(self.data["clocks"][0]["example"], "reference")
+        self.assertEqual(
+            self.data["clocks"][1]["example"], "lower supply, equal turnover"
+        )
+        for r in self.data["organoid"].values():
+            self.assertIsNone(r["parallel"][1])
+            self.assertAlmostEqual(
+                r["parallel"][0] * r["change"], r["parallel"][2], places=6
+            )
+        self.assertIn("Unavailable", self.text[1])
+        self.assertIn("ARTIFICIAL EXAMPLE", self.text[4])
+        self.assertIn("Mathematical example only", self.html)
+
+    def test_page_links(self):
+        self.assertEqual(len(self.text), 5)
+        self.assertEqual(len(self.pdf.outline), 5)
+        for i, p in enumerate(self.pdf.pages):
+            self.assertIn("No independent human review", self.text[i])
+            links = [a.get_object()["/A"]["/URI"] for a in p["/Annots"]]
+            self.assertIn(HOME + "README.md", links)
+            self.assertGreaterEqual(len(links), 5)
+            for url in links:
+                u = urlsplit(url)
+                self.assertEqual(u.scheme, "https")
+                if url.startswith(HOME):
+                    self.assertTrue(
+                        (ROOT / url[len(HOME) :].split("#")[0]).is_file(), url
+                    )
+        for key in re.findall(r'href="#([^"]+)"', self.html):
+            self.assertIn(f'id="{key}"', self.html)
+
+    def test_estimates_in_pdf(self):
+        t = self.text
+        study = self.data["studies"]
+        for g in ["GCLC", "GCLM"]:
+            v = study["protein"]["rows"][0][g]
+            self.assertIn(f"{v:.3f}×", t[0])
+            for row in study["donors"]["rows"]:
+                self.assertIn(f"{row[g]:.3f}×", t[2])
+        for z in self.data["organoid"].values():
+            for v in [*z["stage"][1:], z["parallel"][2], z["change"]]:
+                self.assertIn(f"{v:.3f}×", t[1])
+        for z in self.data["mixing"].values():
+            for k in ["observed_ratio", "fixed_reference_weights_ratio"]:
+                self.assertIn(f"{z['GCLC'][k]:.3f}×", t[2])
+        for z in self.data["fluid"]:
+            self.assertIn(f"{z['geometric_ratio']:.3f}×", t[3])
+            self.assertIn(f"{z['welch_low']:.3f}–{z['welch_high']:.3f}", t[3])
+
+    def test_fluids_and_tissues_remain_distinct(self):
+        self.assertIn("follicular fluid", self.text[3])
+        self.assertIn("25 of 26", self.text[3])
+        self.assertIn("28 of 28", self.text[3])
+        self.assertIn("hypothesis", self.text[4])
+        self.assertIn("no safe treatment or cure", self.text[4])
+        self.assertIn("ferroptotic stress", self.text[1])
+        self.assertIn("could not verify the original workbook", self.text[0])

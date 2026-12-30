@@ -1,0 +1,3 @@
+# Optional. The reader itself builds with Python's standard library.
+reportlab==4.4.9
+playwright==1.62.0

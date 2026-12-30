@@ -1,0 +1,344 @@
+"""Build the standalone reader from the public aggregate tables. Standard library only."""
+
+from __future__ import annotations
+
+import csv
+import json
+import math
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parent
+REVISION = "32935542399fc697ac11fc0ab743446208e65c79"
+HOME = (
+    "https://github.com/skulitom/endometriosis-targets/blob/"
+    + REVISION
+    + "/gcl_recovery/"
+)
+DOI = "https://doi.org/"
+HORMONE = DOI + "10.1016/j.stem.2026.04.005"
+ARTICLE = DOI + "10.1016/j.freeradbiomed.2017.04.362"
+GEO = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc="
+FLUID = "https://www.ebi.ac.uk/metabolights/MTBLS8621"
+PROTEIN = "https://github.com/rinaden/endometriosis-ECM/blob/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/results/protein/EC_vs_NC_DEPs.csv"
+GENES = {
+    "GCLC": "Catalytic subunit",
+    "GCLM": "Modifier subunit",
+    "GSS": "Second synthesis step",
+    "GSR": "Recycling",
+    "GPX4": "Lipid peroxide defense",
+}
+
+
+def rows(name, **filters):
+    with (ROOT / "results" / f"{name}.tsv").open(encoding="utf8", newline="") as f:
+        return [
+            r
+            for r in csv.DictReader(f, delimiter="\t")
+            if all(r[k] == str(v) for k, v in filters.items())
+        ]
+
+
+def one(name, **filters):
+    [record] = rows(name, **filters)
+    return record
+
+
+def numeric(row, *keys):
+    z = {k: float(row[k]) for k in keys}
+    if not all(math.isfinite(v) for v in z.values()):
+        raise ValueError("Invalid report input")
+    return z
+
+
+def meta(name):
+    return json.loads((ROOT / "results" / (name + ".json")).read_text())
+
+
+def make_data():
+    if meta("decision")["verified_joint_kinetic_comparisons_in_screen"] != 0:
+        raise ValueError("Reassess the entire narrative")
+    organoids = {}
+    for gene, description in GENES.items():
+        stages = [
+            float(one("organoid_stages", gene=gene, stage=k)["relative_to_P4_fold"])
+            for k in [1, 2, 3]
+        ]
+        controlled = {
+            k: one("organoid_control", gene=gene, source=k)
+            for k in ["3A", "3C", "derived"]
+        }
+        signal, change, final = [float(controlled[k]["fold"]) for k in controlled]
+        if (
+            not math.isclose(signal * change, final, rel_tol=1e-7)
+            or controlled["derived"]["source_BH"] != "NA"
+        ):
+            raise ValueError("Check organoid sources")
+        organoids[gene] = {
+            "name": description,
+            "stage": stages,
+            "parallel": [signal, None, final],
+            "change": change,
+            "q": float(controlled["3C"]["source_BH"]),
+        }
+
+    studies = {}
+
+    def save(key, title, source, description, note, entries):
+        studies[key] = {
+            "title": title,
+            "link": HOME + "results/" + source + ".tsv",
+            "description": description,
+            "note": note,
+            "rows": entries,
+        }
+
+    def both(label, n, c, m, bands=None):
+        return {
+            "label": label,
+            "n": n,
+            "GCLC": float(c),
+            "GCLM": float(m),
+            "bands": bands,
+        }
+
+    def paired(tag, cell, label):
+        a, b = [
+            one("cell_subunits", study=tag, lineage=cell, gene=g)
+            for g in ["GCLC", "GCLM"]
+        ]
+        return both(
+            label,
+            a["paired_people"] + " pairs"
+            if tag == "GSE179640"
+            else "12 vs 9, 4 paired",
+            a["fold"],
+            b["fold"],
+            [[float(d[k]) for k in ["low_fold", "high_fold"]] for d in [a, b]],
+        )
+
+    save(
+        "donors",
+        "Matched peritoneal cells",
+        "cell_subunits",
+        "GSE179640 · Peritoneal lesion RNA relative to the same person’s uterine lining. Seven people contributed to both cell groups.",
+        "Every range includes 1. These conservative ranges use the published model statistics. The uterine samples came from people with endometriosis.",
+        [
+            paired("GSE179640", "stromal_fibroblast", "Stromal cells"),
+            paired("GSE179640", "epithelial", "Gland epithelium"),
+        ],
+    )
+    save(
+        "protein",
+        "Whole-tissue protein",
+        "bulk_protein",
+        "Table S4 · Lesion tissue relative to control uterine lining in the study linked to GSE212787.",
+        "A secondary transcription of a group comparison. Lesions had less GCLC and more GCLM on average. The original workbook and individual intensities remain unverified. No separate cell values are available.",
+        [
+            both(
+                "Mixed tissue",
+                "Group estimates",
+                *(
+                    one("bulk_protein", gene=g)["protein_fold"]
+                    for g in ["GCLC", "GCLM"]
+                ),
+            )
+        ],
+    )
+    a, b = [
+        one("RNA_references", method="log2(normalized + 1)", subset="all", feature=g)
+        for g in ["GCLC", "GCLM"]
+    ]
+    save(
+        "RNA",
+        "Whole-tissue RNA",
+        "RNA_references",
+        "GSE212787 · Seven lesion, seven affected lining and six control lining profiles. Each comparison uses its own denominator.",
+        "Most of the modifier difference is already visible in affected uterine lining. Pairing is unverified. These RNA and whole-tissue protein results share a study context.",
+        [
+            both(title, n, a[key + "_fold"], b[key + "_fold"])
+            for key, title, n in [
+                ("EC_vs_NC", "Lesion / control", "7 vs 6 profiles"),
+                ("EU_vs_NC", "Affected / control lining", "7 vs 6 profiles"),
+                ("EC_vs_EU", "Lesion / affected lining", "7 vs 7 profiles"),
+            ]
+        ],
+    )
+    for key, site, label in [
+        ("peritoneal", "EcP", "Peritoneal"),
+        ("ovarian", "EcO", "Ovarian"),
+    ]:
+        a = []
+        for cell, display in [
+            ("Stromal", "Stromal cells"),
+            ("Epithelial", "Gland epithelium"),
+        ]:
+            r = one(
+                "pooled_split",
+                test=site,
+                reference="Ctrl",
+                metric="mean_expression",
+                cell=cell,
+            )
+            a.append(
+                both(
+                    display,
+                    f"{int(r['test_cells']):,} vs {int(r['reference_cells']):,} cells",
+                    r["C_ratio"],
+                    r["M_ratio"],
+                )
+            )
+        save(
+            key,
+            label + " cells vs pooled controls",
+            "pooled_split",
+            "GSE179640 · "
+            + label
+            + " lesion RNA relative to unrelated uterine controls, weighted by captured cells.",
+            (
+                "Only 30 ovarian lesion epithelial cells were captured. "
+                if site == "EcO"
+                else "For GCLC, the fraction of cells with a detectable signal was higher in both classes. "
+            )
+            + "Cells are clustered within people. Donor contributions cannot be reconstructed from these means.",
+            a,
+        )
+    save(
+        "mixed",
+        "Second stromal study",
+        "cell_subunits",
+        "GSE213216 · Peritoneal lesion stroma vs uterine stroma. Only four people supplied both sites.",
+        "Of nine uterine profiles, seven were from affected people and two were labeled non-ENDO. Both estimates are below 1. There is no corresponding epithelial contrast here.",
+        [paired("GSE213216", "stromal_fibroblast", "Stromal cells")],
+    )
+    r = [
+        one(
+            "primary_cultures",
+            study="GSE87809",
+            scale="log2(median ratio normalized + 1)",
+            feature=g,
+        )
+        for g in ["GCLC", "GCLM"]
+    ]
+    save(
+        "culture",
+        "Ovarian lesion stromal cultures",
+        "primary_cultures",
+        "GSE87809 · Cultured ovarian lesion stroma vs uterine stromal cultures from separate people.",
+        "The distributions overlap. Tissue site, disease and culture history could all contribute. This comparison lacks epithelial cells.",
+        [
+            both(
+                "Ovarian lesion stroma",
+                "4 vs 5 profiles",
+                *(v["relative_fold"] for v in r),
+            )
+        ],
+    )
+    save(
+        "phase",
+        "Menstrual phase in controls",
+        "cycle_controls",
+        "GSE51981 · Secretory relative to proliferative endometrium in people without reported pelvic pathology, accounting for scan year.",
+        "Lower GCLC and higher GCLM can occur without known endometriosis. Different people supplied the two phases. This analysis cannot adjust the phase of donors in another study.",
+        [
+            both(
+                "Secretory / proliferative",
+                "10 vs 17 profiles",
+                *(one("cycle_controls", feature=g)["fold"] for g in ["GCLC", "GCLM"]),
+            )
+        ],
+    )
+    comp = {}
+    for site in ["EcP", "EcO"]:
+        comp[site] = {}
+        for gene in ["GCLC", "GCLM"]:
+            r = one(
+                "mixing",
+                test=site,
+                reference="Ctrl",
+                gene=gene,
+                metric="mean_expression",
+                included="glands and stroma",
+            )
+            group = numeric(
+                r,
+                "observed_ratio",
+                "fixed_reference_weights_ratio",
+                "fixed_test_weights_ratio",
+            )
+            for cls in ["Stromal", "Epithelial"]:
+                v = one(
+                    "pooled_cells",
+                    test=site,
+                    reference="Ctrl",
+                    gene=gene,
+                    metric="mean_expression",
+                    cell=cls,
+                )
+                group[cls] = numeric(
+                    v, "reference_cells", "test_cells", "reference_value", "test_value"
+                )
+            comp[site][gene] = group
+    evidence = rows("evidence")
+    if len(evidence) != 43 or any(
+        urlsplit(r["link"]).scheme != "https"
+        or r["supports_target_kinetic_contrast"] != "False"
+        for r in evidence
+    ):
+        raise ValueError("Review conclusions and links")
+    fluid = [
+        numeric(
+            v,
+            "geometric_ratio",
+            "welch_low",
+            "welch_high",
+            "arithmetic_ratio",
+            "median_ratio",
+        )
+        for v in rows("fluid_product")
+    ]
+    return {
+        "organoid": organoids,
+        "studies": studies,
+        "mixing": comp,
+        "fluid": fluid,
+        "evidence": evidence,
+        "clocks": rows("artificial_clocks"),
+        "checks": meta("fluid_check"),
+    }
+
+
+def render():
+    data = make_data()
+    text = (ROOT / "reader.html.in").read_text(encoding="utf-8")
+    payload = json.dumps(
+        data, ensure_ascii=False, allow_nan=False, separators=(",", ":")
+    )
+    repl = {
+        "REPORT_DATA": payload.replace("<", r"\u003c").replace("&", r"\u0026"),
+        "REPORT_STYLE": (ROOT / "reader.css").read_text(encoding="utf-8"),
+        "REPORT_SCRIPT": (ROOT / "reader.js").read_text(encoding="utf-8"),
+        "REPORT_BASE": HOME,
+        "HORMONE_DOI": HORMONE,
+        "FLUID_LINK": FLUID,
+        "CELLS_DOI": ARTICLE,
+        "BULK_SOURCE": PROTEIN,
+    }
+    for k, v in repl.items():
+        if "{{" + k + "}}" not in text:
+            raise ValueError(k)
+        text = text.replace("{{" + k + "}}", v)
+    if "{{" in text:
+        raise ValueError("Missing text replacement")
+    return text
+
+
+def main():
+    text = render()
+    out = ROOT / "gcl-recovery.html"
+    out.write_text(text, encoding="utf8")
+    print("Wrote", out.name, out.stat().st_size, "bytes")
+
+
+if __name__ == "__main__":
+    main()

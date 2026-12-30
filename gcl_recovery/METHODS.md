@@ -104,3 +104,21 @@ python -m unittest discover -s gcl_recovery -t .
 The full build verifies 358 core inputs, plus 494 text files and 352 metabolite table headers if `--texts` is selected. Omitting `--texts` skips regeneration of the two `supplement_*.tsv` files and the three `metabolite_*` files. Remove `--fetch` for a cached rerun. Files are checked for length and SHA-256. Missing, changed or unexpected data trigger errors. Input scripts are inspected as text. Never run a retrieved study script. The metabolite catalog connection is read-only with external access and extension autoloading disabled. The specialized HPA 25.1 reader accepts only the pinned object. To independently verify the 76,086 endometrium and ovary rows before category filtering, install `rdata==1.1.0` and run `python -m gcl_recovery.verify_staining` with several GiB of free memory.
 
 TSV output uses nine significant digits unless the source reading is rounded more coarsely. Digest comparisons can be sensitive to numerical libraries and platform. Any discrepancy merits review. A clean rerun with fresh input downloads reproduced all 62 core and optional result files byte for byte on the tested system. This checks implementation and reproducibility, leaving evidence quality and biological interpretation open for independent review.
+
+## Reading copies
+
+[Illustrated PDF](gcl-recovery.pdf) · [Interactive HTML](gcl-recovery.html) · [HTML generator](reports.py) · [PDF generator](brief.py) · [Browser checks](check_reader.py)
+
+The two reading copies use the aggregate results at [revision 3293554](https://github.com/skulitom/endometriosis-targets/tree/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery). The PDF also reads the earlier [egg protein coverage](../glutathione/results/egg_genes.tsv). The interactives reproduce estimates and test arithmetic assumptions. No patient-specific predictions are made. All tables and graphics work offline. Only following a source link needs internet access.
+
+To rebuild the HTML from the checked-in results, run `python -m gcl_recovery.reports` with standard Python 3.12. For the optional PDF build and local browser checks, run the following from the repository root.
+
+```bash
+python -m pip install -r gcl_recovery/report-requirements.txt
+python -m gcl_recovery.brief
+python -m gcl_recovery.check_reader
+```
+
+The PDF uses ReportLab and static fonts. The tested build used the Debian packages `fonts-open-sans` 1.11-2 and `fonts-noto-core` 20201225-2 under `/usr/share/fonts/truetype`. Use `GCL_FONT_ROOT` to specify an equivalent parent directory. The default creation date is fixed at 30 December 2026 UTC. Changing the fonts, libraries or `SOURCE_DATE_EPOCH` can change the output digest. Open Sans is © 2010–2011 Google Corporation ([Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). Noto Serif is © Google Inc. and Google LLC ([SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)). The original report text and graphics are available under [CC BY 4.0](../LICENSE-docs.md). Third-party rights and source terms remain with the respective owners.
+
+The [optional Playwright check](check_reader.py) uses a locally installed `chromium` or Playwright’s Chromium. If neither is present, `python -m playwright install chromium` installs the latter. It tests all five genes, both references, eight study views, cell weighting, three fluid comparisons, simulation controls, search results, links, text bounds and attempted network requests at seven widths between 320 and 1,440 pixels. Passing a directory as the final argument saves screenshots there. The [standard tests](test_reports.py) verify the embedded data, PDF estimates and local source links without running a browser.

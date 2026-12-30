@@ -1,0 +1,757 @@
+"""Generate the five-page brief from aggregate results with ReportLab and static fonts."""
+
+import csv
+import math
+import os
+from pathlib import Path
+
+from reportlab.lib.colors import HexColor
+from reportlab.lib.utils import simpleSplit
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen import canvas
+
+from .reports import (
+    ARTICLE,
+    DOI,
+    FLUID,
+    GEO,
+    HOME,
+    HORMONE,
+    PROTEIN,
+    ROOT,
+    make_data,
+    one,
+)
+
+W, H = 612, 792
+M, END = 44, 568
+TW = END - M
+INK = "#142F36"
+SOFT = "#415B62"
+TEAL = "#00655F"
+BLUE = "#365B95"
+MINT = "#E2F2EC"
+SOFTGRAY = "#F0F4F3"
+SAND = "#F9EEE2"
+RUST = "#8C411F"
+LINE = "#C2D4D1"
+WHITE = "#FFFFFF"
+DARK = "#103338"
+GREEN = "#9AE1CB"
+EGGS = HOME.replace("/gcl_recovery/", "/glutathione/") + "results/egg_genes.tsv"
+
+
+def color(v):
+    return HexColor(v)
+
+
+class Report:
+    def __init__(self, dest):
+        path = Path(os.environ.get("GCL_FONT_ROOT", "/usr/share/fonts/truetype"))
+        for name, font in [
+            ("reg", "open-sans/OpenSans-Regular.ttf"),
+            ("bold", "open-sans/OpenSans-Bold.ttf"),
+            ("serif", "noto/NotoSerif-Regular.ttf"),
+        ]:
+            pdfmetrics.registerFont(TTFont(name, str(path / font)))
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        os.environ.setdefault("SOURCE_DATE_EPOCH", "1798588800")
+        self.page = canvas.Canvas(
+            str(dest), pagesize=(W, H), pageCompression=1, invariant=1
+        )
+        self.page.setCreator("Endometriosis research | Codex (OpenAI)")
+        self.page.setTitle("Do endometriosis lesions rebuild glutathione more slowly?")
+        self.page.setAuthor("Codex (OpenAI) | Exploratory research")
+        self.page.setSubject(
+            "Human GCL data, hormone withdrawal and the limits of inferring recovery"
+        )
+        self.data = make_data()
+        self.checks = []
+        self.num = 0
+
+    def rect(self, x, y, w, h, fill, r=5):
+        self.page.setFillColor(color(fill))
+        self.page.roundRect(x, H - y - h, w, h, r, stroke=0, fill=1)
+
+    def text(self, x, y, t, size=10.8, font="reg", fill=INK, anchor="left"):
+        w = pdfmetrics.stringWidth(t, font, size)
+        if anchor == "right":
+            x -= w
+        if anchor == "center":
+            x -= w / 2
+        if x < M - 0.1 or x + w > END + 0.1 or not 22 < y < H - 18:
+            self.checks.append((self.num, t, x, w, y))
+        self.page.setFont(font, size)
+        self.page.setFillColor(color(fill))
+        self.page.drawString(x, H - y, t)
+        return x + w
+
+    def rule(self, x, y, end, yy=None, c=LINE, thick=0.7):
+        self.page.setLineWidth(thick)
+        self.page.setStrokeColor(color(c))
+        self.page.line(x, H - y, end, H - (y if yy is None else yy))
+
+    def para(
+        self, y, txt, limit, x=M, width=TW, size=10.65, step=15.4, fill=SOFT, font="reg"
+    ):
+        lines = simpleSplit(txt, font, size, width)
+        for t in lines:
+            self.text(x, y, t, size, font, fill)
+            y += step
+        if y - step > limit + 0.01:
+            self.checks.append((self.num, txt[:35], y - step, limit))
+        return y
+
+    def links(self, y, items, start=M, size=8.6):
+        x = start
+        for label, url in items:
+            b = self.text(x, y, label, size, "bold", TEAL)
+            self.page.linkURL(
+                url,
+                (x, H - y - 3, b, H - y + size + 2),
+                relative=0,
+                thickness=0,
+            )
+            self.rule(x, y + 2.7, b, c=TEAL, thick=0.45)
+            x = b + 17
+
+    def begin(self, label):
+        self.num += 1
+        self.page.bookmarkPage(str(self.num))
+        self.page.addOutlineEntry(label, str(self.num))
+        self.text(M, 33, "ENDOMETRIOSIS    /    GCL AND GLUTATHIONE", 8.6, "bold", TEAL)
+        self.text(
+            END, 33, "30 DEC 2026    /    " + label.upper(), 8.4, "bold", SOFT, "right"
+        )
+        self.rule(M, 46, END)
+        self.rule(M, 747, END)
+        self.text(
+            M,
+            765,
+            "Codex (OpenAI)    /    Exploratory research    /    No independent human review",
+            8.15,
+            "reg",
+            SOFT,
+        )
+        self.links(765, [("Data and code", HOME + "README.md")], 424, 8.3)
+        self.text(END, 765, f"0{self.num}   /   05", 8.5, "bold", TEAL, "right")
+
+    def circle(self, x, y, r, fill):
+        self.page.setFillColor(color(fill))
+        self.page.circle(x, H - y, r, stroke=0, fill=1)
+
+    def arrow(self, x, y, end, c=TEAL):
+        self.rule(x, y, end, c=c, thick=1.5)
+        self.rule(end - 5, y - 4, end, y, c, 1.5)
+        self.rule(end - 5, y + 4, end, y, c, 1.5)
+
+    def heading(self, y, t, size=22):
+        self.text(M, y, t, size, "serif")
+
+    def point(self, y, t, desc, limit, shade=TEAL):
+        self.circle(M + 4, y - 4, 3.7, shade)
+        self.text(M + 18, y, t, 11.3, "bold", INK)
+        self.para(y + 17, desc, limit, M + 18, TW - 18, size=10.45, step=14.6)
+
+    def first(self):
+        self.begin("Research question")
+        self.rect(M, 62, TW, 184, DARK, 9)
+        self.text(
+            M + 19, 87, "HUMAN DATA    /    AFTER TREATMENT STOPS", 8.85, "bold", GREEN
+        )
+        self.text(M + 19, 124, "Do lesion cells take longer", 26, "serif", WHITE)
+        self.text(M + 19, 155, "to rebuild glutathione?", 26, "serif", WHITE)
+        self.text(
+            M + 19,
+            184,
+            "The evidence cannot tell us yet for either cell type.",
+            12.2,
+            "bold",
+            GREEN,
+        )
+        self.para(
+            205,
+            "None of the studies we could verify tracked both new production and replenishment after the same exposure in lesion cells, unaffected uterine cells and healthy ovarian cells.",
+            234,
+            M + 19,
+            TW - 38,
+            10.9,
+            15.6,
+            "#EBF9F4",
+        )
+        self.heading(283, "The first step in making glutathione", 18.8)
+        self.para(
+            306,
+            "Glutathione helps protect cells against oxidative damage. Glutamate–cysteine ligase (GCL) makes an intermediate. A second enzyme, GSS, adds glycine to finish the molecule.",
+            330,
+        )
+        for x, w, t, tag in [
+            (44, 148, "Glutamate + cysteine", "Starting materials"),
+            (224, 167, "γ-glutamylcysteine", "GCL product"),
+            (423, 145, "Glutathione (GSH)", "Reduced pool"),
+        ]:
+            self.rect(x, 347, w, 55, MINT if x == 224 else SOFTGRAY)
+            self.text(x + w / 2, 369, t, 10.1, "bold", INK, "center")
+            self.text(x + w / 2, 387, tag, 9.1, "reg", SOFT, "center")
+        for x, label in [(196, "GCL"), (395, "GSS")]:
+            self.text(x + 12, 366, label, 8, "bold", TEAL, "center")
+            self.arrow(x, 377, x + 24)
+        self.para(
+            422,
+            "Cells can also recycle oxidized glutathione back to GSH. Either route can raise GSH. A higher level alone does not reveal how much the cell made.",
+            445,
+        )
+        self.heading(480, "The two parts of GCL point in different directions", 17.6)
+        self.text(
+            M,
+            502,
+            "Whole lesion tissue relative to control uterine lining   /   protein abundance",
+            10,
+            "bold",
+            SOFT,
+        )
+        r = self.data["studies"]["protein"]["rows"][0]
+        for gene, title, x, shade, back in [
+            ("GCLC", "Catalytic subunit", M, TEAL, MINT),
+            ("GCLM", "Modifier subunit", 312, RUST, SAND),
+        ]:
+            self.rect(x, 516, 256, 66, back)
+            self.text(x + 13, 539, gene, 12, "bold", shade)
+            self.text(x + 13, 561, title, 10.1, "reg", INK)
+            self.text(x + 241, 558, f"{r[gene]:.3f}×", 22, "serif", shade, "right")
+        self.para(
+            603,
+            "GCLC catalyzes the reaction. GCLM can increase its activity. The balance depends on how the proteins assemble, the substrates available and other factors. The protein estimates come from a public transcription. We could not verify the original workbook or individual measurements.",
+            636,
+            size=10.35,
+            step=14.8,
+        )
+        self.rule(M, 650, END)
+        self.para(
+            670,
+            "An earlier human study reported lower GCL protein in both stromal support cells and gland-lining epithelial cells from lesions. The accessible abstract leaves the subunit unspecified. Neither study measured how quickly those cells replenished glutathione.",
+            706,
+            size=10.45,
+            step=15,
+            fill=INK,
+        )
+        self.links(
+            728,
+            [
+                ("Purified human cells", ARTICLE),
+                ("Whole-tissue table", PROTEIN),
+                ("GCL biochemistry", DOI + "10.1021/bi200708w"),
+                ("Source coverage", HOME + "SOURCES.md"),
+            ],
+        )
+        self.page.showPage()
+
+    def timed(self):
+        self.begin("Uterine timing")
+        self.heading(85, "A fall from a high starting point")
+        self.para(
+            111,
+            "In six human uterine epithelial organoid lines, RNA for both parts of GCL declined after hormone withdrawal. The same experiment looks different when we compare with parallel cultures that had no added hormones.",
+            150,
+            size=11.2,
+            step=16.3,
+            fill=INK,
+        )
+        self.text(M, 179, "GCLC RNA    /    TWO REFERENCES", 9.2, "bold", TEAL)
+        self.text(
+            END,
+            179,
+            "Both plots use the same vertical scale",
+            9.1,
+            "reg",
+            SOFT,
+            "right",
+        )
+        d = self.data["organoid"]
+        for x, key, label in [
+            (M, "stage", "Relative to the preceding stage"),
+            (M + 268, "parallel", "Relative to parallel cultures"),
+        ]:
+            self.rect(x, 191, 256, 185, SOFTGRAY)
+            self.text(x + 12, 212, label, 10.45, "bold")
+            left = x + 32
+            end = x + 245
+
+            def y(v):
+                return 346 - 35 * v
+
+            for tick in [0, 1, 2, 3]:
+                self.rule(
+                    left,
+                    y(tick),
+                    end,
+                    c=SOFT if tick == 1 else LINE,
+                    thick=0.8 if tick == 1 else 0.5,
+                )
+                self.text(left - 6, y(tick) + 3, f"{tick}×", 8.2, "reg", SOFT, "right")
+            for i, (stage, val) in enumerate(
+                zip(["Before", "24 h", "48 h"], d["GCLC"][key], strict=True)
+            ):
+                cx = left + (end - left) * (i + 0.5) / 3
+                if val is None:
+                    self.text(cx, 289, "Unavailable", 8.15, "bold", RUST, "center")
+                else:
+                    self.rect(
+                        cx - 17, y(val), 34, 346 - y(val), TEAL if i else "#577476", 1
+                    )
+                    self.text(cx, y(val) - 6, f"{val:.3f}×", 9.3, "bold", INK, "center")
+                self.text(cx, 365, stage, 9.4, "bold", SOFT, "center")
+        self.para(
+            397,
+            "The 48-hour estimate is 47% of the previous stage yet 126% of the parallel culture estimate. The second ratio is derived from the authors’ model. Its uncertainty is unknown. These RNA measurements cannot tell us whether GSH rose or fell.",
+            429,
+            size=10.55,
+            step=14.9,
+        )
+        self.heading(463, "Where the rest of the pathway fits", 17.4)
+        centers = [M, 274, 339, 409, 480, END - 5]
+        for i, title in enumerate(
+            [
+                "RNA and role",
+                "24 h / prior",
+                "48 h / prior",
+                "48 h / parallel",
+                "Change¹",
+                "Adj. p¹",
+            ]
+        ):
+            self.text(
+                centers[i], 489, title, 8.75, "bold", SOFT, "right" if i else "left"
+            )
+        self.rule(M, 497, END)
+        for j, (g, z) in enumerate(d.items()):
+            y0 = 515 + 23 * j
+            if j < 2:
+                self.rect(M, y0 - 14, TW, 21, MINT, 1)
+            self.text(M + 4, y0, g, 9.35, "bold", TEAL if j < 2 else INK)
+            self.text(M + 48, y0, z["name"], 9.2, "reg", INK)
+            for x, v in zip(
+                centers[1:-1],
+                [*z["stage"][1:], z["parallel"][2], z["change"]],
+                strict=True,
+            ):
+                self.text(x, y0, f"{v:.3f}×", 9.35, "reg", INK, "right")
+            self.text(centers[-1], y0, f"{z['q']:.3g}", 9.35, "reg", INK, "right")
+        self.rule(M, 618, END)
+        self.para(
+            635,
+            "¹ Change compares the 48-hour fold change on the hormone schedule with the parallel fold change. Adjusted p values apply only to that comparison across 17,438 genes. Earlier-stage ratios use a separate fit. No direct test of the final level was available.",
+            664,
+            size=9.3,
+            step=13.1,
+        )
+        self.rect(M, 674, TW, 36, SAND)
+        self.para(
+            689,
+            "The study modeled menstruation. It did not test recovery after ferroptotic stress. We could not confirm that the donors were free of endometriosis.",
+            704,
+            M + 10,
+            TW - 20,
+            9.5,
+            13.2,
+            RUST,
+            "bold",
+        )
+        self.links(
+            728,
+            [
+                ("Nikolakopoulou et al. (2026)", HORMONE),
+                ("Stage values", HOME + "results/organoid_stages.tsv"),
+                ("Parallel model", HOME + "results/organoid_control.tsv"),
+                ("Calculation", HOME + "REPRODUCTIVE.md"),
+            ],
+        )
+        self.page.showPage()
+
+    def intervals(self, entries, y0, gap, columns, log_range=2):
+        left, right = columns
+
+        def scale(v):
+            return (right + left) / 2 + (right - left) * math.log2(v) / (2 * log_range)
+
+        low = y0 + gap * (len(entries) - 1) + 12
+        for n in range(-log_range, log_range + 1):
+            x = scale(2**n)
+            self.page.setDash([3, 2] if n == 0 else [])
+            self.rule(
+                x, y0 - 13, x, low, SOFT if n == 0 else LINE, 0.9 if n == 0 else 0.55
+            )
+            self.page.setDash([])
+            self.text(
+                x,
+                low + 15,
+                {-2: "¼×", -1: "½×", 0: "1×", 1: "2×", 2: "4×"}[n],
+                8.6,
+                "bold" if n == 0 else "reg",
+                SOFT,
+                "center",
+            )
+        for j, (name, z, bands, shade) in enumerate(entries):
+            cx = scale(z)
+            y = y0 + gap * j
+            lo, hi = bands
+            self.text(M, y + 3, name, 9.7, "bold", INK)
+            self.rule(scale(lo), y, scale(hi), c=shade, thick=2.1)
+            for v in [lo, hi]:
+                x = scale(v)
+                self.rule(x, y - 3.8, x, y + 3.8, shade, 1.3)
+            if shade == TEAL:
+                self.circle(cx, y, 4.6, shade)
+            else:
+                self.rect(cx - 4.3, y - 4.3, 8.6, 8.6, shade, 0)
+            self.text(484, y + 3, f"{z:.3f}×", 9.8, "bold", shade, "right")
+            self.text(END, y + 3, f"{lo:.3f}–{hi:.3f}", 9.3, "reg", SOFT, "right")
+
+    def lesion(self):
+        self.begin("Lesion cells")
+        self.heading(85, "What changes when we separate the cells?", 20.85)
+        self.para(
+            111,
+            "One study compared peritoneal lesions with uterine lining from the same people. In each cell type, the average GCLC RNA estimate was close to 1. The data remain compatible with meaningful differences in either direction.",
+            150,
+            size=11.1,
+            step=16.2,
+            fill=INK,
+        )
+        self.text(
+            M,
+            175,
+            "PERITONEAL LESION / OWN UTERINE LINING    ·    RNA",
+            9.15,
+            "bold",
+            TEAL,
+        )
+        self.text(484, 175, "Estimate", 8.7, "bold", SOFT, "right")
+        self.text(END, 175, "Range", 8.7, "bold", SOFT, "right")
+        self.rule(M, 184, END)
+        entries = []
+        for i, cell in enumerate(self.data["studies"]["donors"]["rows"]):
+            for j, (g, shade) in enumerate([("GCLC", TEAL), ("GCLM", RUST)]):
+                entries.append(
+                    (
+                        ["Stroma", "Glands"][i] + "   /   " + g,
+                        cell[g],
+                        cell["bands"][j],
+                        shade,
+                    )
+                )
+        self.intervals(entries, 205, 26, (174, 416))
+        self.para(
+            334,
+            "Log scale. There were eight stromal pairs and seven epithelial pairs, with seven people in both groups. The ranges are conservative sensitivity estimates from the published model statistics. All include 1. The uterine samples came from people with endometriosis.",
+            367,
+            size=10.15,
+            step=14.6,
+        )
+        self.heading(405, "The mix of cells can shift the result", 18.3)
+        self.para(
+            429,
+            "In the same study, we compared pooled lesion cells with uterine cells from unrelated controls. We then recalculated each mean using the same proportions of gland and stromal cells as in the control sample.",
+            465,
+        )
+        self.rect(M, 478, TW, 96, SOFTGRAY)
+        for label, x in [
+            ("GCLC RNA", M + 12),
+            ("As captured", 217),
+            ("Control mix¹", 337),
+            ("Lesion gland cells", END - 12),
+        ]:
+            self.text(
+                x, 498, label, 9.05, "bold", SOFT, "left" if x == M + 12 else "right"
+            )
+        self.rule(M + 12, 506, END - 12)
+        for i, (id, label) in enumerate([("EcP", "Peritoneal"), ("EcO", "Ovarian")]):
+            z = self.data["mixing"][id]["GCLC"]
+            y = 529 + 27 * i
+            self.text(M + 12, y, label, 10.6, "bold", INK)
+            self.text(217, y, f"{z['observed_ratio']:.3f}×", 11.1, "reg", INK, "right")
+            self.arrow(234, y - 4, 260)
+            self.text(
+                337,
+                y,
+                f"{z['fixed_reference_weights_ratio']:.3f}×",
+                11.15,
+                "bold",
+                TEAL,
+                "right",
+            )
+            self.text(
+                END - 12,
+                y,
+                f"{int(z['Epithelial']['test_cells']):,}",
+                10.75,
+                "bold",
+                RUST if i else INK,
+                "right",
+            )
+        self.para(
+            594,
+            "¹ Both groups use the control proportions. This is a sensitivity check using captured cells. It cannot recover true tissue proportions or adjust the separate protein study. Only 30 ovarian lesion epithelial cells contributed to the ovarian calculation.",
+            630,
+            size=10.15,
+            step=14.7,
+        )
+        phase = self.data["studies"]["phase"]["rows"][0]
+        self.rule(M, 641, END)
+        self.point(
+            663,
+            "Menstrual phase can produce a similar pattern",
+            f"In uterine samples without reported pelvic pathology, secretory versus proliferative tissue had {phase['GCLC']:.3f}× the GCLC RNA and {phase['GCLM']:.3f}× the GCLM RNA. Different people supplied the two phases.",
+            712,
+            RUST,
+        )
+        self.links(
+            728,
+            [
+                ("GSE179640", GEO + "GSE179640"),
+                ("Matched estimates", HOME + "results/cell_subunits.tsv"),
+                ("Cell proportions", HOME + "results/mixing.tsv"),
+                ("Phase comparison", HOME + "results/cycle_controls.tsv"),
+            ],
+        )
+        self.page.showPage()
+
+    def ovary(self):
+        self.begin("Ovarian evidence")
+        self.heading(85, "A possible trace in fluid around the egg")
+        self.para(
+            111,
+            "One signal in human follicular fluid was tentatively assigned to γ-glutamylcysteine, the product of GCL. The measured mass fits, but it cannot verify the molecule’s identity. The signal came from fluid collected at egg retrieval.",
+            150,
+            size=11.1,
+            step=16.2,
+            fill=INK,
+        )
+        self.text(
+            M, 176, "OVARIAN ENDOMETRIOSIS / INFERTILITY CONTROLS", 9.1, "bold", TEAL
+        )
+        self.text(484, 176, "Ratio", 8.7, "bold", SOFT, "right")
+        self.text(END, 176, "95% interval", 8.7, "bold", SOFT, "right")
+        self.rule(M, 185, END)
+        entries = []
+        for name, z in zip(
+            ["Reported scale", "Median-ratio scaling", "Total scaling"],
+            self.data["fluid"],
+            strict=True,
+        ):
+            entries.append(
+                (name, z["geometric_ratio"], (z["welch_low"], z["welch_high"]), TEAL)
+            )
+        self.intervals(entries, 208, 33, (183, 417))
+        self.para(
+            325,
+            "These are three analyses of the same 19 case and 23 control profiles. The controls were in fertility care for male or tubal factors. Approximate Welch intervals for geometric mean ratios assume independent profiles. The horizontal scale is logarithmic.",
+            359,
+            size=10.3,
+            step=14.8,
+        )
+        z = self.data["fluid"][0]
+        self.rect(M, 377, TW, 79, SAND)
+        self.text(
+            M + 13,
+            398,
+            "The uncertainty is large enough to change the interpretation.",
+            11,
+            "bold",
+            RUST,
+        )
+        self.para(
+            418,
+            f"The unscaled interval spans {z['welch_low']:.2f}× to {z['welch_high']:.2f}×. In each group, the two largest values account for nearly half the signal. The ratio is {z['median_ratio']:.2f}× for medians and {z['arithmetic_ratio']:.2f}× for arithmetic means. We cannot infer equivalence.",
+            449,
+            M + 13,
+            TW - 26,
+            10.3,
+            14.3,
+            INK,
+        )
+        self.heading(494, "What the ovarian cells themselves show", 18.35)
+        gr = one("ovarian_coverage", cell="granulosa", minimum_profiles=10)
+        st = one("ovarian_coverage", cell="stroma", minimum_profiles=10)
+        self.point(
+            522,
+            "Ovarian atlas  /  RNA",
+            f"Both genes had positive average RNA in {gr['both_positive_means']} of {gr['donor_codes']} granulosa and {st['both_positive_means']} of {st['donor_codes']} stromal donor codes. A positive group mean does not establish that both proteins occur in every cell.",
+            574,
+        )
+        with (ROOT.parent / "glutathione" / "results" / "egg_genes.tsv").open(
+            encoding="utf8", newline=""
+        ) as f:
+            eggs = {
+                (r["stage"], r["gene"]): r
+                for r in csv.DictReader(f, delimiter="\t")
+                if r["subset"] == "author analysis"
+            }
+
+        def count(key):
+            r = eggs[key, "GCLC"]
+            if eggs[key, "GCLM"]["present_in_matrix"] != "False":
+                raise ValueError("Recheck oocyte matrix")
+            return f"{r['eggs_with_values']} of {r['n_eggs']}"
+
+        self.point(
+            594,
+            "Human eggs  /  protein coverage",
+            f"GCLC had values in {count('GV')} immature eggs and {count('IVO-MII')} eggs matured in vivo in the retained analysis. GCLM was missing from that matrix. Its absence from the file is inconclusive.",
+            644,
+        )
+        self.rule(M, 655, END)
+        self.para(
+            675,
+            "These observations give no timing information. Follicular fluid cannot identify the producing cells or establish intracellular recovery. Effects on ovarian reserve, egg competence and fertility remain unknown.",
+            710,
+            size=10.85,
+            step=15.2,
+            fill=INK,
+        )
+        self.links(
+            728,
+            [
+                ("MTBLS8621", FLUID),
+                ("Chemical checks", HOME + "results/fluid_check.json"),
+                ("Fluid results", HOME + "results/fluid_product.tsv"),
+                ("Ovarian cells", HOME + "results/ovarian_coverage.tsv"),
+                ("Human eggs", EGGS),
+            ],
+        )
+        self.page.showPage()
+
+    def final(self):
+        self.begin("Recovery model")
+        self.heading(85, "Can a smaller pool refill just as quickly?")
+        self.para(
+            111,
+            "Imagine two pools that have each lost 60% of their own starting amount. Supply is constant and loss is proportional to the amount left. Give one pool half the supply but the same turnover. Both close half their starting gap at the same time.",
+            148,
+            size=11.1,
+            step=16.2,
+            fill=INK,
+        )
+        self.text(
+            M, 177, "ARTIFICIAL EXAMPLE    /    ARBITRARY UNITS", 9.15, "bold", RUST
+        )
+        for x, txt, c in [(326, "Reference", RUST), (431, "Half the supply", TEAL)]:
+            if c == RUST:
+                self.page.setDash([5, 3])
+            self.rule(x, 174, x + 19, c=c, thick=2.2)
+            self.page.setDash([])
+            self.text(x + 24, 177, txt, 9.3, "bold", SOFT)
+        for i, label in enumerate(
+            ["Amount in the pool", "Fraction of starting gap closed"]
+        ):
+            x = M + i * 268
+            self.rect(x, 191, 256, 196, SOFTGRAY)
+            self.text(x + 13, 212, label, 10.65, "bold")
+
+            def a(t, offset=x):
+                return offset + 39 + 49 * t
+
+            def b(p):
+                return 342 - 106 * p
+
+            for r in [0, 0.25, 0.5, 0.75, 1]:
+                self.rule(a(0), b(r), a(4), c=LINE, thick=0.5)
+                self.text(
+                    a(0) - 6,
+                    b(r) + 3,
+                    f"{r:.0%}" if i else f"{r:g}",
+                    8.1,
+                    "reg",
+                    SOFT,
+                    "right",
+                )
+            for tick in range(5):
+                self.text(a(tick), 358, str(tick), 8.2, "reg", SOFT, "center")
+            self.text(a(2), 375, "Time after removal", 8.85, "bold", SOFT, "center")
+            for k, c in [(1, TEAL), (0, RUST)]:
+                z = self.data["clocks"][k]
+                base = float(z["baseline"])
+                turn = float(z["turnover"])
+                line = self.page.beginPath()
+                for j in range(201):
+                    t = 4 * j / 200
+                    v = (
+                        1 - math.exp(-turn * t)
+                        if i
+                        else base * (1 - 0.6 * math.exp(-turn * t))
+                    )
+                    fn = line.moveTo if j == 0 else line.lineTo
+                    fn(a(t), H - b(v))
+                self.page.setDash([5, 3] if k == 0 else [])
+                self.page.setStrokeColor(color(c))
+                self.page.setLineWidth(1.9 if k == 0 else 2.9)
+                self.page.drawPath(line, stroke=1, fill=0)
+                self.page.setDash([])
+                self.circle(
+                    a(math.log(2) / turn),
+                    b(0.5 if i else 0.7 * base),
+                    3.1 if k == 0 else 4.5,
+                    c,
+                )
+        self.para(
+            408,
+            "The points mark half-return. The curves on the right overlap. Changing turnover can make the lower-supply pool return more slowly or more quickly. No human recovery rates enter this model.",
+            438,
+            size=10.3,
+            step=14.6,
+        )
+        self.heading(467, "What would resolve the question?", 18.4)
+        self.point(
+            496,
+            "Compare the same recovery window across cells",
+            "We need both lesion cell types, unaffected uterine cells and relevant healthy ovarian cells after a common exposure with a verified end. Include parallel controls and record hormonal state.",
+            546,
+        )
+        self.point(
+            561,
+            "Measure new synthesis and replenishment separately",
+            "Trace newly made molecules over time and measure reduced and oxidized glutathione, recycling, uptake and losses. Account for cell death so that changing cell numbers cannot mimic recovery.",
+            609,
+        )
+        self.point(
+            626,
+            "Check what happens to tissue and fertility",
+            "Cell loss alone cannot demonstrate durable clearance. Regrowth, scarring, tissue function, ovarian reserve and fertility each need independent follow-up.",
+            674,
+        )
+        self.rect(M, 683, TW, 25, DARK)
+        self.text(
+            M + 12,
+            700,
+            "GCL remains a hypothesis. These findings establish no safe treatment or cure.",
+            10.65,
+            "bold",
+            WHITE,
+        )
+        self.links(
+            728,
+            [
+                ("Recovery equations", HOME + "METHODS.md#what-the-model-can-identify"),
+                ("Model values", HOME + "results/artificial_clocks.tsv"),
+                ("Missing comparisons", HOME + "results/estimability.tsv"),
+                ("Evidence ledger", HOME + "results/evidence.tsv"),
+            ],
+        )
+        self.page.showPage()
+
+    def build(self):
+        self.first()
+        self.timed()
+        self.lesion()
+        self.ovary()
+        self.final()
+        if self.checks:
+            raise ValueError(self.checks)
+        self.page.save()
+
+
+if __name__ == "__main__":
+    out = ROOT / "gcl-recovery.pdf"
+    Report(out).build()
+    print("Wrote", out.name, out.stat().st_size, "bytes")

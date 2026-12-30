@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Human GCL evidence in endometriosis, covering lesion tissue, withdrawal in uterine organoids, and the missing measurements of glutathione recovery.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Can lesion cells rebuild glutathione? · Endometriosis research</title>
+<style>:root{
+  --ink:#162f36;--dark:#0e3035;--sub:#405c63;--main:#006761;--mint:#a2e2cd;
+  --warm:#974425;--pale:#e4f2ed;--soft:#f4f7f5;--white:#fff;--faint:#c8d9d6;
+  --font:"Open Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"Noto Serif",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{background:var(--soft);color:var(--ink);font:16px/1.58 var(--font);font-variant-numeric:tabular-nums}
+body,h1,h2,h3,p,fieldset,legend,figure{margin:0;padding:0}
+body{overflow-wrap:break-word}
+.frame{width:min(1120px,calc(100% - 88px));margin:auto}
+.skip{position:absolute;left:15px;top:-90px;background:#fff;padding:12px}
+.skip:focus{top:10px}
+a{color:var(--main);text-decoration-thickness:1px;text-underline-offset:.21em}
+a:hover{color:var(--warm)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ce7f32;outline-offset:4px}
+header{background:var(--dark);color:white}
+.masthead,.line,.controls,.finder,.range{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.masthead{padding:25px 0 22px;border-bottom:1px solid #45656a;font-size:.87rem}
+.masthead span:first-child{font-weight:700;display:flex;align-items:center;gap:12px;letter-spacing:.02em}
+.masthead span:last-child{color:#ceE4df}
+.masthead svg{color:var(--mint)}
+.hero,.spread,.split{display:grid;align-items:start;gap:clamp(30px,5vw,78px)}
+.hero{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);padding:58px 0 56px;align-items:center}
+.eyebrow{font-size:.77rem;line-height:1.5;font-weight:750;letter-spacing:.135em;text-transform:uppercase;color:var(--main);margin-bottom:15px}
+header .eyebrow,.conclusion .eyebrow{color:var(--mint)}
+h1,h2{font-family:var(--display);letter-spacing:-.042em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.5rem,4.37vw,3.7rem);line-height:1.12;max-width:675px}
+h2{font-size:clamp(1.8rem,2.8vw,2.5rem);line-height:1.19}
+h3{font-size:1.1rem;line-height:1.4;letter-spacing:-.022em}
+p{margin-top:16px}
+.hero-text>p:first-of-type{color:#daede9;font-size:1.09rem;max-width:610px}
+.hero strong{color:white}
+.fine{color:var(--sub);font-size:.875rem;line-height:1.55}
+header .fine{color:#b3ceca;font-size:.81rem}
+aside{padding-left:32px;border-left:1px solid #506e72}
+aside h2{font-size:1.57rem;letter-spacing:-.018em}
+aside p{color:#ddedeb;font-size:.92rem;line-height:1.55}
+aside b{display:block;color:var(--mint);margin-bottom:2px}
+nav{background:white;border-bottom:1px solid var(--faint)}
+nav>div{display:flex;flex-wrap:wrap;gap:0 30px}
+nav a{padding:15px 0;font-size:.89rem;text-decoration:none;font-weight:690}
+section{padding:59px 0;border-bottom:1px solid var(--faint);scroll-margin-top:10px}
+.spread{grid-template-columns:minmax(0,.87fr) minmax(0,1.32fr)}
+.intro p,.lead,.readout p{color:var(--sub)}
+strong{color:var(--ink)}
+.lead{max-width:795px;margin-bottom:25px}
+.caution{padding-left:16px;border-left:3px solid #bf6946;font-size:.93rem}
+.sources{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:24px}
+.sources a,.link{font-size:.88rem;font-weight:bold}
+.panel{background:var(--white);padding:clamp(18px,2.6vw,32px);border:1px solid var(--faint);border-radius:15px;min-width:0;box-shadow:0 3px 6px #203d3904}
+.panel>.link{display:inline-block;margin-top:10px}
+.panel fieldset{border:0;min-inline-size:0;margin-top:17px}
+legend,label,summary,button,select,input{font:600 .88rem/1.45 var(--font);color:var(--ink)}
+input,button,select{padding:10px 13px;background:white;border:1px solid #9eb7b5;border-radius:7px;max-width:100%;min-height:42px}
+input,select{font-size:1rem;font-weight:500}
+label:not(.stack,.range){display:flex;flex-wrap:wrap;align-items:center;gap:10px;max-width:100%}
+.stack{display:grid;gap:7px;grid-template-columns:minmax(0,1fr)}
+.stack select{width:100%;text-overflow:ellipsis}
+button,select,summary,input[type=range]{cursor:pointer}
+button{font-weight:650;color:var(--main)}
+button:disabled{cursor:default}
+button:hover,summary:hover{color:var(--warm);background:#fbf6f0}
+button[aria-pressed=true]{color:white;background:var(--main);border-color:var(--main)}
+button[hidden]{display:none}
+legend{margin-bottom:8px;color:var(--sub);font-size:.82rem}
+.pills,.switches,.legend,.sources,.metrics{display:flex;align-items:center;flex-wrap:wrap}
+.pills,.switches{gap:7px}
+.pills button,.switches button{font-size:.84rem;min-height:40px}
+.legend{gap:9px 20px;color:var(--sub);font-size:.82rem;margin:18px 0 5px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.dot,.square{display:block;width:10px;height:10px;flex:none}
+.dot{border-radius:50%;background:var(--main)}
+.square{background:var(--warm)}
+.chart{min-width:0;margin:16px 0 4px}
+.chart svg{width:100%;display:block;overflow:visible;font-family:var(--font)}
+.chart .axis{fill:var(--sub);font-size:12px}
+.chart .label{fill:var(--ink);font-weight:670;font-size:13px}
+.chart .rule{stroke:#d7e4df;stroke-width:1}
+.chart .base{stroke:#567572;stroke-width:1.4;stroke-dasharray:5 5}
+.chart .data-label{font-size:15px;fill:var(--main);font-weight:bold}
+#timed-facts,#sim-note{border-radius:8px;background:var(--pale);padding:13px 16px;font-size:.94rem}
+#timed-facts strong,#sim-note strong{color:var(--main)}
+details{border-top:1px solid var(--faint);margin-top:19px;padding-top:12px}
+summary{padding:4px 0;color:var(--main)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.86rem;line-height:1.42}
+th,td{padding:10px 7px;border-bottom:1px solid #dce6e3;text-align:right}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+caption{text-align:left;font-weight:650;color:var(--sub);padding:10px 0 6px}
+thead th{color:var(--sub);font-size:.79rem}
+th{font-weight:650}
+#study-rows span{display:block;font-size:.75rem;font-weight:450;color:var(--sub)}
+.controls{justify-content:flex-start;gap:16px 30px;margin-bottom:23px}
+.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,70px);align-items:center}
+.band{height:16px;overflow:hidden;background:var(--main);border-radius:4px;margin:6px 0 19px}
+.band i{display:block;background:var(--warm);height:100%;border-radius:4px 0 0 4px}
+.band-label{display:flex;justify-content:space-between;gap:10px;font-size:.88rem;font-weight:650}
+.metrics{gap:16px 34px;align-items:start;margin-bottom:15px}
+.metrics div{display:grid}
+.metrics span{font-weight:600;color:var(--sub);font-size:.81rem}
+.metrics b{font-size:clamp(1.55rem,2.45vw,2.05rem);line-height:1.25;letter-spacing:-.03em}
+.metrics div:last-child b,.range output{color:var(--main)}
+.range{gap:6px}
+.range output{font-size:1rem;font-weight:bold}
+input[type=range]{display:block;width:100%;padding:0;margin:0 0 9px;accent-color:var(--main);border:none}
+.amber{color:var(--warm)}
+.example{background:#fffcf7;border-color:#dbc9b8}
+.example>.line{border-bottom:1px solid #e3d8cd;padding-bottom:16px;margin-bottom:18px}
+.model-grid{grid-template-columns:minmax(0,.77fr) minmax(0,1.35fr)}
+.stroke,.dash{width:22px;border-top:3px solid var(--main)}
+.dash{border-top:3px dashed var(--warm)}
+#sim-note{background:#f6eadc}
+#sim-note strong{color:var(--warm)}
+.readout{max-width:825px;margin-top:26px}
+.readout p{margin-top:6px}
+.finder{justify-content:flex-start;align-items:flex-end;margin-bottom:12px}
+.finder label{width:min(510px,100%);min-width:0}
+#count{color:var(--sub);font-size:.89rem;line-height:42px}
+#entries{margin:21px 0}
+#entries article{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.25fr);gap:18px;padding:19px 0;border-top:1px solid var(--faint)}
+#entries article h3{font-size:.99rem}
+#entries article h3:first-letter{text-transform:uppercase}
+#entries article p{font-size:.94rem;line-height:1.52;margin:6px 0 0}
+#entries article p:first-child{margin-top:0}
+#entries article p+p{color:var(--sub)}
+#entries article a{display:inline-block;font-size:.85rem;font-weight:650;overflow-wrap:anywhere;margin-top:5px}
+#entries article small{display:block;font-size:.8rem;color:var(--sub);margin-top:4px}
+.conclusion{margin:50px 0;padding:clamp(25px,4.5vw,52px);background:var(--dark);color:white;border-radius:14px}
+.conclusion p{max-width:850px;color:#e2f2ee}
+.conclusion a{color:var(--mint)}
+footer{font-size:.79rem;color:var(--sub);padding:0 0 32px}
+@media(max-width:940px){
+  .frame{width:calc(100% - 52px)}
+  .hero,.spread{gap:28px}
+  .hero{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+  aside{padding-left:23px}
+  .spread{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}
+  .panel{padding:19px}
+  .split{gap:26px}
+  nav>div{gap:0 21px}
+}
+@media(max-width:800px){
+  .frame{width:min(650px,calc(100% - 40px))}
+  .hero,.spread,.split,.model-grid{grid-template-columns:minmax(0,1fr)}
+  .hero{padding:34px 0 35px}
+  h1{font-size:clamp(2rem,6.8vw,2.65rem)}
+  aside{padding:20px 0 0;border-left:0;border-top:1px solid #506e72}
+  aside h2{font-size:1.32rem}
+  aside b{display:inline;margin-right:.5em}
+  aside p{margin-top:9px;font-size:.89rem}
+  nav>div{gap:2px 18px;padding:9px 0}
+  nav a{font-size:.86rem;padding:5px 0}
+  section{padding:36px 0}
+  .spread{gap:22px}
+  .intro p{margin-top:13px}
+  .panel{padding:21px}
+  .conclusion{margin:30px 0}
+  .finder label{flex-basis:100%}
+}
+@media(max-width:540px){
+  html{font-size:15px}
+  .frame{width:calc(100% - 32px)}
+  .masthead{padding:17px 0;gap:8px 16px;font-size:.8rem}
+  .masthead svg{width:29px}
+  .masthead span:first-child{gap:7px}
+  .hero .fine{margin-top:11px}
+  .panel{padding:15px;border-radius:11px}
+  .line,.controls{gap:10px}
+  .controls label{gap:7px}
+  .finder{gap:8px 12px}
+  #entries article{grid-template-columns:1fr;gap:9px}
+  th,td{padding:9px 4px}
+  .range{font-size:.83rem}
+  input,select{font-size:16px}
+  .pills button,.switches button{padding:9px 10px}
+  .pills button{flex:auto}
+  .chart .label{font-size:12px}
+  .chart .data-label{font-size:13px}
+  .chart .axis{font-size:11px}
+  .metrics{gap:14px 25px}
+}
+@media print{
+  html{background:white;font-size:10pt}
+  .frame{width:100%}
+  nav,.skip,.finder,#more,input[type=range],button[aria-pressed=false],#restore,.switches{display:none}
+  header,.conclusion,button[aria-pressed=true]{background:white;color:var(--ink);border:0}
+  header *,.conclusion *{color:var(--ink)!important}
+  .hero,.conclusion,.masthead{padding:15px 0}
+  aside{border-left:0;padding:0}
+  section{padding:21px 0}
+  .spread,.split,.hero{display:block}
+  .panel{box-shadow:none;break-inside:avoid;margin-top:18px}
+  article,.readout{break-inside:avoid}
+  svg{max-height:245px}
+  h1{font-size:26pt}
+  h2{font-size:20pt}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to findings</a>
+<header>
+  <div class="frame">
+    <div class="masthead">
+      <span><svg aria-hidden="true" width="38" height="24" viewBox="0 0 38 24"><circle cx="7" cy="12" r="6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M14 12h8l5-7m-5 7 5 7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="5" r="4" fill="currentColor"/><circle cx="30" cy="19" r="4" fill="currentColor"/></svg>Endometriosis research</span>
+      <span>30 December 2026</span>
+    </div>
+    <div class="hero">
+      <div class="hero-text">
+        <div class="eyebrow">Human evidence &nbsp; / &nbsp; Glutathione</div>
+        <h1>Do lesion cells take longer to rebuild glutathione?</h1>
+        <p><strong>We still can’t tell for either cell type.</strong> The studies we could verify do not track new production and replenishment after the same temporary treatment in lesion cells and healthy uterine and ovarian cells.</p>
+        <p class="fine">Exploratory analysis by Codex (OpenAI). No independent human review.</p>
+      </div>
+      <aside aria-label="What the evidence establishes">
+        <h2>What we can say</h2>
+        <p><b>Lesions</b>One whole-tissue study shows less of the catalytic part of GCL and more of its modifier. Cell-specific findings vary.</p>
+        <p><b>Uterine lining</b>Both components’ RNA levels fell after hormone withdrawal in a human organoid model.</p>
+        <p><b>Ovaries</b>Fluid measurements do not establish ovarian cell recovery or fertility protection.</p>
+      </aside>
+    </div>
+  </div>
+</header>
+<nav aria-label="In this report"><div class="frame">
+  <a href="#uterus">Uterine timing</a><a href="#lesions">Lesions</a><a href="#composition">Cell mix</a><a href="#ovary">Ovarian fluid</a><a href="#model">Model</a><a href="#records">Evidence</a>
+</div></nav>
+<noscript><p class="frame">This report uses offline JavaScript for its controls and data tables. <a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/README.md">Read the full static summary on GitHub</a>.</p></noscript>
+<main class="frame" id="main">
+<section class="spread" id="uterus">
+  <div class="intro">
+    <div class="eyebrow">01 &nbsp; / &nbsp; Timed human RNA</div>
+    <h2>What changed after the hormones stopped?</h2>
+    <p>Glutamate–cysteine ligase (GCL) starts the process of making glutathione. Its catalytic part, <strong>GCLC</strong>, carries out the reaction. Its modifier, <strong>GCLM</strong>, can increase activity.</p>
+    <p>In six human uterine epithelial organoid lines, both transcripts fell after hormone withdrawal. They started high relative to parallel cultures.</p>
+    <p class="caution">The study modeled menstruation and tissue regeneration. We could not confirm that donors were free of endometriosis. It does not measure recovery of glutathione after ferroptotic stress.</p>
+    <div class="sources"><a href="https://doi.org/10.1016/j.stem.2026.04.005">Nikolakopoulou et al.</a><a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/REPRODUCTIVE.md">Calculation</a></div>
+  </div>
+  <div class="panel">
+    <div class="line"><h3>Uterine organoid RNA</h3><label>Gene <select id="timed-gene" aria-label="Organoid gene"></select></label></div>
+    <fieldset class="pills"><legend>Compare each time with</legend>
+      <button id="prior" aria-pressed="true">Pre-withdrawal stage</button><button id="parallel" aria-pressed="false">Parallel cultures</button>
+    </fieldset>
+    <div class="chart" id="stage-plot"></div>
+    <div id="timed-facts" aria-live="polite"></div>
+    <p class="fine" id="timed-foot"></p>
+    <details><summary>Read the values for all five genes</summary>
+      <div class="scroll"><table id="time-table"><caption>Stage-specific ratios for the selected comparison</caption>
+      <thead><tr><th>Gene</th><th>Before</th><th>24 h</th><th>48 h</th></tr></thead><tbody></tbody></table></div>
+      <p class="fine">The preceding stage was progesterone differentiation. Parallel cultures had no added hormones. Times after further interventions are excluded. The published tables lack a parallel change contrast at 24 h. We have no test of the derived 48 h ratio to parallel cultures against 1.</p>
+    </details>
+  </div>
+</section>
+<section class="spread" id="lesions">
+  <div class="intro">
+    <div class="eyebrow">02 &nbsp; / &nbsp; Baseline comparisons</div>
+    <h2>Do both lesion cell types show the same change?</h2>
+    <p>An earlier study reported lower GCL protein in both lesion cell types, the supporting stromal cells and the epithelial cells that line glands. Its accessible abstract does not identify the subunit.</p>
+    <p>A second study separated the subunits in <strong>whole tissue</strong>. The reported ratios to control uterine tissue were 0.288 for GCLC and 1.915 for GCLM. It is unclear how much of either difference arises inside each cell type.</p>
+    <p>Switch studies to see how the reference changes the result. A ratio of 1 means the same estimated level.</p>
+    <div class="sources"><a href="https://doi.org/10.1016/j.freeradbiomed.2017.04.362">Purified cells</a><a href="https://github.com/rinaden/endometriosis-ECM/blob/61ce0d632f7356fb8aa43ec9b72b8f9dbc28d4ee/results/protein/EC_vs_NC_DEPs.csv">Transcribed protein table</a></div>
+  </div>
+  <div class="panel">
+    <label class="stack">Study and measurement<select id="study"></select></label>
+    <p class="fine" id="study-desc"></p>
+    <div class="legend"><span><i class="dot"></i>GCLC</span><span><i class="square"></i>GCLM</span><span>Fold change · log scale</span></div>
+    <div class="chart" id="forest"></div>
+    <div id="study-rows" aria-live="polite"></div>
+    <p id="study-note" class="fine"></p>
+    <a class="link" id="study-link" href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/RESULTS.md">Open the source table</a>
+  </div>
+</section>
+<section id="composition">
+  <div class="eyebrow">03 &nbsp; / &nbsp; GSE179640</div>
+  <h2>How much does the mix of cells matter?</h2>
+  <p class="lead">Consider the stromal and epithelial cells captured in a single-cell study. A sample with fewer gland cells can have a lower average even when the individual classes change little. Give both groups the same proportions to see how the RNA ratio moves.</p>
+  <div class="panel">
+    <div class="controls">
+      <label>Lesion site <select id="site"><option value="EcP">Peritoneal</option><option value="EcO">Ovarian</option></select></label>
+      <label>Gene <select id="mix-gene"><option>GCLC</option><option>GCLM</option></select></label>
+    </div>
+    <div class="split">
+      <div>
+        <div id="composition-bars"></div>
+        <div class="legend"><span><i class="square"></i>Epithelium</span><span><i class="dot"></i>Stroma</span></div>
+        <p class="fine" id="cell-count"></p>
+      </div>
+      <div>
+        <div class="metrics" aria-live="polite">
+          <div><span>As captured</span><b id="as-is"></b></div><div><span>Same mix</span><b id="as-if"></b></div>
+        </div>
+        <label class="range">Epithelial share in both groups <output id="percent" for="ep-share"></output></label>
+        <input type="range" min="0" max="100" step="0.001" id="ep-share" aria-label="Epithelial percentage in both groups">
+        <div class="switches"><button id="mix-reset">Use control proportions</button><button id="mix-test">Use lesion proportions</button></div>
+      </div>
+    </div>
+    <p class="fine">Both ratios compare mean RNA in the lesion with unrelated control lining. Captured cells do not measure tissue proportions. This exercise cannot correct the separate protein study. <a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/mixing.tsv">All estimates and six-class check</a></p>
+  </div>
+</section>
+<section class="spread" id="ovary">
+  <div class="intro">
+    <div class="eyebrow">04 &nbsp; / &nbsp; Human IVF samples</div>
+    <h2>What does the fluid around the egg tell us?</h2>
+    <p>One signal was tentatively assigned to γ-glutamylcysteine, the product of GCL. Its identity remains uncertain. The analysis compares 19 ovarian endometriosis profiles with 23 profiles from people in fertility care for other reasons.</p>
+    <p>In each group, the two largest readings account for nearly half the total. The data allow a large decrease or increase.</p>
+    <p class="caution">Fluid sampled at egg retrieval cannot tell us which cells produced the signal or whether ovarian function would be preserved.</p>
+    <div class="sources"><a href="https://www.ebi.ac.uk/metabolights/MTBLS8621">MTBLS8621</a><a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/fluid_check.json">Chemical checks</a></div>
+  </div>
+  <div class="panel">
+    <h3>Relative signal in follicular fluid</h3>
+    <p class="fine">Geometric means and approximate 95% intervals. Three ways of scaling the same 42 profiles.</p>
+    <div class="chart" id="fluid-plot"></div>
+    <table id="fluid-table"><caption>Endometriosis / clinical controls</caption><thead><tr><th>Scaling</th><th>Ratio</th><th>Interval</th></tr></thead><tbody></tbody></table>
+    <p class="fine">Welch intervals on log signals assume independent profiles. Matched characteristics and laboratory effects may matter. A range including 1 does not show equal response.</p>
+  </div>
+</section>
+<section id="model">
+  <div class="eyebrow amber">05 &nbsp; / &nbsp; Mathematical example only</div>
+  <h2>Can a smaller pool fill at the same pace?</h2>
+  <p class="lead">This example has a constant supply and a loss proportional to the pool. Both start with 60% of their own baseline missing. Change the supply and turnover and compare the amount restored with the fraction of the gap closed.</p>
+  <div class="panel example">
+    <div class="line"><h3>Artificial pools</h3><button id="restore">Reset example</button></div>
+    <div class="split model-grid">
+      <div>
+        <label class="range" for="supply">Supply <output id="rate" for="supply"></output></label>
+        <input type="range" min="0.25" max="1.5" step="0.05" value="0.5" id="supply">
+        <label class="range" for="turnover">Turnover <output id="loss" for="turnover"></output></label>
+        <input type="range" min="0.25" max="2" step="0.05" value="1" id="turnover">
+        <p class="fine">The reference has supply and turnover both set to 1. Units are arbitrary. No patient measurements enter this model.</p>
+        <div class="legend"><span><i class="dash"></i>Reference</span><span><i class="stroke"></i>Example</span></div>
+      </div>
+      <div>
+        <div class="pills"><button id="fraction" aria-pressed="true">Gap closed</button><button id="amount" aria-pressed="false">Pool amount</button></div>
+        <div class="chart" id="simulation"></div>
+      </div>
+    </div>
+    <p id="sim-note" aria-live="polite"></p>
+    <details><summary>Values and assumptions</summary>
+      <div class="scroll"><table id="simulation-table"><caption>Mathematical values in arbitrary units</caption><thead><tr><th>Quantity</th><th>Reference</th><th>Example</th></tr></thead><tbody></tbody></table></div>
+      <p class="fine">The prior steady level equals supply divided by turnover. The initial net gain equals 60% of supply. The half-return time equals ln(2) divided by turnover. This result depends on those assumptions. <a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/METHODS.md#what-the-model-can-identify">Equations and limitations</a></p>
+    </details>
+  </div>
+  <div class="readout">
+    <h3>Even a perfect recovery curve can hide new production.</h3>
+    <p>If one system makes 3 units and loses 1, while another makes 7 and loses 5, each gains 2. Glutathione can also change between reduced and oxidized forms. Separating new supply, recycling and loss needs independent evidence for each process.</p>
+  </div>
+</section>
+<section id="records">
+  <div class="eyebrow">06 &nbsp; / &nbsp; Study records</div>
+  <h2>Look up the evidence</h2>
+  <p class="lead">Search the selected studies, reviews and close calls. The archive search was limited. An absent study could change the answer. Source links require internet access.</p>
+  <div class="finder">
+    <label class="stack">Search study, cell type or result<input type="search" id="search" placeholder="Try GCLC, hormone, GSE212787 or fluid"></label>
+    <button id="clear" type="button">Clear</button>
+    <span id="count" role="status"></span>
+  </div>
+  <div id="entries"></div>
+  <button id="more">Show more records</button>
+</section>
+<section class="conclusion">
+  <div class="eyebrow">Research decision</div>
+  <h2>Keep GCL as a hypothesis.</h2>
+  <p>We need comparisons with the same exposure and verified withdrawal in both lesion cell types, unaffected uterine cells and appropriate ovarian cells. We need separate measurements over time for new synthesis, recycling, losses, reduced and oxidized pools and viable cell numbers.</p>
+  <p>Cell loss, regrowth, scarring, ovarian reserve and fertility each require direct evidence. These findings establish no safe treatment or cure.</p>
+  <div class="sources"><a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/README.md">Public analysis</a><a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/METHODS.md">Methods</a><a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/SOURCES.md">Sources and limits</a><a href="https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/RESULTS.md">Data tables</a></div>
+</section>
+</main>
+<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision 3293554</div></footer>
+<script type="application/json" id="data">{"organoid":{"GCLC":{"name":"Catalytic subunit","stage":[1.0,0.487762398,0.472226851],"parallel":[2.80770783,null,1.26100138],"change":0.449121296,"q":0.00249297898},"GCLM":{"name":"Modifier subunit","stage":[1.0,0.528212386,0.437711202],"parallel":[3.55117797,null,1.82276031],"change":0.513283288,"q":0.225527137},"GSS":{"name":"Second synthesis step","stage":[1.0,1.1136706,1.16067621],"parallel":[0.94548215,null,0.946403814],"change":1.00097481,"q":0.997979187},"GSR":{"name":"Recycling","stage":[1.0,0.956967284,0.910087795],"parallel":[1.33680307,null,1.12604712],"change":0.84234331,"q":0.552288976},"GPX4":{"name":"Lipid peroxide defense","stage":[1.0,0.877324527,0.830260382],"parallel":[2.1834,null,1.69000643],"change":0.77402511,"q":0.356803122}},"studies":{"donors":{"title":"Matched peritoneal cells","link":"https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/cell_subunits.tsv","description":"GSE179640 · Peritoneal lesion RNA relative to the same person’s uterine lining. Seven people contributed to both cell groups.","note":"Every range includes 1. These conservative ranges use the published model statistics. The uterine samples came from people with endometriosis.","rows":[{"label":"Stromal cells","n":"8 pairs","GCLC":0.979949969,"GCLM":0.738292291,"bands":[[0.601897356,1.59545798],[0.451686894,1.2067552]]},{"label":"Gland epithelium","n":"7 pairs","GCLC":0.999813561,"GCLM":1.06838676,"bands":[[0.634097621,1.57645625],[0.530102867,2.15326182]]}]},"protein":{"title":"Whole-tissue protein","link":"https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/bulk_protein.tsv","description":"Table S4 · Lesion tissue relative to control uterine lining in the study linked to GSE212787.","note":"A secondary transcription of a group comparison. Lesions had less GCLC and more GCLM on average. The original workbook and individual intensities remain unverified. No separate cell values are available.","rows":[{"label":"Mixed tissue","n":"Group estimates","GCLC":0.287721333,"GCLM":1.9145779,"bands":null}]},"RNA":{"title":"Whole-tissue RNA","link":"https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/RNA_references.tsv","description":"GSE212787 · Seven lesion, seven affected lining and six control lining profiles. Each comparison uses its own denominator.","note":"Most of the modifier difference is already visible in affected uterine lining. Pairing is unverified. These RNA and whole-tissue protein results share a study context.","rows":[{"label":"Lesion / control","n":"7 vs 6 profiles","GCLC":0.0706364267,"GCLM":1.87528331,"bands":null},{"label":"Affected / control lining","n":"7 vs 6 profiles","GCLC":0.319766215,"GCLM":1.73006834,"bands":null},{"label":"Lesion / affected lining","n":"7 vs 7 profiles","GCLC":0.220900218,"GCLM":1.08393597,"bands":null}]},"peritoneal":{"title":"Peritoneal cells vs pooled controls","link":"https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/pooled_split.tsv","description":"GSE179640 · Peritoneal lesion RNA relative to unrelated uterine controls, weighted by captured cells.","note":"For GCLC, the fraction of cells with a detectable signal was higher in both classes. Cells are clustered within people. Donor contributions cannot be reconstructed from these means.","rows":[{"label":"Stromal cells","n":"6,723 vs 2,445 cells","GCLC":0.809494455,"GCLM":1.21039836,"bands":null},{"label":"Gland epithelium","n":"1,505 vs 6,560 cells","GCLC":0.840588125,"GCLM":1.42787847,"bands":null}]},"ovarian":{"title":"Ovarian cells vs pooled controls","link":"https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/pooled_split.tsv","description":"GSE179640 · Ovarian lesion RNA relative to unrelated uterine controls, weighted by captured cells.","note":"Only 30 ovarian lesion epithelial cells were captured. Cells are clustered within people. Donor contributions cannot be reconstructed from these means.","rows":[{"label":"Stromal cells","n":"15,288 vs 2,445 cells","GCLC":0.581776732,"GCLM":1.54273275,"bands":null},{"label":"Gland epithelium","n":"30 vs 6,560 cells","GCLC":1.10888025,"GCLM":2.17039825,"bands":null}]},"mixed":{"title":"Second stromal study","link":"https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/cell_subunits.tsv","description":"GSE213216 · Peritoneal lesion stroma vs uterine stroma. Only four people supplied both sites.","note":"Of nine uterine profiles, seven were from affected people and two were labeled non-ENDO. Both estimates are below 1. There is no corresponding epithelial contrast here.","rows":[{"label":"Stromal cells","n":"12 vs 9, 4 paired","GCLC":0.602802372,"GCLM":0.74195778,"bands":[[0.42191208,0.861247443],[0.366889963,1.50045355]]}]},"culture":{"title":"Ovarian lesion stromal cultures","link":"https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/primary_cultures.tsv","description":"GSE87809 · Cultured ovarian lesion stroma vs uterine stromal cultures from separate people.","note":"The distributions overlap. Tissue site, disease and culture history could all contribute. This comparison lacks epithelial cells.","rows":[{"label":"Ovarian lesion stroma","n":"4 vs 5 profiles","GCLC":0.699444144,"GCLM":1.12362361,"bands":null}]},"phase":{"title":"Menstrual phase in controls","link":"https://github.com/skulitom/endometriosis-targets/blob/32935542399fc697ac11fc0ab743446208e65c79/gcl_recovery/results/cycle_controls.tsv","description":"GSE51981 · Secretory relative to proliferative endometrium in people without reported pelvic pathology, accounting for scan year.","note":"Lower GCLC and higher GCLM can occur without known endometriosis. Different people supplied the two phases. This analysis cannot adjust the phase of donors in another study.","rows":[{"label":"Secretory / proliferative","n":"10 vs 17 profiles","GCLC":0.272215232,"GCLM":1.41463329,"bands":null}]}},"mixing":{"EcP":{"GCLC":{"observed_ratio":0.487931843,"fixed_reference_weights_ratio":0.836718921,"fixed_test_weights_ratio":0.820996192,"Stromal":{"reference_cells":2445.0,"test_cells":6723.0,"reference_value":0.0619869479,"test_value":0.0501780906},"Epithelial":{"reference_cells":6560.0,"test_cells":1505.0,"reference_value":0.162559754,"test_value":0.136645799}},"GCLM":{"observed_ratio":0.800421789,"fixed_reference_weights_ratio":1.3986139,"fixed_test_weights_ratio":1.28634641,"Stromal":{"reference_cells":2445.0,"test_cells":6723.0,"reference_value":0.0665581195,"test_value":0.0805618384},"Epithelial":{"reference_cells":6560.0,"test_cells":1505.0,"reference_value":0.159547289,"test_value":0.22781414}}},"EcO":{"GCLC":{"observed_ratio":0.268719109,"fixed_reference_weights_ratio":1.04328906,"fixed_test_weights_ratio":0.584475404,"Stromal":{"reference_cells":2445.0,"test_cells":15288.0,"reference_value":0.0619869479,"test_value":0.036062564},"Epithelial":{"reference_cells":6560.0,"test_cells":30.0,"reference_value":0.162559754,"test_value":0.180259301}},"GCLM":{"observed_ratio":0.768123944,"fixed_reference_weights_ratio":2.0859383,"fixed_test_weights_ratio":1.54567141,"Stromal":{"reference_cells":2445.0,"test_cells":15288.0,"reference_value":0.0665581195,"test_value":0.102681391},"Epithelial":{"reference_cells":6560.0,"test_cells":30.0,"reference_value":0.159547289,"test_value":0.346281158}}}},"fluid":[{"geometric_ratio":0.969342956,"welch_low":0.348863999,"welch_high":2.69338702,"arithmetic_ratio":1.61833972,"median_ratio":0.776618852},{"geometric_ratio":1.00579692,"welch_low":0.321602202,"welch_high":3.14558618,"arithmetic_ratio":2.04577004,"median_ratio":0.881710472},{"geometric_ratio":0.994760299,"welch_low":0.349981084,"welch_high":2.82743296,"arithmetic_ratio":1.66751426,"median_ratio":0.874707132}],"evidence":[{"id":"GSE205494","source":"human GEO descriptions","setting":"endometriosis and infertility","withdrawal":"no verified stop","observation":"The GEO design identifies follicular fluid RNA sequencing.","limit":"The deposit alone does not establish glutathione production in granulosa cells.","link":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205494","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"28457937","source":"older PubMed records","setting":"purified human lesion stroma and epithelium","withdrawal":"no","observation":"GCL and NRF2 lower than control uterine cells. The accessible abstract leaves the subunit unresolved.","limit":"Expression only. The fibrosis and implant-size observations are in mice.","link":"https://pubmed.ncbi.nlm.nih.gov/28457937/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"30989213","source":"older PubMed records","setting":"primary epithelial cultures from 12 women without endometriosis","withdrawal":"hormone withdrawal","observation":"GSTM1, cell viability and apoptosis. The wider case-control comparison included lesion tissue.","limit":"Transferase, not GCL. The withdrawal experiment did not compare lesion cells or report glutathione kinetics.","link":"https://pubmed.ncbi.nlm.nih.gov/30989213/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"27609758","source":"older PubMed records","setting":"menstrual breakdown and repair","withdrawal":"physiologic context","observation":"GSTM1 and GSTM2 expression.","limit":"Transferases in menstrual tissue do not give a GSH return curve.","link":"https://pubmed.ncbi.nlm.nih.gov/27609758/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"26622542","source":"older PubMed records","setting":"ovarian cancer biomarkers","withdrawal":"no","observation":"GPX3 and other candidates.","limit":"Different disease, enzyme and endpoint.","link":"https://pubmed.ncbi.nlm.nih.gov/26622542/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"26185594","source":"older PubMed records","setting":"redox and malignant transformation","withdrawal":"no","observation":"Redox pathways including glutathione transferases.","limit":"No compartment-specific return rate.","link":"https://pubmed.ncbi.nlm.nih.gov/26185594/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"29227255","source":"older PubMed records","setting":"clinical management","withdrawal":"no relevant clock","observation":"Glutathione transferase polymorphism.","limit":"No post-removal intracellular measurements.","link":"https://pubmed.ncbi.nlm.nih.gov/29227255/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"29894645","source":"older PubMed records","setting":"male rat study","withdrawal":"no","observation":"GCLC expression.","limit":"Species and tissue mismatch.","link":"https://pubmed.ncbi.nlm.nih.gov/29894645/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"23755558","source":"older PubMed records","setting":"rat endometriosis","withdrawal":"no relevant clock","observation":"Glutathione in a complex.","limit":"Animal study and different meaning of recovery.","link":"https://pubmed.ncbi.nlm.nih.gov/23755558/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"30710220","source":"older PubMed records","setting":"rat endometriosis","withdrawal":"no relevant clock","observation":"Glutathione as a ligand.","limit":"Animal implants, not a human cellular time series.","link":"https://pubmed.ncbi.nlm.nih.gov/30710220/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"32774432","source":"older PubMed records","setting":"rat endometriosis","withdrawal":"no relevant clock","observation":"Glutathione levels and ovarian endpoints.","limit":"Nonhuman model.","link":"https://pubmed.ncbi.nlm.nih.gov/32774432/","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"19498006","source":"older PubMed records","setting":"human lesion and control cell study","withdrawal":"no","observation":"Oxidative changes and proliferation. A review attributes higher GSH in both compartments to this literature.","limit":"The primary abstract does not verify that quantitative GSH comparison.","link":"https://pubmed.ncbi.nlm.nih.gov/19498006/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"19895372","source":"older PubMed records","setting":"human endometrial stromal cells","withdrawal":"no verified stop","observation":"Higher GSH under some hormone or cytokine conditions.","limit":"Cell state changes pool size. No paired post-removal production measurement.","link":"https://pubmed.ncbi.nlm.nih.gov/19895372/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"31439975","source":"older PubMed records","setting":"human endometrial cell cultures","withdrawal":"no verified stop","observation":"GSH and antioxidant response with treatment.","limit":"No matched two-compartment trajectory after withdrawal.","link":"https://pubmed.ncbi.nlm.nih.gov/31439975/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"33378529","source":"older PubMed records","setting":"human endometriotic stromal cells","withdrawal":"no verified stop","observation":"Ferroptosis response during exposure.","limit":"Animal lesion outcomes cannot establish durable human clearance.","link":"https://pubmed.ncbi.nlm.nih.gov/33378529/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"23994512","source":"older PubMed records","setting":"infertility comparison","withdrawal":"no","observation":"Follicular antioxidant measures.","limit":"Fluid cannot establish intracellular production.","link":"https://pubmed.ncbi.nlm.nih.gov/23994512/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"25376627","source":"older PubMed records","setting":"follicular fluid in infertility","withdrawal":"no","observation":"Glutathione association with reproductive outcomes.","limit":"No healthy ovarian cell trajectory.","link":"https://pubmed.ncbi.nlm.nih.gov/25376627/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"GSE31515","source":"human GEO descriptions","setting":"endometriotic and uterine stromal lines","withdrawal":"no documented removal","observation":"Oxidative exposure versus control arrays.","limit":"Closest lesion challenge in these descriptions. No gland or post-stop metabolite series.","link":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31515","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"GSE127918","source":"human GEO descriptions","setting":"primary human uterine stroma","withdrawal":"differentiation signals","observation":"Single-cell RNA during differentiation and after withdrawal.","limit":"Different stimulus and readout. Not a lesion comparison.","link":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127918","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"GSE8057","source":"human GEO descriptions","setting":"human A2780 ovarian cancer line","withdrawal":"yes","observation":"RNA before, at removal and 2, 6, 16 and 24 hours later.","limit":"Useful clock, wrong cells and readout.","link":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8057","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"GSE286888","source":"human GEO descriptions","setting":"ovarian cancer cells","withdrawal":"yes","observation":"One subsequent RNA endpoint.","limit":"Wrong model, endpoint and follow-up coverage.","link":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE286888","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"GSE243720","source":"human GEO descriptions","setting":"granulosa models","withdrawal":"no verified stop","observation":"Ferroptosis, GPX4 and oxidative effects.","limit":"No healthy granulosa GSH trajectory after withdrawal.","link":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243720","archive_rule_hit":"True","supports_target_kinetic_contrast":"False"},{"id":"GSE212787","source":"human GEO descriptions","setting":"bulk human endometrial tissues","withdrawal":"no","observation":"Secondary protein table plus RNA matrix with EC, EU and NC labels.","limit":"Cellular mixture, static contrast, unverified individual protein data.","link":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212787","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"GSE192636","source":"human GEO descriptions","setting":"granulosa cells","withdrawal":"no","observation":"RNA profiles in ovarian endometriosis and tubal infertility.","limit":"Infertility comparator is not a verified healthy ovary.","link":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE192636","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"30555421","source":"article snapshot","setting":"review of endometriosis and infertility","withdrawal":"no","observation":"Reports higher GSH in both lesion compartments.","limit":"A secondary account of levels cannot establish faster or slower synthesis.","link":"https://pubmed.ncbi.nlm.nih.gov/30555421/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"42151966","source":"article snapshot","setting":"endometriotic stromal cells","withdrawal":"no verified recovery series","observation":"GSH and survival under a ferroptosis-related challenge.","limit":"A wash for assay preparation is not observation after withdrawal. No shared kinetic result.","link":"https://pubmed.ncbi.nlm.nih.gov/42151966/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"37302615","source":"article snapshot","setting":"intrauterine adhesions and experimental endometrial models","withdrawal":"no relevant clock","observation":"Ferroptosis-associated changes and fibrosis.","limit":"A reason to consider injury and scarring separately from lesion viability.","link":"https://pubmed.ncbi.nlm.nih.gov/37302615/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"10.1016/j.stem.2026.04.005","source":"IVMC published tables","setting":"human endometrial epithelial organoids","withdrawal":"hormone withdrawal","observation":"RNA at 24 and 48 hours, with a parallel comparison of changes to 48 hours.","limit":"No lesion or ovarian comparison and no post-ferroptosis glutathione measurement.","link":"https://doi.org/10.1016/j.stem.2026.04.005","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"MTBLS8621","source":"MetaboLights, converted table","setting":"ovarian endometriosis and infertility controls","withdrawal":"no","observation":"A feature assigned to the GCL product in follicular fluid at egg retrieval.","limit":"Tentative identification in extracellular fluid. No rate or recovery series.","link":"https://www.ebi.ac.uk/metabolights/MTBLS8621","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"MTBLS2040","source":"MetaboLights description","setting":"serum in fertile women","withdrawal":"no verified stop","observation":"Cross-sectional metabolic profiling.","limit":"Serum does not isolate a lesion or reproductive cell class.","link":"https://www.ebi.ac.uk/metabolights/MTBLS2040","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"ST000585","source":"Workbench title and design","setting":"deep endometriosis, infertility comparison","withdrawal":"no verified stop","observation":"IVF follicular fluid profiles.","limit":"An extracellular comparison with no verified recovery series.","link":"https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study\u0026StudyID=ST000585","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"ST003463","source":"Workbench title","setting":"stool, endometriosis","withdrawal":"not established","observation":"Metabolite identification.","limit":"Different material. No verified lesion or healthy cell trajectory.","link":"https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study\u0026StudyID=ST003463","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"ST003579","source":"Workbench title","setting":"ovarian endometriosis","withdrawal":"not established","observation":"Diagnostic fingerprinting.","limit":"Title does not establish targeted cells or post-withdrawal kinetics.","link":"https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study\u0026StudyID=ST003579","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"ST003984","source":"Workbench title and name set","setting":"endometriosis biomarker study","withdrawal":"not established","observation":"Selected annotation set lacks exact names for glutathione, oxidized glutathione and gamma-glutamylcysteine.","limit":"Title and incomplete annotation coverage cannot resolve kinetics or exclude other measurements.","link":"https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study\u0026StudyID=ST003984","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"21657237","source":"biochemistry","setting":"purified human enzyme","withdrawal":"none","observation":"Modifier binding can enhance the wild-type enzyme.","limit":"No post-treatment activity in lesions.","link":"https://pubmed.ncbi.nlm.nih.gov/21657237/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"37716594","source":"Figure 4C","setting":"human HepG2 cancer cells","withdrawal":"yes","observation":"Total glutathione group measurements, one 24 h point after removal.","limit":"Neither reduced GSH alone nor a flux. No healthy or lesion comparator.","link":"https://pubmed.ncbi.nlm.nih.gov/37716594/","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"10.3389/fphys.2022.833242","source":"published relative signals","setting":"stored red-cell series","withdrawal":"none","observation":"GCL product, glutathione and disulfide on six occasions.","limit":"Storage series only. Intensity scales differ.","link":"https://doi.org/10.3389/fphys.2022.833242","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"10.7554/eLife.64806","source":"ms_D176.txt","setting":"human cancer-cell models","withdrawal":"protective compound removed","observation":"Protection after wash-out and compound retention.","limit":"Protection does not measure GSH recovery after removing the challenge.","link":"https://doi.org/10.7554/eLife.64806","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"10.7554/eLife.03421","source":"ms_G2.txt","setting":"endoplasmic reticulum redox study","withdrawal":"reducing agent removed","observation":"Redox sensor reoxidation.","limit":"Redox potential cannot be converted to a GSH amount without further information.","link":"https://doi.org/10.7554/eLife.03421","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"10.7554/eLife.77791","source":"ms_D56.txt","setting":"animal washout and human associations","withdrawal":"animal experiment","observation":"Behavioral recovery and brain glutathione measures.","limit":"Washout result is not a human lesion-cell trajectory.","link":"https://doi.org/10.7554/eLife.77791","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"10.3390/antiox10101584","source":"ms_D184.txt","setting":"neuroblastoma model","withdrawal":"active rescue","observation":"Cellular glutathione under another treatment.","limit":"No unassisted recovery comparison in reproductive cells.","link":"https://doi.org/10.3390/antiox10101584","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"10.7554/eLife.68590","source":"ms_N201.txt","setting":"research on learning","withdrawal":"after training","observation":"Return of GSH after training.","limit":"Different species, tissue and event.","link":"https://doi.org/10.7554/eLife.68590","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"},{"id":"10.1080/07853890.2026.2688328","source":"ms_C37.txt","setting":"review of gynecologic ferroptosis","withdrawal":"various","observation":"Covers multiple tissues and studies.","limit":"Review co-mentions cannot be interpreted as one experiment.","link":"https://doi.org/10.1080/07853890.2026.2688328","archive_rule_hit":"False","supports_target_kinetic_contrast":"False"}],"clocks":[{"example":"reference","constant_supply":"1","turnover":"1","baseline":"1","at_removal":"0.4","initial_net_slope":"0.6","exact_half_time":"0.693147181","observed_lower":"0.5","observed_upper":"1"},{"example":"lower supply, equal turnover","constant_supply":"0.5","turnover":"1","baseline":"0.5","at_removal":"0.2","initial_net_slope":"0.3","exact_half_time":"0.693147181","observed_lower":"0.5","observed_upper":"1"},{"example":"lower supply, faster turnover","constant_supply":"0.5","turnover":"2","baseline":"0.25","at_removal":"0.1","initial_net_slope":"0.3","exact_half_time":"0.34657359","observed_lower":"0.25","observed_upper":"0.5"},{"example":"lower supply, slower turnover","constant_supply":"0.5","turnover":"0.5","baseline":"1","at_removal":"0.4","initial_net_slope":"0.3","exact_half_time":"1.38629436","observed_lower":"1","observed_upper":"1.5"}],"checks":{"BH_raw_vs_positive_features":0.9984173624189152,"GCL_activity":null,"QC_CV":0.24612908922095245,"QC_profiles":10,"accession":"CHEBI:17515","assumed_ion":"[M+H]+, not specified in entry","case_CV":1.6648546099175492,"case_share_two_largest":0.4919616104148928,"cell_of_origin":null,"concentration":null,"control_CV":1.6579806586561636,"control_share_two_largest":0.45872922849090575,"controls":"IVF patients with male or tubal factor infertility. Not verified healthy ovarian cells.","expected_mz_if_assumed":251.06961919895102,"formula":"C8H14N2O5S","interval":"Pointwise 95% Welch on log2 signals, treating profiles as independent. Group matching, processing and diagnosis may affect estimates.","label":"gamma-Glutamylcysteine","notes":"Mass consistency cannot distinguish isomers or prove ion identity. A second MAF representation has blank reliability and score. A 4 is the converter default.","positive_mode_all_positive_clinical_features":367,"ppm_if_assumed":0.012351350830996921,"recovery":null,"reported_mz":251.0696223,"source":"MTBLS8621, positive mode, follicular fluid at IVF retrieval","synthesis":null,"unambiguous_identification_verified":false,"units":"arbitrary feature signal, not calibrated"}}</script>
+<script>"use strict";
+(() => {
+  const by = id => document.getElementById(id);
+  const D = JSON.parse(by("data").textContent);
+  const teal = "#006761", rust = "#984325";
+  const fixed = (n, digits=3) => Number(n).toFixed(digits);
+  const fold = (v, digits=3) => v === null ? "Unavailable" : fixed(v,digits)+"×";
+  const pct = x => fixed(x*100,1)+"%";
+  function el(tag, value="", parent) {
+    const e = document.createElement(tag);
+    if(value !== "") e.textContent = value;
+    if(parent) parent.append(e);
+    return e;
+  }
+  function options(id, pairs) {
+    for (const [v,label] of pairs) el("option",label,by(id)).value=v;
+  }
+  function rows(target, entries) {
+    const tbody = document.querySelector("#"+target+" tbody");
+    tbody.replaceChildren();
+    for(const row of entries) {
+      const tr=el("tr","",tbody);
+      row.forEach((cell,j) => {
+        const main=el(j===0 ? "th":"td","",tr);
+        if(j===0) main.scope="row";
+        if(Array.isArray(cell)){
+          main.textContent=cell[0];
+          if(cell[1]) el("span",cell[1],main);
+        } else main.textContent=cell;
+      });
+    }
+  }
+  function svg(tag, attrs, parent, value="") {
+    const e = document.createElementNS("http://www.w3.org/2000/svg",tag);
+    for (const [k,v] of Object.entries(attrs)) e.setAttribute(k,v);
+    if(value) e.textContent=value;
+    parent.append(e);
+    return e;
+  }
+  function chart(id,h,label){
+    const host=by(id), w=Math.max(230,Math.floor(host.getBoundingClientRect().width));
+    host.replaceChildren();
+    const root=svg("svg",{viewBox:"0 0 "+w+" "+h, width:w, height:h,
+      role:"img","aria-label":label,preserveAspectRatio:"xMidYMid meet"},host);
+    const line=(x1,y1,x2,y2,cls="rule",extra={})=>svg("line",{x1,y1,x2,y2,class:cls,...extra},root);
+    const text=(x,y,s,cls="axis",anchor="middle")=>svg("text",{x,y,class:cls,"text-anchor":anchor},root,s);
+    return {root,w,line,text};
+  }
+  function highlight(id,value){
+    by(id).setAttribute("aria-pressed",String(value));
+  }
+  function strong(parent,copy){
+    el("strong",copy,parent);
+  }
+  let denominator="stage";
+  options("timed-gene",Object.keys(D.organoid).map(k=>[k,k]));
+  function timed(){
+    const gene=by("timed-gene").value, d=D.organoid[gene], a=d[denominator];
+    const isPre=denominator==="stage";
+    highlight("prior",isPre);highlight("parallel",!isPre);
+    const yMax=isPre ? 1.5:4;
+    const {root,w,text,line}=chart("stage-plot",232,gene+" RNA relative to "+
+      (isPre ? "the stage before hormone withdrawal":"parallel no-hormone cultures")+
+      ". Before withdrawal, 24 hours, 48 hours. "+a.map(v=>fold(v)).join(", "));
+    const base=201, x0=w<340 ? 34:42, width=w-x0-3, step=width/3;
+    const y=v=> base-173*v/yMax;
+    [0,...(isPre ? [.5,1,1.5] : [1,2,3,4])].forEach(v=>{
+      line(x0,y(v),w-2,y(v),v===1?"base":"rule");
+      text(x0-8,y(v)+4,String(v)+"×","axis","end");
+    });
+    a.forEach((v,j)=>{
+      const x=x0+step*(j+.5), wid=Math.min(72,step*.54);
+      if(v===null){
+        text(x,122,"No data","label");
+      } else {
+        svg("rect",{x:x-wid/2,y:y(v),width:wid,height:base-y(v),rx:3,fill:j===0?"#5b797a":teal},root);
+        text(x,y(v)-9,fold(v,w<340?2:3),"data-label");
+      }
+      text(x,222,["Before","24 h","48 h"][j],"label");
+    });
+    const msg=by("timed-facts");
+    msg.replaceChildren();
+    strong(msg,gene+" · "+d.name+". ");
+    if(isPre){
+      msg.append("At 48 hours, the fitted RNA level was "+fold(a[2])+" the pre-withdrawal level. ");
+      msg.append("Select parallel cultures to compare groups at the same stage.");
+    }else{
+      msg.append("The schedule-to-parallel ratio went from "+fold(a[0])+" to "+fold(a[2])+". The ratio of changes was "+fold(d.change)+".");
+    }
+    by("timed-foot").textContent=isPre ?
+      "Each bar uses the pre-withdrawal stage as 1. The source tests each stage against the other six combined. No pairwise uncertainty was available." :
+      "The 48 h change relative to the parallel change has an adjusted p value of "+d.q.toPrecision(3)+". There is no separate test for the final level. A 24 h parallel contrast was unavailable.";
+    rows("time-table",Object.entries(D.organoid).map(([k,r])=>[k,...r[denominator].map(v=>fold(v))]));
+  }
+  options("study",Object.entries(D.studies).map(([k,v])=>[k,v.title]));
+  function logarithmic(id,title,data,minPower,maxPower,ticks){
+    const h=35+data.length*67;
+    const {root,w,line,text}=chart(id,h,title+". The table below gives every plotted estimate.");
+    const x=v=> 16+(w-32)*(Math.log2(v)-minPower)/(maxPower-minPower);
+    const startY=6, endY=h-26;
+    for (const tick of ticks){
+      line(x(tick),startY,x(tick),endY,tick===1?"base":"rule");
+      text(x(tick),endY+18,(tick===.0625?"1/16":tick===.25?"¼":tick===.5?"½":tick)+"×");
+    }
+    data.forEach((d,j)=>{
+      const top=startY+67*j;
+      const backWidth=Math.min(w,d.label.length*7.8+10);
+      svg("rect",{x:0,y:top,width:backWidth,height:18,fill:"white"},root);
+      text(2,top+12,d.label,"label","start");
+      d.points.forEach((pt,i)=>{
+        const cy=top+(d.points.length===1?39:31+i*18);
+        const color=i===0?teal:rust;
+        if(pt.range){
+          line(x(pt.range[0]),cy,x(pt.range[1]),cy,"",{"stroke":color,"stroke-width":2.5});
+          for (const v of pt.range) line(x(v),cy-4,x(v),cy+4,"",{stroke:color,"stroke-width":1.7});
+        }else {
+          line(x(1),cy,x(pt.v),cy,"",{stroke:color,"stroke-width":3});
+        }
+        if(i===0) svg("circle",{cx:x(pt.v),cy,r:5.4,fill:color},root);
+        else svg("rect",{x:x(pt.v)-5,y:cy-5,width:10,height:10,fill:color},root);
+      });
+    });
+  }
+  function tissue(){
+    const key=by("study").value, v=D.studies[key], wide=key==="RNA";
+    by("study-desc").textContent=v.description;
+    by("study-note").textContent=v.note;
+    by("study-link").href=v.link;
+    const points=v.rows.map(r=>({label:r.label,points:["GCLC","GCLM"].map((g,j)=>({v:r[g],range:r.bands?r.bands[j]:null}))}));
+    logarithmic("forest",v.title,points,wide?-4:-2,2,wide?[.0625,.25,1,4]:[.25,.5,1,2,4]);
+    const box=by("study-rows");
+    box.replaceChildren();
+    const tab=el("table","",box);
+    tab.id="tissue-table";
+    el("caption",v.rows[0].bands?"Estimates and sensitivity ranges":"Estimates relative to this study’s reference",tab);
+    const tr=el("tr","",el("thead","",tab));
+    ["Comparison","GCLC","GCLM"].forEach(k=>el("th",k,tr).scope="col");
+    el("tbody","",tab);
+    rows("tissue-table",v.rows.map(r=>[[r.label,r.n],...["GCLC","GCLM"].map((g,j)=>[
+      fold(r[g]),r.bands?r.bands[j].map(s=>fixed(s,2)).join("–"):""
+    ])]));
+  }
+  function mixing(use="current"){
+    const site=by("site").value, m=D.mixing[site][by("mix-gene").value];
+    const e=m.Epithelial,s=m.Stromal;
+    const ref=e.reference_cells/(e.reference_cells+s.reference_cells);
+    const test=e.test_cells/(e.test_cells+s.test_cells);
+    if(use==="reference" || use==="test") by("ep-share").value=(use==="reference"?ref:test)*100;
+    const frac=Number(by("ep-share").value)/100;
+    const value=(frac*e.test_value+(1-frac)*s.test_value)/(frac*e.reference_value+(1-frac)*s.reference_value);
+    const bars=by("composition-bars");
+    bars.replaceChildren();
+    for(const [label,f] of [["Control lining",ref],["Lesion",test],["Common mix",frac]]){
+      const head=el("div","",bars);
+      head.className="band-label";
+      el("span",label,head);
+      el("span",pct(f)+" epithelial",head);
+      const b=el("div","",bars);
+      b.className="band";
+      b.setAttribute("aria-hidden","true");
+      el("i","",b).style.width=(100*f)+"%";
+    }
+    by("cell-count").textContent="Lesion samples include "+e.test_cells.toLocaleString("en-US")+" epithelial and "+
+      s.test_cells.toLocaleString("en-US")+" stromal cells."+(site==="EcO"?" Giving this small epithelial group much more weight makes that estimate particularly fragile.":"");
+    by("as-is").textContent=fold(m.observed_ratio);
+    by("as-if").textContent=fold(value);
+    by("percent").textContent=pct(frac);
+    by("ep-share").setAttribute("aria-valuetext",pct(frac)+" epithelial");
+  }
+  function fluid(){
+    const names=["Reported signal","Median-ratio scaling","Total scaling"];
+    logarithmic("fluid-plot","Ovarian fluid signal and 95% ranges",D.fluid.map((r,j)=>({
+      label:names[j],points:[{v:r.geometric_ratio,range:[r.welch_low,r.welch_high]}]
+    })),-2,2,[.25,.5,1,2,4]);
+    rows("fluid-table",D.fluid.map((r,j)=>[names[j],fold(r.geometric_ratio),fixed(r.welch_low,2)+"–"+fixed(r.welch_high,2)]));
+  }
+  let showFraction=true;
+  function simulate(){
+    const v=+by("supply").value,k=+by("turnover").value;
+    by("rate").textContent=fixed(v,2);
+    by("loss").textContent=fixed(k,2);
+    highlight("fraction",showFraction);highlight("amount",!showFraction);
+    const T=4, hMax=showFraction?1:Math.ceil(2*Math.max(1,v/k))/2;
+    const {root,w,text,line}=chart("simulation",238,showFraction?
+        "Artificial recovery fraction versus arbitrary time.":"Artificial pool amount versus arbitrary time.");
+    const x=t=>41+(w-58)*t/T,y=p=>190-173*p/hMax;
+    const amount=(t,a,b)=>a/b*(1-.6*Math.exp(-b*t));
+    const quantity=(t,a,b)=>showFraction?1-Math.exp(-b*t):amount(t,a,b);
+    for(let j=0;j<=4;j++){
+      const r=j*hMax/4;
+      line(x(0),y(r),x(T),y(r),"rule");
+      text(x(0)-7,y(r)+4,showFraction?pct(r).replace(".0%","%"):String(+fixed(r,2)),"axis","end");
+      text(x(j),209,String(j));
+    }
+    text(w/2,232,"Time in arbitrary units");
+    for (const [a,b,col,dash] of [[v,k,teal,false],[1,1,rust,true]]){
+      const pts=Array.from({length:161},(_,i)=>[x(T*i/160),y(quantity(T*i/160,a,b))].join(",")).join(" ");
+      svg("polyline",{points:pts,stroke:col,"stroke-width":dash?2.5:3.5,"stroke-dasharray":dash?"7 6":"none",fill:"none"},root);
+      const t=Math.LN2/b;
+      if(showFraction) svg("circle",{cx:x(t),cy:y(.5),r:dash?4:6,fill:col},root);
+    }
+    const msg=by("sim-note");
+    msg.replaceChildren();
+    strong(msg,k===1 ? "Both pools close half their starting gap in "+fixed(Math.LN2)+" time units. " : "Closing half the starting gap takes "+fixed(Math.LN2/k)+" time units in the example and "+fixed(Math.LN2)+" in the reference. ");
+    msg.append(k===1 ? "The fractional curves coincide. At equal turnover, changing supply changes the pool size and absolute gain." :
+        "The example closes its own starting gap "+(k>1?"faster":"more slowly")+" because its turnover differs.");
+    const show=(title,a,b)=>[title,fixed(a),fixed(b)];
+    rows("simulation-table",[
+      show("Prior level",1,v/k),show("At removal",.4,.4*v/k),
+      show("Initial net gain per time",.6,.6*v),show("Half-return time",Math.LN2,Math.LN2/k),
+      show("Amount at time 1",amount(1,1,1),amount(1,v,k)),
+      ["Gap closed at time 1",pct(1-Math.exp(-1)),pct(1-Math.exp(-k))]
+    ]);
+  }
+  let limit=6;
+  function evidence(){
+    const words=by("search").value.toLowerCase().trim().split(/\s+/);
+    const entries=D.evidence.filter(r=>{
+      const s=[r.id,r.source,r.setting,r.withdrawal,r.observation,r.limit].join(" ").toLowerCase();
+      return words.every(q=>s.includes(q));
+    });
+    by("entries").replaceChildren();
+    by("count").textContent=Math.min(limit,entries.length)+" of "+entries.length+" matching records";
+    if(!entries.length) el("p","No match in this selection. Try a different term.",by("entries"));
+    for(const r of entries.slice(0,limit)){
+      const article=el("article","",by("entries"));
+      const left=el("div","",article),right=el("div","",article);
+      el("h3",r.setting,left);
+      el("a",r.id,left).href=r.link;
+      el("small","Withdrawal evidence · "+r.withdrawal,left);
+      el("p",r.observation,right);
+      el("p",r.limit,right);
+    }
+    by("more").hidden=entries.length<=limit;
+  }
+  function bind(id,fn,how="click"){by(id).addEventListener(how,fn);}
+  bind("prior",()=>{denominator="stage";timed();});
+  bind("parallel",()=>{denominator="parallel";timed();});
+  bind("timed-gene",timed,"change");
+  bind("study",tissue,"change");
+  bind("ep-share",()=>mixing(),"input");
+  bind("site",()=>mixing("reference"),"change");
+  bind("mix-gene",()=>mixing(),"change");
+  bind("mix-reset",()=>mixing("reference"));
+  bind("mix-test",()=>mixing("test"));
+  bind("fraction",()=>{showFraction=true;simulate();});
+  bind("amount",()=>{showFraction=false;simulate();});
+  bind("supply",simulate,"input");
+  bind("turnover",simulate,"input");
+  bind("restore",()=>{by("supply").value=".5";by("turnover").value="1";showFraction=true;simulate();});
+  bind("search",()=>{limit=6;evidence();},"input");
+  bind("clear",()=>{by("search").value="";limit=6;evidence();by("search").focus();});
+  bind("more",()=>{limit+=10;evidence();});
+  function draw(){timed();tissue();fluid();simulate();}
+  draw();mixing("reference");evidence();
+  let frame=0;
+  window.addEventListener("resize",()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);});
+})();
+</script>
+</body>
+</html>
