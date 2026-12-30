@@ -1,4 +1,4 @@
-"""Generate the eight-page brief from aggregate results with ReportLab and static fonts."""
+"""Generate the nine-page brief from aggregate results with ReportLab and static fonts."""
 
 import csv
 import math
@@ -135,7 +135,7 @@ class Report:
             SOFT,
         )
         self.links(765, [("Data and code", HOME + "README.md")], 424, 8.3)
-        self.text(END, 765, f"0{self.num}   /   08", 8.5, "bold", TEAL, "right")
+        self.text(END, 765, f"0{self.num}   /   09", 8.5, "bold", TEAL, "right")
 
     def circle(self, x, y, r, fill):
         self.page.setFillColor(color(fill))
@@ -914,6 +914,102 @@ class Report:
         )
         self.page.showPage()
 
+    def registration(self):
+        self.begin("Trial registrations")
+        d = self.data["registry"]
+        self.heading(86, "Do registered studies track recovery?", 21.4)
+        self.para(
+            112,
+            f"I checked archived descriptions from {d['coverage']:,} fertility registrations in five registries. The outcome fields describe what investigators planned to measure. I checked posted results separately where those fields were available in the ClinicalTrials.gov records.",
+            153,
+        )
+        self.rect(M, 168, TW, 117, SOFTGRAY)
+        for i, (n, subtitle, desc, shade) in enumerate(
+            [
+                (
+                    d["named"],
+                    "Named endometriosis",
+                    "or related lesions in the title or condition",
+                    TEAL,
+                ),
+                (
+                    d["redox"],
+                    "Listed oxidative measures",
+                    "among the 66 named registrations",
+                    TEAL,
+                ),
+                (
+                    d["direct"],
+                    "Listed GSH-related terms",
+                    "including GCL or GPX in the 66 outcome descriptions",
+                    RUST,
+                ),
+            ]
+        ):
+            x = M + 13 + i * 173
+            if i:
+                self.rule(x - 9, 181, x - 9, 271, LINE, 0.85)
+            self.text(x, 210, str(n), 29, "serif", shade)
+            self.text(x, 231, subtitle, 9.65, "bold")
+            self.para(249, desc, 273, x, 151, size=9.55, step=13.3)
+        self.para(
+            308,
+            f"Of the full records, {d['three_mentions']} mentioned both endometriosis and a glutathione-related term. All three listed endometriosis as an exclusion or required its absence. Two endometrioma registrations with broader oxidative measures may refer to the same study.",
+            347,
+            size=10.35,
+            step=14.4,
+        )
+        self.heading(384, "Two leads in human ovarian cells", 18.8)
+        self.point(
+            413,
+            "Granulosa cells · planned GCL expression",
+            "A protocol for polycystic ovary syndrome mentions GCLC and GCLM gene expression. It cannot supply a healthy ovarian reference, a measurement of GCL activity or a recovery time.",
+            461,
+        )
+        samples = d["cumulus"]
+        total = int(sum(r["enrollment_in_group"] for r in samples))
+        count = int(sum(r["samples_in_description"] for r in samples))
+        self.point(
+            483,
+            "Cumulus cells · posted GPX3 expression",
+            f"An IVF study enrolled {total} people. Its gene expression results refer to {count} samples from the cells surrounding eggs. Treating samples as independent people would exaggerate precision. GPX3 is a peroxidase. The RNA result cannot tell us how fast cells make glutathione.",
+            533,
+            RUST,
+        )
+        self.rule(M, 552, END)
+        self.heading(584, "What could the search have missed?", 17.6)
+        coverage = d["title_check"]
+        self.para(
+            609,
+            f"A separate women’s health collection had {coverage['specific_title']} titles naming endometriosis or related lesions. Just {coverage['same_ID_and_title']} of these IDs also appeared in the fertility collection. Titles alone cannot rule out unlisted assays. Current registry records may also differ from these archived versions.",
+            650,
+            size=10.6,
+            step=15,
+        )
+        self.rect(M, 671, TW, 37, MINT)
+        self.text(
+            M + 12,
+            694,
+            "A follow-up visit after treatment does not establish when glutathione recovered.",
+            10.7,
+            "bold",
+            TEAL,
+        )
+        self.links(
+            729,
+            [
+                ("Registry review", HOME + "REGISTRIES.md"),
+                ("Study IDs", HOME + "results/registry_named.tsv"),
+                ("Granulosa protocol", "https://en.irct.ir/trial/44573"),
+                (
+                    "Cumulus results",
+                    "https://clinicaltrials.gov/study/NCT02606500?tab=results",
+                ),
+                ("Further timing checks", HOME + "results/registry_timing.tsv"),
+            ],
+        )
+        self.page.showPage()
+
     def final(self):
         self.begin("Recovery model")
         self.heading(85, "Can a smaller pool refill just as quickly?")
@@ -1040,6 +1136,7 @@ class Report:
         self.ovary()
         self.validation()
         self.profiles()
+        self.registration()
         self.final()
         if self.checks:
             raise ValueError(self.checks)

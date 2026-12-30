@@ -44,12 +44,12 @@ class ReadingCopies(unittest.TestCase):
                 r["parallel"][0] * r["change"], r["parallel"][2], places=6
             )
         self.assertIn("Unavailable", self.text[1])
-        self.assertIn("ARTIFICIAL EXAMPLE", self.text[7])
+        self.assertIn("ARTIFICIAL EXAMPLE", self.text[8])
         self.assertIn("Mathematical example only", self.html)
 
     def test_page_links(self):
-        self.assertEqual(len(self.text), 8)
-        self.assertEqual(len(self.pdf.outline), 8)
+        self.assertEqual(len(self.text), 9)
+        self.assertEqual(len(self.pdf.outline), 9)
         for i, p in enumerate(self.pdf.pages):
             self.assertIn("No independent human review", self.text[i])
             links = [a.get_object()["/A"]["/URI"] for a in p["/Annots"]]
@@ -169,11 +169,32 @@ class ReadingCopies(unittest.TestCase):
                 if scale == "primary":
                     self.assertIn(f"{r['observed_median_fold']:.3f}×", self.text[6])
 
+    def test_registry_readers(self):
+        d = self.data["registry"]
+        page = self.text[7]
+        self.assertIn(f"{d['coverage']:,} fertility registrations", page)
+        self.assertIn(f"{d['title_check']['specific_title']} titles", page)
+        self.assertIn(
+            f"Just {d['title_check']['same_ID_and_title']} of these IDs", page
+        )
+        self.assertEqual(d["direct"], 0)
+        self.assertEqual(d["three_mentions"], 3)
+        self.assertIn("109 samples", page)
+        self.assertIn("70 people", page)
+        self.assertIn("GCLC and GCLM", page)
+        self.assertIn("GPX3", page)
+        self.assertEqual(len(d["leads"]), 47)
+        self.assertEqual(len({v["id"] for v in d["leads"]}), 47)
+        self.assertEqual(sum(t["source"] == "PACTR" for t in d["leads"]), 5)
+        self.assertTrue(all(urlsplit(v["link"]).scheme == "https" for v in d["leads"]))
+        self.assertTrue(any("DR5" in v["observation"] for v in d["leads"]))
+        self.assertIn("Registry leads · 47", self.html)
+
     def test_fluids_and_tissues_remain_distinct(self):
         self.assertIn("follicular fluid", self.text[4])
         self.assertIn("25 of 26", self.text[4])
         self.assertIn("28 of 28", self.text[4])
-        self.assertIn("hypothesis", self.text[7])
-        self.assertIn("no safe treatment or cure", self.text[7])
+        self.assertIn("hypothesis", self.text[8])
+        self.assertIn("no safe treatment or cure", self.text[8])
         self.assertIn("ferroptotic stress", self.text[1])
         self.assertIn("could not verify the original workbook", self.text[0])

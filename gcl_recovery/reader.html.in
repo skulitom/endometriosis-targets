@@ -277,10 +277,22 @@
 <section id="records">
   <div class="eyebrow">07 &nbsp; / &nbsp; Study records</div>
   <h2>Look up the evidence</h2>
-  <p class="lead">Search the main records or the wider screen. The 358 rows in the wider screen include 21 matches to identifiers on the main list. Some entries are only titles or topic labels. A study may have several identifiers. This search is limited. Source links require internet access.</p>
-  <div class="sources"><a href="{{REPORT_BASE}}ARCHIVES.md">What the wider search added</a><a href="{{REPORT_BASE}}results/search_counts.tsv">Archive counts</a></div>
+  <p class="lead">Search the main records, the wider screen or 47 registry leads. The 358 rows in the wider screen include 21 matches to identifiers on the main list. Some entries are only titles or topic labels. Registered outcomes may be plans with no posted measurements. A study may have several identifiers. This search is limited. Source links require internet access.</p>
+  <div class="panel" id="reg-head">
+    <div>
+      <h3>What was registered?</h3>
+      <p>In a collection of 1,843 fertility registrations, <strong>66</strong> named endometriosis or related lesion terms in the title or condition. Three listed broader oxidative measures. None of the 66 listed the glutathione or related enzyme terms we checked in their outcome fields.</p>
+      <p class="fine">This collection is incomplete. Only 25 of 775 IDs from a separate set of relevant titles also appear here. The 47 leads below combine several sources, including records for other conditions.</p>
+    </div>
+    <div>
+      <h3>Two ovarian leads</h3>
+      <p>A study in polycystic ovary syndrome planned to examine GCLC and GCLM RNA in granulosa cells. Another study reported GPX3 expression in 109 cumulus samples from a study enrolling 70 people. Neither measured a healthy ovarian recovery rate in the available records.</p>
+      <button type="button" id="registry-open">Browse registry leads</button>
+    </div>
+  </div>
+  <div class="sources"><a href="{{REPORT_BASE}}REGISTRIES.md">Registry review</a><a href="{{REPORT_BASE}}results/registry_named.tsv">66 registrations</a><a href="{{REPORT_BASE}}ARCHIVES.md">What the wider search added</a><a href="{{REPORT_BASE}}results/search_counts.tsv">Archive counts</a></div>
   <div class="finder">
-    <label class="stack">Collection<select id="record-set"><option value="evidence">Main records · 43</option><option value="archives">Wider screen · 358</option></select></label>
+    <label class="stack">Collection<select id="record-set"><option value="evidence">Main records · 43</option><option value="archives">Wider screen · 358</option><option value="registry">Registry leads · 47</option></select></label>
     <label class="stack">Search study, cell type or result<input type="search" id="search" placeholder="Try GCLC, hormone, GSE212787 or fluid"></label>
     <button id="clear" type="button">Clear</button>
     <span id="count" role="status"></span>
@@ -296,7 +308,7 @@
   <div class="sources"><a href="{{REPORT_BASE}}README.md">Public analysis</a><a href="{{REPORT_BASE}}METHODS.md">Methods</a><a href="{{REPORT_BASE}}SOURCES.md">Sources and limits</a><a href="{{REPORT_BASE}}RESULTS.md">Data tables</a></div>
 </section>
 </main>
-<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision 7a9ab63</div></footer>
+<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision 1bb2738</div></footer>
 <script type="application/json" id="data">{{REPORT_DATA}}</script>
 <script>{{REPORT_SCRIPT}}</script>
 </body>

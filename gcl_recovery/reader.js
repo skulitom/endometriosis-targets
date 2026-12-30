@@ -349,7 +349,8 @@
   function evidence(){
     const words=by("search").value.toLowerCase().trim().split(/\s+/);
     const source=by("record-set").value;
-    const entries=D[source].filter(r=>{
+    const collection=source==="registry"?D.registry.leads:D[source];
+    const entries=collection.filter(r=>{
       const s=[r.id,r.source,r.setting,r.withdrawal,r.observation,r.limit,r.kind].join(" ").toLowerCase();
       return words.every(q=>s.includes(q));
     });
@@ -361,10 +362,11 @@
       const left=el("div","",article),right=el("div","",article);
       el("h3",r.setting,left);
       el("a",r.id,left).href=r.link;
-      if(source==="archives"){
+      if(source==="archives"||source==="registry"){
         el("small",r.source+" · "+r.kind,left);
         el("p",r.observation==="Topic only"?"Topic only. Check the original record for measurements and timing.":r.observation,right);
         if(r.ledger)el("p","This identifier is also in the main records.",right);
+        if(r.source==="PACTR")el("p","The link opens the registry. Look up the listed study ID.",right);
       } else {
         el("small","Withdrawal evidence · "+r.withdrawal,left);
         el("p",r.observation,right);
@@ -397,6 +399,11 @@
   bind("two-genes",()=>{includeModifier=false;balance();});
   bind("three-genes",()=>{includeModifier=true;balance();});
   bind("bounds-scale",boundsPlot,"change");
+  bind("registry-open",()=>{
+    by("record-set").value="registry";by("search").value="";limit=6;evidence();
+    by("record-set").focus({preventScroll:true});
+    by("record-set").scrollIntoView({block:"center"});
+  });
   bind("record-set",()=>{limit=6;evidence();},"change");
   bind("search",()=>{limit=6;evidence();},"input");
   bind("clear",()=>{by("search").value="";limit=6;evidence();by("search").focus();});

@@ -122,6 +122,11 @@ input[type=range]{display:block;width:100%;padding:0;margin:0 0 9px;accent-color
 .readout{max-width:825px;margin-top:26px}
 .readout p{margin-top:6px}
 .finder{justify-content:flex-start;align-items:flex-end;margin-bottom:12px}
+#reg-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,56px)}
+#reg-head p{font-size:.98rem}
+#reg-head p.fine{font-size:.87rem}
+#registry-open{margin-top:19px}
+@media(max-width:760px){#reg-head{grid-template-columns:1fr}}
 .finder{margin-top:22px}
 .finder label:first-child{width:min(235px,100%)}
 #balance-table td:last-child,#bounds-table td:last-child{white-space:nowrap}

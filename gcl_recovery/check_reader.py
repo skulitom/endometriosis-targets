@@ -258,6 +258,26 @@ def check(p, width, d, shots):
         matches = [identifier, "33678318"] if identifier == "31439975" else [identifier]
         assert p.locator("#entries article a").all_text_contents() == matches
         bounds(identifier)
+    click("registry-open")
+    assert text("count") == "6 of 47 matching records"
+    assert p.input_value("#record-set") == "registry" and p.input_value("#search") == ""
+    if shots:
+        p.locator("#reg-head").screenshot(path=str(shots / f"registry-{width}.png"))
+    bounds("registry")
+    while p.locator("#more").is_visible():
+        click("more")
+    assert p.locator("#entries article a").all_text_contents() == [
+        r["id"] for r in d["registry"]["leads"]
+    ]
+    for terms, item in [
+        ("granulosa gclm", "IRCT20191226045899N1"),
+        ("gpx3 cumulus", "NCT02606500"),
+        ("imaging", "NCT04481321"),
+        ("NCT05460858", "NCT05460858"),
+    ]:
+        p.fill("#search", terms)
+        assert item in p.locator("#entries article a").all_text_contents()
+        bounds(item)
     p.select_option("#record-set", "evidence")
     p.fill("#search", "mtbls8621")
     assert "MTBLS8621" in text("entries")

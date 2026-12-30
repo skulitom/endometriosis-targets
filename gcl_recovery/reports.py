@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
-REVISION = "7a9ab63f84aad034d093cadcdd87c9dc61eb171b"
+REVISION = "1bb2738d51740f89db586aeba9fff4a4b42681da"
 HOME = (
     "https://github.com/skulitom/endometriosis-targets/blob/"
     + REVISION
@@ -233,6 +233,70 @@ def extra_records():
     if len(listings) != 358 or sum(r["ledger"] for r in listings) != 21:
         raise ValueError("Check coverage of the additional terms")
     return listings
+
+
+def registry_data():
+    """One reading per registry identifier. Registration and participant counts differ."""
+    d = meta("registry_audit")
+    totals = d["fertility_counts"]
+    if (
+        d["fertility_records"],
+        d["fertility_named_denominator"],
+        totals["named_and_outcome_redox"],
+        totals["named_and_outcome_GSH"],
+    ) != (1843, 66, 3, 0):
+        raise ValueError("Review the registry summary")
+    by_id = {}
+    for name, heading in [
+        ("registry_candidates", "Outcome and eligibility review"),
+        ("registry_timing", "Other follow-up measures"),
+        ("registry_titles", "Title lead"),
+    ]:
+        for r in rows(name):
+            key = r["id"]
+            link = r["source_link"]
+            if urlsplit(link).scheme != "https":
+                raise ValueError("Review registry link")
+            if key in by_id:
+                if link != by_id[key]["link"]:
+                    raise ValueError("Inconsistent registry location")
+                if name == "registry_timing" and key == "IRCT20261023071526N1":
+                    by_id[key]["observation"] += " " + r["reading"]
+                continue
+            by_id[key] = {
+                "id": key,
+                "link": link,
+                "source": r.get("source", "ClinicalTrials.gov"),
+                "setting": r.get("category", heading),
+                "kind": heading
+                if r.get("category")
+                else ("Protocol text" if "timing" in name else "Assays unconfirmed"),
+                "observation": r["reading"],
+            }
+    if len(by_id) != 47:
+        raise ValueError("Reconcile registration identifiers")
+    important = [
+        "IRCT20191226045899N1",
+        "NCT02606500",
+        "NCT05460858",
+        "NCT04160611",
+        "IRCT20261023071526N1",
+        "NCT04481321",
+    ]
+    records = [by_id.pop(k) for k in important] + list(by_id.values())
+    return {
+        "leads": records,
+        "coverage": d["fertility_records"],
+        "named": d["fertility_named_denominator"],
+        "redox": totals["named_and_outcome_redox"],
+        "direct": totals["named_and_outcome_GSH"],
+        "three_mentions": totals["any_lesion_and_record_GSH"],
+        "title_check": d["title_check"],
+        "cumulus": [
+            numeric(v, "enrollment_in_group", "samples_in_description", "mean", "sd")
+            for v in rows("registry_cumulus")
+        ],
+    }
 
 
 def make_data():
@@ -549,6 +613,7 @@ def make_data():
         "donors": donor_data(),
         "profiles": profile_data(),
         "archives": extra_records(),
+        "registry": registry_data(),
         "pool": {
             "matched": meta("pool_coverage")["matched_lines"],
             "groups": int(one("pool_checks", check="protein split")["lineages_used"]),
