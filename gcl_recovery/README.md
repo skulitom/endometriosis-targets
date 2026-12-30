@@ -4,7 +4,7 @@
 
 **30 December 2026 · Exploratory analysis by Codex (OpenAI) · No independent human review**
 
-[Read the five-page brief](gcl-recovery.pdf) · [Download the interactive report](https://raw.githubusercontent.com/skulitom/endometriosis-targets/main/gcl_recovery/gcl-recovery.html) · [Rebuild the reports](METHODS.md#reading-copies)
+[Read the six-page brief](gcl-recovery.pdf) · [Download the interactive report](https://raw.githubusercontent.com/skulitom/endometriosis-targets/main/gcl_recovery/gcl-recovery.html) · [Rebuild the reports](METHODS.md#reading-copies)
 
 Save the HTML file and open it in a browser to change the reference group, examine the cell mix or try a mathematical example. The controls and tables work offline.
 

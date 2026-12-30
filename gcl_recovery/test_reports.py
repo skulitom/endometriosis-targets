@@ -32,7 +32,7 @@ class ReadingCopies(unittest.TestCase):
         self.assertEqual(len(self.data["evidence"]), 43)
 
     def test_cardinality_and_clock(self):
-        self.assertEqual(len(self.data["studies"]), 8)
+        self.assertEqual(len(self.data["studies"]), 9)
         self.assertEqual(len(self.data["organoid"]), 5)
         self.assertEqual(self.data["clocks"][0]["example"], "reference")
         self.assertEqual(
@@ -44,12 +44,12 @@ class ReadingCopies(unittest.TestCase):
                 r["parallel"][0] * r["change"], r["parallel"][2], places=6
             )
         self.assertIn("Unavailable", self.text[1])
-        self.assertIn("ARTIFICIAL EXAMPLE", self.text[4])
+        self.assertIn("ARTIFICIAL EXAMPLE", self.text[5])
         self.assertIn("Mathematical example only", self.html)
 
     def test_page_links(self):
-        self.assertEqual(len(self.text), 5)
-        self.assertEqual(len(self.pdf.outline), 5)
+        self.assertEqual(len(self.text), 6)
+        self.assertEqual(len(self.pdf.outline), 6)
         for i, p in enumerate(self.pdf.pages):
             self.assertIn("No independent human review", self.text[i])
             links = [a.get_object()["/A"]["/URI"] for a in p["/Annots"]]
@@ -74,7 +74,7 @@ class ReadingCopies(unittest.TestCase):
             for row in study["donors"]["rows"]:
                 self.assertIn(f"{row[g]:.3f}×", t[2])
         for z in self.data["organoid"].values():
-            for v in [*z["stage"][1:], z["parallel"][2], z["change"]]:
+            for v in [*z["stage"][1:], z["early"][2], z["parallel"][2], z["change"]]:
                 self.assertIn(f"{v:.3f}×", t[1])
         for z in self.data["mixing"].values():
             for k in ["observed_ratio", "fixed_reference_weights_ratio"]:
@@ -83,11 +83,30 @@ class ReadingCopies(unittest.TestCase):
             self.assertIn(f"{z['geometric_ratio']:.3f}×", t[3])
             self.assertIn(f"{z['welch_low']:.3f}–{z['welch_high']:.3f}", t[3])
 
+    def test_new_reference_and_external_line_checks(self):
+        for item in self.data["organoid"].values():
+            for a, b in zip(item["early"], item["stage"], strict=True):
+                self.assertAlmostEqual(a / item["early"][0], b)
+        states = self.data["states"]
+        self.assertEqual(len(states), 16)
+        self.assertTrue(all(len(stage) == 6 for stage in states.values()))
+        for number, places in [(0, 0), (1, 1)]:
+            value = states["ciliated"][number]["approx_pooled_percent"]
+            self.assertIn(f"{value:.{places}f}%", self.text[4])
+        for k in self.data["pool"]["rows"]:
+            self.assertIn(f"{k['equal_lineage_fraction']:.1%}", self.text[4])
+            self.assertIn(f"{k['pairs']:,.0f}", self.text[4])
+        self.assertIn("48.3%", self.text[4])
+        self.assertIn("39.6% to 59.7%", self.text[4])
+        self.assertIn("626", self.text[3])
+        for r in self.data["studies"]["lining"]["rows"]:
+            self.assertIn(f"{r['GCLC']:.3f}×", self.text[4])
+
     def test_fluids_and_tissues_remain_distinct(self):
         self.assertIn("follicular fluid", self.text[3])
         self.assertIn("25 of 26", self.text[3])
         self.assertIn("28 of 28", self.text[3])
-        self.assertIn("hypothesis", self.text[4])
-        self.assertIn("no safe treatment or cure", self.text[4])
+        self.assertIn("hypothesis", self.text[5])
+        self.assertIn("no safe treatment or cure", self.text[5])
         self.assertIn("ferroptotic stress", self.text[1])
         self.assertIn("could not verify the original workbook", self.text[0])

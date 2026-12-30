@@ -34,7 +34,7 @@
   </div>
 </header>
 <nav aria-label="In this report"><div class="frame">
-  <a href="#uterus">Uterine timing</a><a href="#lesions">Lesions</a><a href="#composition">Cell mix</a><a href="#ovary">Ovarian fluid</a><a href="#model">Model</a><a href="#records">Evidence</a>
+  <a href="#uterus">Uterine timing</a><a href="#lesions">Lesions</a><a href="#composition">Cell mix</a><a href="#ovary">Ovarian fluid</a><a href="#pool">Protein check</a><a href="#model">Model</a><a href="#records">Evidence</a>
 </div></nav>
 <noscript><p class="frame">This report uses offline JavaScript for its controls and data tables. <a href="{{REPORT_BASE}}README.md">Read the full static summary on GitHub</a>.</p></noscript>
 <main class="frame" id="main">
@@ -44,13 +44,14 @@
     <h2>What changed after the hormones stopped?</h2>
     <p>Glutamate–cysteine ligase (GCL) starts the process of making glutathione. Its catalytic part, <strong>GCLC</strong>, carries out the reaction. Its modifier, <strong>GCLM</strong>, can increase activity.</p>
     <p>In six human uterine epithelial organoid lines, both transcripts fell after hormone withdrawal. They started high relative to parallel cultures.</p>
+    <p>Compared with the earlier stage before differentiation, GCLC was 23% lower and GCLM was 13% higher at 48 hours. That gives a different picture of the same two genes.</p>
     <p class="caution">The study modeled menstruation and tissue regeneration. We could not confirm that donors were free of endometriosis. It does not measure recovery of glutathione after ferroptotic stress.</p>
-    <div class="sources"><a href="{{HORMONE_DOI}}">Nikolakopoulou et al.</a><a href="{{REPORT_BASE}}REPRODUCTIVE.md">Calculation</a></div>
+    <div class="sources"><a href="{{HORMONE_DOI}}">Nikolakopoulou et al.</a><a href="{{REPORT_BASE}}REPRODUCTIVE.md">Calculation</a><a href="{{REPORT_BASE}}REFERENCES.md">Three references</a></div>
   </div>
   <div class="panel">
     <div class="line"><h3>Uterine organoid RNA</h3><label>Gene <select id="timed-gene" aria-label="Organoid gene"></select></label></div>
     <fieldset class="pills"><legend>Compare each time with</legend>
-      <button id="prior" aria-pressed="true">Pre-withdrawal stage</button><button id="parallel" aria-pressed="false">Parallel cultures</button>
+      <button id="prior" aria-pressed="true">Before withdrawal</button><button id="earlier" aria-pressed="false">Before differentiation</button><button id="parallel" aria-pressed="false">Parallel cultures</button>
     </fieldset>
     <div class="chart" id="stage-plot"></div>
     <div id="timed-facts" aria-live="polite"></div>
@@ -58,7 +59,26 @@
     <details><summary>Read the values for all five genes</summary>
       <div class="scroll"><table id="time-table"><caption>Stage-specific ratios for the selected comparison</caption>
       <thead><tr><th>Gene</th><th>Before</th><th>24 h</th><th>48 h</th></tr></thead><tbody></tbody></table></div>
-      <p class="fine">The preceding stage was progesterone differentiation. Parallel cultures had no added hormones. Times after further interventions are excluded. The published tables lack a parallel change contrast at 24 h. We have no test of the derived 48 h ratio to parallel cultures against 1.</p>
+      <p class="fine">“Before” is the progesterone-differentiated stage immediately before withdrawal. The earlier stage precedes differentiation. Parallel cultures had no added hormones. Times after further interventions are excluded. The published tables lack a parallel change contrast at 24 h. We have no test of the derived 48 h ratio to parallel cultures against 1.</p>
+    </details>
+  </div>
+</section>
+<section class="spread follow" id="states">
+  <div class="intro">
+    <div class="eyebrow">Companion study &nbsp; / &nbsp; Single cells</div>
+    <h2>Which cells were sampled?</h2>
+    <p>In a separate single-cell analysis of the uterine organoid model, 85,628 cells came from three donor codes across six stages. The first sample was taken 48 hours after hormone withdrawal.</p>
+    <p>About 67% were classified as ciliated at that first stage, compared with 1.4% in the next sample. All three samples at the first stage were labeled as collected before the cells were transferred to fresh culture. All later samples were labeled as collected after that step.</p>
+    <p class="caution">Each stage is a new sample. The counts cannot show what happened inside individual cells or explain the preceding 48 hours.</p>
+    <div class="sources"><a href="{{REPORT_BASE}}results/epi_composition.tsv">Readings</a><a href="{{REPORT_BASE}}REFERENCES.md">Methods and limits</a></div>
+  </div>
+  <div class="panel">
+    <h3>Share of cells in one state</h3>
+    <label class="stack">Epithelial state<select id="state"></select></label>
+    <div class="chart" id="state-plot"></div>
+    <p class="fine">Dots show pooled shares. Lines span the lowest and highest of three donor curves. These are approximate readings of published figures. They are not confidence intervals.</p>
+    <details><summary>Read six stage estimates</summary>
+      <table id="state-table"><caption>Approximate percentage of sampled cells</caption><thead><tr><th>Stage</th><th>Pooled</th><th>Range</th></tr></thead><tbody></tbody></table>
     </details>
   </div>
 </section>
@@ -114,8 +134,9 @@
     <h2>What does the fluid around the egg tell us?</h2>
     <p>One signal was tentatively assigned to γ-glutamylcysteine, the product of GCL. Its identity remains uncertain. The analysis compares 19 ovarian endometriosis profiles with 23 profiles from people in fertility care for other reasons.</p>
     <p>In each group, the two largest readings account for nearly half the total. The data allow a large decrease or increase.</p>
+    <p>None of 626 reported features matched the tested ion masses for GSH or its oxidized form. Either could still be present in the specimens.</p>
     <p class="caution">Fluid sampled at egg retrieval cannot tell us which cells produced the signal or whether ovarian function would be preserved.</p>
-    <div class="sources"><a href="{{FLUID_LINK}}">MTBLS8621</a><a href="{{REPORT_BASE}}results/fluid_check.json">Chemical checks</a></div>
+    <div class="sources"><a href="{{FLUID_LINK}}">MTBLS8621</a><a href="{{REPORT_BASE}}results/ion_check.tsv">Mass checks</a></div>
   </div>
   <div class="panel">
     <h3>Relative signal in follicular fluid</h3>
@@ -125,8 +146,28 @@
     <p class="fine">Welch intervals on log signals assume independent profiles. Matched characteristics and laboratory effects may matter. A range including 1 does not show equal response.</p>
   </div>
 </section>
+<section id="pool" class="spread">
+  <div class="intro">
+    <div class="eyebrow">05 &nbsp; / &nbsp; Other human cells</div>
+    <h2>Does the protein pattern predict less glutathione?</h2>
+    <p>As a check, we matched both GCL proteins and reduced glutathione (GSH) for 370 human cancer cell lines. We compared lines from the same cancer lineage and asked how often the line with less GCLC had less GSH.</p>
+    <p>When one GCL protein was lower and the other higher, knowing their directions did little to predict which line had less GSH. Large differences in GCLC rank showed more agreement in a small subset.</p>
+    <p class="caution">Cancer lines test an assumption. They provide no recovery times for lesions or healthy reproductive cells.</p>
+    <div class="sources"><a href="{{REPORT_BASE}}POOL.md">Model and uncertainty</a><a href="{{REPORT_BASE}}results/pool_checks.tsv">All comparisons</a></div>
+  </div>
+  <div class="panel">
+    <h3>How often was baseline GSH lower?</h3>
+    <fieldset class="pills"><legend>Give equal weight to each</legend>
+      <button id="lineage" aria-pressed="true">Cancer lineage</button><button id="pair" aria-pressed="false">Pair of cell lines</button>
+    </fieldset>
+    <div class="chart" id="pool-plot"></div>
+    <div id="pool-facts" aria-live="polite"></div>
+    <table id="pool-table"><caption>Pairs overlap within 18 cancer lineages</caption><thead><tr><th>Protein pattern</th><th>Pairs</th><th>Lower GSH</th></tr></thead><tbody></tbody></table>
+    <p class="fine">Each comparison includes lineages with at least five matched lines. The middle group includes the other two groups. The dashed midpoint marks 50%. Shared lines make these pairs statistically dependent.</p>
+  </div>
+</section>
 <section id="model">
-  <div class="eyebrow amber">05 &nbsp; / &nbsp; Mathematical example only</div>
+  <div class="eyebrow amber">06 &nbsp; / &nbsp; Mathematical example only</div>
   <h2>Can a smaller pool fill at the same pace?</h2>
   <p class="lead">This example has a constant supply and a loss proportional to the pool. Both start with 60% of their own baseline missing. Change the supply and turnover and compare the amount restored with the fraction of the gap closed.</p>
   <div class="panel example">
@@ -157,7 +198,7 @@
   </div>
 </section>
 <section id="records">
-  <div class="eyebrow">06 &nbsp; / &nbsp; Study records</div>
+  <div class="eyebrow">07 &nbsp; / &nbsp; Study records</div>
   <h2>Look up the evidence</h2>
   <p class="lead">Search the selected studies, reviews and close calls. The archive search was limited. An absent study could change the answer. Source links require internet access.</p>
   <div class="finder">
@@ -176,7 +217,7 @@
   <div class="sources"><a href="{{REPORT_BASE}}README.md">Public analysis</a><a href="{{REPORT_BASE}}METHODS.md">Methods</a><a href="{{REPORT_BASE}}SOURCES.md">Sources and limits</a><a href="{{REPORT_BASE}}RESULTS.md">Data tables</a></div>
 </section>
 </main>
-<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision 3293554</div></footer>
+<footer><div class="frame">30 December 2026 &nbsp; · &nbsp; Codex (OpenAI) &nbsp; · &nbsp; Original reporting under CC BY 4.0 &nbsp; · &nbsp; Data and methods from GitHub revision cff28dc</div></footer>
 <script type="application/json" id="data">{{REPORT_DATA}}</script>
 <script>{{REPORT_SCRIPT}}</script>
 </body>

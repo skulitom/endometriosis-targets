@@ -56,15 +56,15 @@
   options("timed-gene",Object.keys(D.organoid).map(k=>[k,k]));
   function timed(){
     const gene=by("timed-gene").value, d=D.organoid[gene], a=d[denominator];
-    const isPre=denominator==="stage";
-    highlight("prior",isPre);highlight("parallel",!isPre);
-    const yMax=isPre ? 1.5:4;
+    const isPre=denominator==="stage", isEarly=denominator==="early";
+    highlight("prior",isPre);highlight("earlier",isEarly);highlight("parallel",denominator==="parallel");
+    const yMax=isPre ? 1.5 : isEarly ? 3 : 4;
     const {root,w,text,line}=chart("stage-plot",232,gene+" RNA relative to "+
-      (isPre ? "the stage before hormone withdrawal":"parallel no-hormone cultures")+
+      (isPre ? "the stage before hormone withdrawal":isEarly ? "the stage before differentiation":"parallel no-hormone cultures")+
       ". Before withdrawal, 24 hours, 48 hours. "+a.map(v=>fold(v)).join(", "));
     const base=201, x0=w<340 ? 34:42, width=w-x0-3, step=width/3;
     const y=v=> base-173*v/yMax;
-    [0,...(isPre ? [.5,1,1.5] : [1,2,3,4])].forEach(v=>{
+    [0,...(isPre ? [.5,1,1.5] : isEarly ? [1,2,3] : [1,2,3,4])].forEach(v=>{
       line(x0,y(v),w-2,y(v),v===1?"base":"rule");
       text(x0-8,y(v)+4,String(v)+"×","axis","end");
     });
@@ -84,11 +84,14 @@
     if(isPre){
       msg.append("At 48 hours, the fitted RNA level was "+fold(a[2])+" the pre-withdrawal level. ");
       msg.append("Select parallel cultures to compare groups at the same stage.");
+    }else if(isEarly){
+      msg.append("At 48 hours, the fitted RNA level was "+fold(a[2])+" the level before differentiation. The comparison includes the intervening hormone response.");
     }else{
-      msg.append("The schedule-to-parallel ratio went from "+fold(a[0])+" to "+fold(a[2])+". The ratio of changes was "+fold(d.change)+".");
+      msg.append("The ratio to no-hormone cultures went from "+fold(a[0])+" to "+fold(a[2])+". The ratio of changes was "+fold(d.change)+".");
     }
     by("timed-foot").textContent=isPre ?
       "Each bar uses the pre-withdrawal stage as 1. The source tests each stage against the other six combined. No pairwise uncertainty was available." :
+      isEarly ? "The reference precedes the three bars. The first bar is the stage immediately before hormone withdrawal. The source has no direct tests of these reconstructed ratios." :
       "The 48 h change relative to the parallel change has an adjusted p value of "+d.q.toPrecision(3)+". There is no separate test for the final level. A 24 h parallel contrast was unavailable.";
     rows("time-table",Object.entries(D.organoid).map(([k,r])=>[k,...r[denominator].map(v=>fold(v))]));
   }
@@ -132,13 +135,69 @@
     box.replaceChildren();
     const tab=el("table","",box);
     tab.id="tissue-table";
-    el("caption",v.rows[0].bands?"Estimates and sensitivity ranges":"Estimates relative to this study’s reference",tab);
+    el("caption",key==="lining"?"Estimates and pointwise 95% intervals":v.rows[0].bands?"Estimates and sensitivity ranges":"Estimates relative to this study’s reference",tab);
     const tr=el("tr","",el("thead","",tab));
     ["Comparison","GCLC","GCLM"].forEach(k=>el("th",k,tr).scope="col");
     el("tbody","",tab);
     rows("tissue-table",v.rows.map(r=>[[r.label,r.n],...["GCLC","GCLM"].map((g,j)=>[
       fold(r[g]),r.bands?r.bands[j].map(s=>fixed(s,2)).join("–"):""
     ])]));
+  }
+  options("state",Object.keys(D.states).map(k=>[k,k]));
+  function states(){
+    const current=by("state").value, data=D.states[current];
+    const {w,line,text,root}=chart("state-plot",307,current+" as a share of captured cells. Donor ranges and estimates in the table below.");
+    const max=Math.max(...data.map(x=>x.approx_max_of_three_percent));
+    const top=[1,2,5,10,20,40,60,80,100].find(v=>max<=v);
+    const x=v=>17+(w-38)*v/top;
+    for(const v of [0,top/2,top]){
+      line(x(v),23,x(v),303,"rule");
+      text(x(v),13,v+"%");
+    }
+    const point=v=>fixed(v,v>=10?1:2)+"%";
+    const arr=[];
+    data.forEach((d,i)=>{
+      const cy=43+i*47;
+      const v=d.approx_pooled_percent,lo=d.approx_min_of_three_percent,hi=d.approx_max_of_three_percent;
+      const stage=d.stage.replace("Horm Withdr","Withdrawal").replace("E2-diff","Estradiol").replace(/(\d+)h$/, "$1 h");
+      svg("rect",{x:0,y:cy-14,width:w,height:18,fill:"white"},root);
+      text(1,cy,stage,"label","start");
+      text(w-2,cy,point(v),"label","end");
+      line(x(lo),cy+16,x(hi),cy+16,"",{stroke:"#6e9998","stroke-width":3});
+      for(const u of [lo,hi])line(x(u),cy+12,x(u),cy+20,"",{stroke:"#6e9998","stroke-width":2});
+      svg("circle",{cx:x(v),cy:cy+16,r:5,fill:teal},root);
+      arr.push([stage,point(v),fixed(lo,2)+"–"+fixed(hi,2)+"%"]);
+    });
+    rows("state-table",arr);
+  }
+  let groupWeight=true;
+  function pool(){
+    highlight("lineage",groupWeight);highlight("pair",!groupWeight);
+    const d=D.pool, k=groupWeight?"equal_lineage_fraction":"pair_weighted_fraction";
+    const {w,line,text,root}=chart("pool-plot",194,"Fraction with lower GSH, weighted by "+(groupWeight?"cancer lineage":"cell-line pair")+". "+d.rows.map(z=>z.name+" "+pct(z[k])).join(". "));
+    const x=v=>16+(w-36)*v;
+    for(const v of [0,.25,.5,.75,1]){
+      line(x(v),23,x(v),189,v===.5?"base":"rule");
+      text(x(v),13,(100*v)+"%");
+    }
+    const arr=[];
+    d.rows.forEach((r,i)=>{
+      const y=44+i*56;
+      svg("rect",{x:0,y:y-14,width:w,height:18,fill:"white"},root);
+      text(1,y,r.name,"label","start");
+      text(w-1,y,pct(r[k]),"label","end");
+      line(x(0),y+17,x(r[k]),y+17,"",{stroke:i?"#638584":teal,"stroke-width":7});
+      line(x(.5),y+9,x(.5),y+25,"base");
+      svg("circle",{cx:x(r[k]),cy:y+17,r:5,fill:i?"#345c61":teal},root);
+      arr.push([r.name,r.pairs.toLocaleString("en-US"),pct(r[k])]);
+    });
+    rows("pool-table",arr);
+    const r=d.rows[0], out=by("pool-facts");
+    out.replaceChildren();
+    strong(out,"Opposing directions · "+pct(r[k])+". ");
+    out.append(groupWeight ? "The 95% range from resampling cancer lineages was "+d.range.map(pct).join(" to ")+". Each lineage counts once." :
+      "GSH was lower in "+r.lower.toLocaleString("en-US")+" of "+r.pairs.toLocaleString("en-US")+" comparisons. Lineages with more pairs count more.");
+    out.append(" A model trained on other lineages ordered "+pct(d.model[k])+" of these pairs correctly under this weighting.");
   }
   function mixing(use="current"){
     const site=by("site").value, m=D.mixing[site][by("mix-gene").value];
@@ -235,6 +294,10 @@
   }
   function bind(id,fn,how="click"){by(id).addEventListener(how,fn);}
   bind("prior",()=>{denominator="stage";timed();});
+  bind("earlier",()=>{denominator="early";timed();});
+  bind("state",states,"change");
+  bind("lineage",()=>{groupWeight=true;pool();});
+  bind("pair",()=>{groupWeight=false;pool();});
   bind("parallel",()=>{denominator="parallel";timed();});
   bind("timed-gene",timed,"change");
   bind("study",tissue,"change");
@@ -251,7 +314,7 @@
   bind("search",()=>{limit=6;evidence();},"input");
   bind("clear",()=>{by("search").value="";limit=6;evidence();by("search").focus();});
   bind("more",()=>{limit+=10;evidence();});
-  function draw(){timed();tissue();fluid();simulate();}
+  function draw(){timed();tissue();states();fluid();pool();simulate();}
   draw();mixing("reference");evidence();
   let frame=0;
   window.addEventListener("resize",()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);});

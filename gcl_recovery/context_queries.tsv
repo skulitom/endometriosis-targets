@@ -80,3 +80,53 @@ X	19	repo	"""endometriosis"" ""GSH"" in:readme"	60	3
 X	20	repo	"""Nrf2"" ""endometriotic"" in:readme"	60	0
 X	21	repo	"""oxidative stress"" ""endometrial stromal"" in:readme"	60	1
 X	22	repo	"""reversible"" ""GSH depletion"" in:readme"	60	1
+Y	0	code	"""decidualization"" ""withdrawal"" ""single-cell"" endometrial"	55	55
+Y	1	code	"""decidualization"" ""drop-seq"" data stromal"	55	6
+Y	2	code	"""decidualization"" ""WD"" ""EnSC"" single cell"	55	55
+Y	3	code	"""decidualization"" ""senescence"" ""GCLC"""	55	23
+Y	4	code	"""hormone withdrawal"" ""glutathione"" ""endometrial"" cell"	55	16
+Y	5	code	"""after withdrawal"" endometriotic cells glutathione"	55	0
+Y	6	code	"""after removal"" ""endometriotic stromal"" glutathione"	55	0
+Y	7	code	"""glutathione"" ""endometriotic epithelial cells"" GSH"	55	2
+Y	8	code	"""glutathione levels"" ""endometriotic cells"" GSH"	55	1
+Y	9	code	"""glutathione levels"" ""endometriotic stromal"" GSH"	55	0
+Y	10	code	"""glutathione content"" ""endometriotic"" lesions GSH"	55	1
+Y	11	code	"""GSH"" ""endometrioma"" ""cystine"" ""recovery"""	55	25
+Y	12	code	"""replenishment"" ""endometriosis"" ""GSH"" cells stromal"	55	45
+Y	13	code	"""resynthesis"" ""endometrial cells"" GSH"	55	1
+Y	14	code	"""reconstitution"" ""endometriotic"" ""GSH"" stromal"	55	53
+Y	15	code	"""endometriotic"" ""GSH synthesis"" epithelial"	55	5
+Y	16	code	"""glutathione synthesis"" ""endometriotic"" expression"	55	8
+Y	17	code	"""GSH"" ""GSSG"" ""endometriotic epithelial"""	55	0
+Y	18	code	"""GSH"" ""GSSG"" ""endometriotic stromal"""	55	2
+Y	19	code	"""after treatment"" ""endometriotic"" ""glutathione"" epithelial"	55	22
+Y	20	code	"""GSH"" ""withdrawal"" ""endometrial stromal"""	55	30
+Y	21	code	"""progesterone withdrawal"" ""GCLC"" endometrium"	55	0
+Y	22	code	"""oxidative stress"" ""GCL"" ""endometriotic epithelial"""	55	0
+Y	23	code	"""GSH"" ""scavenging"" ""endometriotic cyst stromal cells"""	55	0
+Y	24	code	"""GCLC"" ""endometriotic cells"" ""GSH"""	55	0
+Z	0	repo	"""GSH recovery"" in:readme glutathione"	50	0
+Z	1	repo	"""GSH replenishment"" in:readme cells"	50	0
+Z	2	repo	"""glutathione replenishment"" in:readme"	50	0
+Z	3	repo	"""GSH resynthesis"" in:readme"	50	0
+Z	4	repo	"""glutathione recovery"" in:readme"	50	1
+Z	5	repo	"""glutathione synthesis rate"" in:readme"	50	0
+Z	6	repo	"""glutathione turnover"" human in:readme"	50	0
+Z	7	repo	"""glutathione kinetics"" human in:readme"	50	0
+Z	8	repo	"""glutathione dynamics"" in:readme cell"	50	2
+Z	9	repo	"""dynamic glutathione"" in:readme"	50	0
+Z	10	repo	"""glutathione sensor"" in:readme mammalian"	50	0
+Z	11	repo	"""redox recovery"" glutathione in:readme"	50	1
+Z	12	repo	"""redox biosensors"" recovery glutathione cells in:readme"	50	0
+Z	13	repo	"""ratiometric"" ""glutathione"" imaging in:readme"	50	2
+Z	14	repo	"""human granulosa"" transcriptomics endometrioma in:readme"	50	0
+Z	15	repo	"""endometrioma"" ""glutathione"" in:readme"	50	0
+Z	16	repo	"""GCLC"" ""endometriosis"" in:readme"	50	0
+Z	17	repo	"""GSH"" ""endometriotic"" in:readme"	50	0
+Z	18	repo	"""glutathione"" human ""oocyte"" in:readme"	50	6
+Z	19	repo	"""GSH"" ""endometrium"" in:readme"	50	0
+Z	20	repo	"""GSE247695"" in:readme"	50	2
+Z	21	repo	"""hypoxia"" ""endometriotic"" ""ferroptosis"" in:readme"	50	0
+Z	22	repo	"""oxidative stress"" ""human endometrial"" in:readme"	50	1
+Z	23	repo	"""human decidualization"" time course in:readme"	50	0
+Z	24	repo	"""decidualization"" ""Lucas"" single-cell in:readme"	50	0

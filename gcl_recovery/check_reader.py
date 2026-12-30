@@ -63,11 +63,15 @@ def check(p, width, d, shots):
 
     if shots:
         p.screenshot(path=str(shots / f"home-{width}.png"))
-    assert p.locator(".chart svg").count() == 4
+    assert p.locator(".chart svg").count() == 6
     assert p.locator("#study option").count() == len(d["studies"])
     assert p.locator("#entries article").count() == 6
     p.locator("details").evaluate_all("d=>d.forEach(e=>e.open=true)")
-    for key, button in [("stage", "prior"), ("parallel", "parallel")]:
+    for key, button in [
+        ("stage", "prior"),
+        ("early", "earlier"),
+        ("parallel", "parallel"),
+    ]:
         click(button)
         assert p.locator("#" + button).get_attribute("aria-pressed") == "true"
         assert p.locator("#time-table tbody tr").all_text_contents() == [
@@ -85,6 +89,39 @@ def check(p, width, d, shots):
                     "timed-facts"
                 )
             bounds((g, key))
+    for state, values in d["states"].items():
+        p.select_option("#state", state)
+        assert p.locator("#state-plot circle").count() == 6
+        assert p.locator("#state-table tbody tr").count() == 6
+        for i, v in enumerate(values):
+            cells = (
+                p.locator("#state-table tbody tr")
+                .nth(i)
+                .locator("td")
+                .all_text_contents()
+            )
+            assert abs(float(cells[0][:-1]) - v["approx_pooled_percent"]) < 0.051
+            lo, hi = map(float, cells[1][:-1].split("–"))
+            assert (
+                lo == v["approx_min_of_three_percent"]
+                and hi == v["approx_max_of_three_percent"]
+            )
+        bounds(state)
+    p.select_option("#state", "ciliated")
+    for btn, kind in [
+        ("pair", "pair_weighted_fraction"),
+        ("lineage", "equal_lineage_fraction"),
+    ]:
+        click(btn)
+        assert p.locator("#" + btn).get_attribute("aria-pressed") == "true"
+        expected = [f"{100 * r[kind]:.1f}%" for r in d["pool"]["rows"]]
+        assert (
+            p.locator("#pool-table tbody tr td:last-child").all_text_contents()
+            == expected
+        )
+        assert expected[0] in text("pool-facts")
+        assert f"{100 * d['pool']['model'][kind]:.1f}%" in text("pool-facts")
+        bounds(btn)
     for key, v in d["studies"].items():
         p.select_option("#study", key)
         assert text("study-desc") == v["description"]
@@ -165,7 +202,15 @@ def check(p, width, d, shots):
     )
     bounds("records")
     if shots:
-        for part in ["uterus", "lesions", "composition", "ovary", "model"]:
+        for part in [
+            "uterus",
+            "states",
+            "lesions",
+            "composition",
+            "ovary",
+            "pool",
+            "model",
+        ]:
             p.locator("#" + part).screenshot(path=str(shots / f"{part}-{width}.png"))
 
 

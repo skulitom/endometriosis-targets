@@ -49,6 +49,7 @@ strong{color:var(--ink)}
 .sources{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:24px}
 .sources a,.link{font-size:.88rem;font-weight:bold}
 .panel{background:var(--white);padding:clamp(18px,2.6vw,32px);border:1px solid var(--faint);border-radius:15px;min-width:0;box-shadow:0 3px 6px #203d3904}
+.follow{padding-top:42px}#states .stack{margin-top:17px}
 .panel>.link{display:inline-block;margin-top:10px}
 .panel fieldset{border:0;min-inline-size:0;margin-top:17px}
 legend,label,summary,button,select,input{font:600 .88rem/1.45 var(--font);color:var(--ink)}
@@ -78,8 +79,9 @@ legend{margin-bottom:8px;color:var(--sub);font-size:.82rem}
 .chart .label{fill:var(--ink);font-weight:670;font-size:13px}
 .chart .rule{stroke:#d7e4df;stroke-width:1}
 .chart .base{stroke:#567572;stroke-width:1.4;stroke-dasharray:5 5}
+#stage-plot .data-label,#stage-plot .label{paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round}
 .chart .data-label{font-size:15px;fill:var(--main);font-weight:bold}
-#timed-facts,#sim-note{border-radius:8px;background:var(--pale);padding:13px 16px;font-size:.94rem}
+#timed-facts,#pool-facts,#sim-note{border-radius:8px;background:var(--pale);padding:13px 16px;font-size:.94rem}
 #timed-facts strong,#sim-note strong{color:var(--main)}
 details{border-top:1px solid var(--faint);margin-top:19px;padding-top:12px}
 summary{padding:4px 0;color:var(--main)}

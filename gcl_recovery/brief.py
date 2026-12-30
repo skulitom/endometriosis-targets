@@ -135,7 +135,7 @@ class Report:
             SOFT,
         )
         self.links(765, [("Data and code", HOME + "README.md")], 424, 8.3)
-        self.text(END, 765, f"0{self.num}   /   05", 8.5, "bold", TEAL, "right")
+        self.text(END, 765, f"0{self.num}   /   06", 8.5, "bold", TEAL, "right")
 
     def circle(self, x, y, r, fill):
         self.page.setFillColor(color(fill))
@@ -258,11 +258,11 @@ class Report:
             step=16.3,
             fill=INK,
         )
-        self.text(M, 179, "GCLC RNA    /    TWO REFERENCES", 9.2, "bold", TEAL)
+        self.text(M, 179, "GCLC RNA    /    THREE REFERENCES", 9.2, "bold", TEAL)
         self.text(
             END,
             179,
-            "Both plots use the same vertical scale",
+            "Each plot uses the same vertical scale",
             9.1,
             "reg",
             SOFT,
@@ -270,13 +270,14 @@ class Report:
         )
         d = self.data["organoid"]
         for x, key, label in [
-            (M, "stage", "Relative to the preceding stage"),
-            (M + 268, "parallel", "Relative to parallel cultures"),
+            (M, "stage", "vs before withdrawal"),
+            (M + 177, "early", "vs before differentiation"),
+            (M + 354, "parallel", "vs parallel cultures"),
         ]:
-            self.rect(x, 191, 256, 185, SOFTGRAY)
-            self.text(x + 12, 212, label, 10.45, "bold")
-            left = x + 32
-            end = x + 245
+            self.rect(x, 191, 170, 185, SOFTGRAY)
+            self.text(x + 9, 212, label, 9.25, "bold")
+            left = x + 22
+            end = x + 163
 
             def y(v):
                 return 346 - 35 * v
@@ -295,34 +296,36 @@ class Report:
             ):
                 cx = left + (end - left) * (i + 0.5) / 3
                 if val is None:
-                    self.text(cx, 289, "Unavailable", 8.15, "bold", RUST, "center")
+                    self.text(cx, 289, "Unavailable", 7.4, "bold", RUST, "center")
                 else:
                     self.rect(
-                        cx - 17, y(val), 34, 346 - y(val), TEAL if i else "#577476", 1
+                        cx - 13, y(val), 26, 346 - y(val), TEAL if i else "#577476", 1
                     )
-                    self.text(cx, y(val) - 6, f"{val:.3f}×", 9.3, "bold", INK, "center")
-                self.text(cx, 365, stage, 9.4, "bold", SOFT, "center")
+                    self.rect(cx - 16, y(val) - 14.5, 32, 11.2, SOFTGRAY, 0)
+                    self.text(cx, y(val) - 6, f"{val:.3f}×", 8.2, "bold", INK, "center")
+                self.text(cx, 365, stage, 8.75, "bold", SOFT, "center")
         self.para(
             397,
-            "The 48-hour estimate is 47% of the previous stage yet 126% of the parallel culture estimate. The second ratio is derived from the authors’ model. Its uncertainty is unknown. These RNA measurements cannot tell us whether GSH rose or fell.",
+            "“Before” marks the last stage before withdrawal. Relative to the earlier stage before differentiation, GCLC was 23% lower and GCLM was 13% higher at 48 hours. Both exceeded the parallel estimates. These RNA levels cannot tell us whether GSH rose or fell.",
             429,
             size=10.55,
             step=14.9,
         )
         self.heading(463, "Where the rest of the pathway fits", 17.4)
-        centers = [M, 274, 339, 409, 480, END - 5]
+        centers = [M, 245, 308, 375, 447, 509, END - 5]
         for i, title in enumerate(
             [
                 "RNA and role",
                 "24 h / prior",
                 "48 h / prior",
+                "48 h / early",
                 "48 h / parallel",
                 "Change¹",
                 "Adj. p¹",
             ]
         ):
             self.text(
-                centers[i], 489, title, 8.75, "bold", SOFT, "right" if i else "left"
+                centers[i], 489, title, 8.2, "bold", SOFT, "right" if i else "left"
             )
         self.rule(M, 497, END)
         for j, (g, z) in enumerate(d.items()):
@@ -330,10 +333,10 @@ class Report:
             if j < 2:
                 self.rect(M, y0 - 14, TW, 21, MINT, 1)
             self.text(M + 4, y0, g, 9.35, "bold", TEAL if j < 2 else INK)
-            self.text(M + 48, y0, z["name"], 9.2, "reg", INK)
+            self.text(M + 44, y0, z["name"], 8.65, "reg", INK)
             for x, v in zip(
                 centers[1:-1],
-                [*z["stage"][1:], z["parallel"][2], z["change"]],
+                [*z["stage"][1:], z["early"][2], z["parallel"][2], z["change"]],
                 strict=True,
             ):
                 self.text(x, y0, f"{v:.3f}×", 9.35, "reg", INK, "right")
@@ -362,7 +365,7 @@ class Report:
             728,
             [
                 ("Nikolakopoulou et al. (2026)", HORMONE),
-                ("Stage values", HOME + "results/organoid_stages.tsv"),
+                ("Three references", HOME + "results/epi_reference.tsv"),
                 ("Parallel model", HOME + "results/organoid_control.tsv"),
                 ("Calculation", HOME + "REPRODUCTIVE.md"),
             ],
@@ -604,7 +607,7 @@ class Report:
         self.rule(M, 655, END)
         self.para(
             675,
-            "These observations give no timing information. Follicular fluid cannot identify the producing cells or establish intracellular recovery. Effects on ovarian reserve, egg competence and fertility remain unknown.",
+            "None of 626 listed fluid signals matched the tested ion masses for GSH or its oxidized form. We cannot rule out their presence in the samples. The data leave recovery, ovarian reserve, egg competence and fertility unresolved.",
             710,
             size=10.85,
             step=15.2,
@@ -614,10 +617,86 @@ class Report:
             728,
             [
                 ("MTBLS8621", FLUID),
-                ("Chemical checks", HOME + "results/fluid_check.json"),
+                ("Mass checks", HOME + "results/ion_check.tsv"),
                 ("Fluid results", HOME + "results/fluid_product.tsv"),
                 ("Ovarian cells", HOME + "results/ovarian_coverage.tsv"),
                 ("Human eggs", EGGS),
+            ],
+        )
+        self.page.showPage()
+
+    def validation(self):
+        self.begin("Checking assumptions")
+        self.heading(85, "Does the protein pattern predict less GSH?", 20.65)
+        d = self.data["pool"]
+        z = d["rows"][0]
+        self.para(
+            110,
+            f"We matched both proteins and reduced glutathione in {d['matched']} human cancer cell lines to check an assumption. Within each of {d['groups']} cancer lineages with at least five lines, how often did the line with less GCLC have less GSH?",
+            146,
+            size=11.05,
+            step=16.2,
+            fill=INK,
+        )
+        self.rect(M, 163, TW, 172, SOFTGRAY)
+        self.text(M + 12, 184, "BASELINE PROTEIN COMPARISON", 8.6, "bold", SOFT)
+        self.text(END - 94, 184, "Pairs", 9.15, "bold", SOFT, "right")
+        self.text(END - 14, 184, "Lower GSH", 9.15, "bold", SOFT, "right")
+        left, right = M + 163, END - 155
+        for i in range(5):
+            x = left + (right - left) * i / 4
+            self.rule(
+                x, 201, x, 304, c=SOFT if i == 2 else LINE, thick=1 if i == 2 else 0.6
+            )
+            self.text(x, 321, str(25 * i) + "%", 8.35, "reg", SOFT, "center")
+        for i, r in enumerate(d["rows"]):
+            y = 218 + i * 35
+            rate = r["equal_lineage_fraction"]
+            x = left + (right - left) * rate
+            col = TEAL if not i else SOFT
+            self.text(M + 12, y, r["name"], 9.5, "bold" if not i else "reg", INK)
+            self.text(END - 94, y, f"{r['pairs']:,.0f}", 10, "reg", INK, "right")
+            self.text(END - 14, y, f"{rate:.1%}", 11.4, "bold", col, "right")
+            self.rule(left, y - 4, x, c=col, thick=3.5)
+            self.circle(x, y - 4, 4.2, col)
+        lo, hi = d["range"]
+        self.para(
+            355,
+            f"When GCLC was lower and GCLM higher, the fraction was {z['equal_lineage_fraction']:.1%} with equal weight for each lineage. The 95% range from resampling lineages was {lo:.1%} to {hi:.1%}. Counting every pair equally gave {z['lower']:,.0f} of {z['pairs']:,.0f} ({z['pair_weighted_fraction']:.1%}). Pairs share cell lines, and the middle row includes both other comparisons.",
+            403,
+            size=10.4,
+            step=14.8,
+        )
+        self.para(
+            423,
+            f"A model using both protein ranks and trained on other lineages ordered {d['model']['equal_lineage_fraction']:.1%} of the opposing pairs correctly with equal lineage weights. Wider GCLC rank gaps showed more agreement in a sparse subset. Cancer cell lines cannot estimate recovery in lesions or healthy tissues.",
+            470,
+            size=10.4,
+            step=14.8,
+        )
+        self.heading(511, "Uterine cells also change with context", 18.65)
+        a, b = self.data["states"]["ciliated"][:2]
+        self.point(
+            539,
+            "Epithelial states  /  85,628 cells from three donor codes",
+            f"The ciliated share fell from about {a['approx_pooled_percent']:.0f}% at 48 h of hormone withdrawal to {b['approx_pooled_percent']:.1f}% after the next breakdown step. Passage status changed too. This series starts too late to explain the initial RNA fall and does not follow individual cells.",
+            604,
+        )
+        u, v = self.data["studies"]["lining"]["rows"]
+        self.point(
+            630,
+            "Uterine stroma  /  two separate donor comparisons",
+            f"GCLC RNA in early decidualized stromal cells was {u['GCLC']:.3f}× and {v['GCLC']:.3f}× the control groups’ levels in two studies of endometriosis. Both 95% intervals span 1. The cell label does not establish when the sample was taken. These estimates have no withdrawal times.",
+            698,
+        )
+        self.links(
+            728,
+            [
+                ("Protein and GSH", HOME + "POOL.md"),
+                ("Ordering model", HOME + "results/pool_ranks.tsv"),
+                ("Cell states", HOME + "REFERENCES.md"),
+                ("Uterine stroma", HOME + "results/state_lining.tsv"),
+                ("Abundances", HOME + "results/epi_composition.tsv"),
             ],
         )
         self.page.showPage()
@@ -745,6 +824,7 @@ class Report:
         self.timed()
         self.lesion()
         self.ovary()
+        self.validation()
         self.final()
         if self.checks:
             raise ValueError(self.checks)

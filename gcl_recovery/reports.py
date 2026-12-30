@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
-REVISION = "32935542399fc697ac11fc0ab743446208e65c79"
+REVISION = "cff28dc76467bf56a0edcf0e74ca3dbc24cf2aa6"
 HOME = (
     "https://github.com/skulitom/endometriosis-targets/blob/"
     + REVISION
@@ -74,7 +74,17 @@ def make_data():
             or controlled["derived"]["source_BH"] != "NA"
         ):
             raise ValueError("Check organoid sources")
+        earlier = [
+            float(one("epi_reference", gene=gene, stage=k)["pre_differentiation_ref"])
+            for k in [1, 2, 3]
+        ]
+        if not all(
+            math.isclose(x / earlier[0], y, rel_tol=1e-7)
+            for x, y in zip(earlier, stages, strict=True)
+        ):
+            raise ValueError("Check earlier stage")
         organoids[gene] = {
+            "early": earlier,
             "name": description,
             "stage": stages,
             "parallel": [signal, None, final],
@@ -248,6 +258,29 @@ def make_data():
             )
         ],
     )
+    stromal = []
+    for tag, n in [
+        ("E-MTAB-14039", "5 vs 3 profiles"),
+        ("GSE214411", "6 vs 7 profiles"),
+    ]:
+        entry = [one("state_lining", study=tag, gene=g) for g in ["GCLC", "GCLM"]]
+        stromal.append(
+            both(
+                tag,
+                n,
+                *(z["fold"] for z in entry),
+                [[float(z[k]) for k in ["low", "high"]] for z in entry],
+            )
+        )
+    save(
+        "lining",
+        "Early decidualized stroma",
+        "state_lining",
+        "Uterine lining in endometriosis relative to study controls. Early decidualized is a cell-state label. The studies have no withdrawal clock.",
+        "All four pointwise 95% Wald intervals include 1. The donor models include broad cycle group. The two cohorts use different sample definitions and are shown separately.",
+        stromal,
+    )
+
     comp = {}
     for site in ["EcP", "EcO"]:
         comp[site] = {}
@@ -297,7 +330,58 @@ def make_data():
         )
         for v in rows("fluid_product")
     ]
+    pools = []
+    for label, key in [
+        ("GCLC lower, GCLM higher", "protein split"),
+        ("GCLC lower, any GCLM", "lower GCLC irrespective of GCLM"),
+        ("Both proteins lower", "both proteins lower"),
+    ]:
+        v = one("pool_checks", check=key)
+        pools.append(
+            {
+                "name": label,
+                **numeric(
+                    v,
+                    "pairs",
+                    "lines_in_pairs",
+                    "lower",
+                    "equal_lineage_fraction",
+                    "pair_weighted_fraction",
+                ),
+            }
+        )
+    pool_meta = meta("pool_uncertainty")
+    states = {}
+    for r in rows("epi_composition"):
+        states.setdefault(r["state"], []).append(
+            {
+                "stage": r["stage"],
+                **numeric(
+                    r,
+                    "approx_pooled_percent",
+                    "approx_min_of_three_percent",
+                    "approx_max_of_three_percent",
+                ),
+            }
+        )
     return {
+        "states": states,
+        "pool": {
+            "matched": meta("pool_coverage")["matched_lines"],
+            "groups": int(one("pool_checks", check="protein split")["lineages_used"]),
+            "rows": pools,
+            "range": [pool_meta["bootstrap_025"], pool_meta["bootstrap_975"]],
+            "model": numeric(
+                one(
+                    "pool_ranks",
+                    setting="protein",
+                    comparison="split protein",
+                    model="fitted ranks",
+                ),
+                "equal_lineage_fraction",
+                "pair_weighted_fraction",
+            ),
+        },
         "organoid": organoids,
         "studies": studies,
         "mixing": comp,
